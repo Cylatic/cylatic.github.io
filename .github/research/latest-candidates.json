@@ -1,17 +1,9 @@
 {
-  "generated_at_utc": "2026-11-28T13:16:09.057951+00:00",
+  "generated_at_utc": "2026-11-29T13:33:54.368976+00:00",
   "publication_enabled": false,
   "editorial_note": "Candidates require human/editorial review and original technical work before publication.",
   "feed_errors": [],
   "candidates": [
-    {
-      "source": "The Hacker News",
-      "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-      "url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-      "summary": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution. The proof-of-concept (PoC) exploit, which has yet to be assigned a CVE identifier, has been tracked as 4HTTP2SHELL and 4HTTP2ROOT. \"I found a path from a fresh, unauthenticated HTTP session to command execution as the Cacti server",
-      "published": "Fri, 27 Nov 2026 11:18:20 +0530",
-      "score": 33.0
-    },
     {
       "source": "BleepingComputer",
       "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
@@ -22,30 +14,6 @@
     },
     {
       "source": "BleepingComputer",
-      "title": "Remus malware steals Gmail messages via fake Google Sheets extension",
-      "url": "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/",
-      "summary": "The Remus infostealer is stealing Gmail messages through a stealthy malicious Chrome extension, a capability the malware operators marketed as a zero-day exploit in Google's email service. [...]",
-      "published": "Thu, 26 Nov 2026 10:23:28 -0500",
-      "score": 30.0
-    },
-    {
-      "source": "Google News Cybersecurity",
-      "title": "Critical Microsoft WinGet Flaw Exposes the Hidden Risks of Automated Software Supply Chains - Cybersecurity Insiders",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTkdDTkRaRGR1Qi1yWFpTVm5kbnU4dHphb0xaa3hDNmNSUVZBdzBrMWVVYW0yS3FldkxPRTgyd0RKRTBELWpDY2YtV1lxaFIxcGVmZkN5a3l5QzZaaWdtUnlIQl9sWWhXWVpNdDJjdHNjd01lSzZ1b1hrcUw5NzE5VE5hRW9FSFprMmpxV0pyZzc4bTBGNDI1TkZQMVY4SVM0Z09oaUNfQlhoUjNnd2ExOGp1R3RnajRjRFhXNlBST2ZlMXR3UXJGRURxcw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxQTkdDTkRaRGR1Qi1yWFpTVm5kbnU4dHphb0xaa3hDNmNSUVZBdzBrMWVVYW0yS3FldkxPRTgyd0RKRTBELWpDY2YtV1lxaFIxcGVmZkN5a3l5QzZaaWdtUnlIQl9sWWhXWVpNdDJjdHNjd01lSzZ1b1hrcUw5NzE5VE5hRW9FSFprMmpxV0pyZzc4bTBGNDI1TkZQMVY4SVM0Z09oaUNfQlhoUjNnd2ExOGp1R3RnajRjRFhXNlBST2ZlMXR3UXJGRURxcw?oc=5\" target=\"_blank\">Critical Microsoft WinGet Flaw Exposes the Hidden Risks of Automated Software Supply Chains</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cybersecurity Insiders</font>",
-      "published": "Sat, 28 Nov 2026 10:38:47 GMT",
-      "score": 27.0
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-      "url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-      "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website. \"Evidence indicates that malicious files were generated not only when users downloaded the programs directly from the official download page but also during the update process of previously installed",
-      "published": "Fri, 27 Nov 2026 14:59:30 +0530",
-      "score": 21.0
-    },
-    {
-      "source": "BleepingComputer",
       "title": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
       "url": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
       "summary": "Malwarebytes' 2026 Black Friday and Cyber Monday sale is now live, offering 50% off security subscriptions for individuals, families, and small businesses, including its antivirus software, VPN, identity theft protection, and personal data removal services. [...]",
@@ -53,68 +21,12 @@
       "score": 21.0
     },
     {
-      "source": "BleepingComputer",
-      "title": "Drupal warns of new site takeover flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
-      "summary": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]",
-      "published": "Fri, 27 Nov 2026 05:10:15 -0500",
-      "score": 21.0
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
-      "url": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/",
-      "summary": "​A 12-year-old critical vulnerability in the Linux kernel's Network File System (NFS) server, tracked as CVE-2026-99362, allows remote attackers to gain root privileges. [...]",
-      "published": "Fri, 27 Nov 2026 03:06:58 -0500",
-      "score": 21.0
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-      "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-      "summary": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday. Three of the attacks targeted critical infrastructure operators, and two of those succeeded, with no major disruptions reported. The victims have not been named, and it is not known who is",
-      "published": "Fri, 27 Nov 2026 11:34:20 +0530",
-      "score": 20.0
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities",
-      "url": "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/",
-      "summary": "<p>Noteworthy stories that might have slipped under the radar: RansomwareHelp accused of profiting from ransom payments, USDA payment systems breach, cybersecurity firm Radware hacked. </p> <p>The post <a href=\"https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/\">In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-      "published": "Fri, 27 Nov 2026 11:00:00 +0000",
-      "score": 19.0
-    },
-    {
       "source": "Google News Cybersecurity",
-      "title": "Securing Europe Without Sacrificing Regulatory Certainty: Cybersecurity, Critical Infrastructure And Competitiveness - Analysis - Eurasia Review",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQ0Qwa1l4dlEydnhtTk40VVFPWnJBSy1LTjdQWGVOcmFqcElRTW52N2JycWZ6dWRMSWlaeXB3VENUbUtseVV0LXhQRGdNWDdTQkZTX1JJaTZ5S2NOaWNfSGpHNzZ5ckR4c1lyYlBKbUZscGtKU1VYQzhjRUZWV1diYXk5elZOWk9FYm5CRlowVC1VV2U3YkM0VFpJYS04bG44VERsN2FpYlNtVnBuNHlpSGZfUlJ0RnJ3cUdOSVF5dEw4RVNlSTc2YUxmNFMyM3JLbndIWVJmT3AxVWx1amI4c0toclNSNUphOFNSZkYyUzF0bDBLdWc?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQ0Qwa1l4dlEydnhtTk40VVFPWnJBSy1LTjdQWGVOcmFqcElRTW52N2JycWZ6dWRMSWlaeXB3VENUbUtseVV0LXhQRGdNWDdTQkZTX1JJaTZ5S2NOaWNfSGpHNzZ5ckR4c1lyYlBKbUZscGtKU1VYQzhjRUZWV1diYXk5elZOWk9FYm5CRlowVC1VV2U3YkM0VFpJYS04bG44VERsN2FpYlNtVnBuNHlpSGZfUlJ0RnJ3cUdOSVF5dEw4RVNlSTc2YUxmNFMyM3JLbndIWVJmT3AxVWx1amI4c0toclNSNUphOFNSZkYyUzF0bDBLdWc?oc=5\" target=\"_blank\">Securing Europe Without Sacrificing Regulatory Certainty: Cybersecurity, Critical Infrastructure And Competitiveness - Analysis</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Eurasia Review</font>",
-      "published": "Sat, 28 Nov 2026 02:15:41 GMT",
+      "title": "Online Age-Verification Laws Linked to Surge in VPN Search Interest, Study Finds - Cybersecurity Insiders",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNemdZdHM1TGxKMmc2ODJVMXhzMDFrYnBpUFhCS3E0TzIycVNFVXlVTWxZMHo4Z3pqNVpoREwtd2IxaWw2NXE3SWRiRHlDQk1vamVSN3lIQXM3bzNDRXZFZTBaOVAxQ0hRempTbUhLX3pKMmozZHZ4X29uUDB1dlNsdUJhM0dYUW1pUTBiNzFjMjRoMEIxV1FLS3lrZ0NyeEVFZmZVdnkzaGlibnBadEM4T19sRkVOY1ZaU0Vn?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNemdZdHM1TGxKMmc2ODJVMXhzMDFrYnBpUFhCS3E0TzIycVNFVXlVTWxZMHo4Z3pqNVpoREwtd2IxaWw2NXE3SWRiRHlDQk1vamVSN3lIQXM3bzNDRXZFZTBaOVAxQ0hRempTbUhLX3pKMmozZHZ4X29uUDB1dlNsdUJhM0dYUW1pUTBiNzFjMjRoMEIxV1FLS3lrZ0NyeEVFZmZVdnkzaGlibnBadEM4T19sRkVOY1ZaU0Vn?oc=5\" target=\"_blank\">Online Age-Verification Laws Linked to Surge in VPN Search Interest, Study Finds</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cybersecurity Insiders</font>",
+      "published": "Sun, 29 Nov 2026 08:20:25 GMT",
       "score": 18.0
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "NordVPN Black Friday Deal: Get 78% off VPN plans in 2026",
-      "url": "https://www.bleepingcomputer.com/news/security/nordvpn-black-friday-deal-get-78-percent-off-vpn-plans-in-2026/",
-      "summary": "NordVPN's 2026 Black Friday and Cyber Monday deal is now live, offering savings of up to 78% on VPN subscriptions, plus three extra months of protection. [...]",
-      "published": "Thu, 26 Nov 2026 12:58:42 -0500",
-      "score": 17.0
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Fake paid expert interviews impersonate brands to steal Google logins",
-      "url": "https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/",
-      "summary": "An ongoing phishing campaign dubbed \"GoodGuys\" impersonates major brands, including Google, Nvidia, Accenture, and SpaceX, to steal corporate Google and Okta credentials using fake invitations to paid expert interviews and webinars. [...]",
-      "published": "Thu, 26 Nov 2026 12:15:27 -0500",
-      "score": 16.0
-    },
-    {
-      "source": "CISA",
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "summary": "<div class=\"OutlineElement Ltr SCXW1462417 BCX8\"> <p>CISA has added three new vulnerabilities to its <a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\" rel=\"noreferrer noopener\"><u>Known Exploited Vulnerabilities (KEV) Catalog</u></a>, based on evidence of active exploitation.</p> <ul> <li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-120705\">CVE-2026-120705</a> OSGeo GeoServer XML Injection Vulnerability</li> </ul> <div class=\"ListContainerWrapper SCXW129498037 BCX8\"> <ul> <li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-129243\" target=\"_blank\"><u>CVE-2026-129243</u></a> OSGeo GeoServer Incorrect Authorization Vulnerability&nbsp;</li> </ul> </div> <div class=\"ListContainerWrapper SCXW129498037 BCX8\"> <ul> <li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-136716\" target=\"_blank\"><u>CVE-2026-136716</u></a> Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability&nbsp;</li> </ul> <p>These types o",
-      "published": "Fri, 27 Nov 26 12:00:00 +0000",
-      "score": 15.0
     },
     {
       "source": "The Hacker News",
@@ -122,14 +34,6 @@
       "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
       "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in response to a number of posts on Reddit. \"Unfortunately, a small number of pCloud Pass user email",
       "published": "Sat, 28 Nov 2026 13:38:11 +0530",
-      "score": 15.0
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-      "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-      "summary": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT. The intrusion, according to eSentire, begins with a redirection to a bogus site for a sniping tool (\"snipp.codes-team[.]com\"), from where a Microsoft-signed installer called \"Snipping-Tool.exe\" is",
-      "published": "Fri, 27 Nov 2026 17:19:34 +0530",
       "score": 15.0
     },
     {
@@ -149,43 +53,35 @@
       "score": 15.0
     },
     {
-      "source": "BleepingComputer",
-      "title": "Microsoft removes WSUS server role in Windows Server 2028",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/",
-      "summary": "Microsoft will remove the WSUS server role from Windows Server 2028, the next major release of its server operating system. [...]",
-      "published": "Fri, 27 Nov 2026 06:18:36 -0500",
-      "score": 15.0
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/",
-      "summary": "Microsoft has released an emergency hotpatch update to address Windows Server 2025 crashes triggered after installing this month's security hotpatch update (KB5131077). [...]",
-      "published": "Fri, 27 Nov 2026 04:08:16 -0500",
-      "score": 15.0
+      "source": "SecurityWeek",
+      "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+      "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+      "summary": "<p>The incident is under investigation with the White House’s National Security Council and Homeland Security Council.</p> <p>The post <a href=\"https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/\">Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "published": "Sun, 29 Nov 2026 08:30:58 +0000",
+      "score": 14.0
     },
     {
       "source": "Google News Cybersecurity",
-      "title": "CrowdStrike, 1Password & ExpressVPN: Top Cyber Stories - Cyber Magazine",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUmxuaEJzVDMxenZpTmZYTU4zMWFGS0M5Y2lFWGxUcTJXZ2RoYzJQVG1yV3VIMld3WEZqTlNxQkgxWDBfby1TQ2lhTkczT1RuS3psdEFsOEVFMHRkSGNJR2pISl9sWUpQbG1TZkRyOTlmdHhHRlgyRDlzbVAxRnUwMWlQUTV6Q285bTBrUkpXVHp3dDE1bkNDUXE4Uk5TM25NZHg2ag?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQUmxuaEJzVDMxenZpTmZYTU4zMWFGS0M5Y2lFWGxUcTJXZ2RoYzJQVG1yV3VIMld3WEZqTlNxQkgxWDBfby1TQ2lhTkczT1RuS3psdEFsOEVFMHRkSGNJR2pISl9sWUpQbG1TZkRyOTlmdHhHRlgyRDlzbVAxRnUwMWlQUTV6Q285bTBrUkpXVHp3dDE1bkNDUXE4Uk5TM25NZHg2ag?oc=5\" target=\"_blank\">CrowdStrike, 1Password & ExpressVPN: Top Cyber Stories</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cyber Magazine</font>",
-      "published": "Sat, 28 Nov 2026 09:12:15 GMT",
-      "score": 15.0
-    },
-    {
-      "source": "Google News Cybersecurity",
-      "title": "SKYY: Sell-Off Overlooks AI's Broadening Into Cloud And Cybersecurity - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOazZOTXB4bFB4ZDJoSmd0eVRhVFFGanJqUVNvYTRQZVppQ0tBZnZpZkw0X3RoUW9wVjZiQ1JuZWNpRzRLWnpkbWVZa29udjZndmptUHZHblRYbkdXbENubWpFS19Gdkk3ZEloNy1ZSURERVd3eFpicWRmdGRPZXlnelpEQ3h6VUJ2RkhCc1BxZk0zTkdXdUpXMnZfUHhzX2tzdDAyblV2aWFwYVVG?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOazZOTXB4bFB4ZDJoSmd0eVRhVFFGanJqUVNvYTRQZVppQ0tBZnZpZkw0X3RoUW9wVjZiQ1JuZWNpRzRLWnpkbWVZa29udjZndmptUHZHblRYbkdXbENubWpFS19Gdkk3ZEloNy1ZSURERVd3eFpicWRmdGRPZXlnelpEQ3h6VUJ2RkhCc1BxZk0zTkdXdUpXMnZfUHhzX2tzdDAyblV2aWFwYVVG?oc=5\" target=\"_blank\">SKYY: Sell-Off Overlooks AI's Broadening Into Cloud And Cybersecurity</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Seeking Alpha</font>",
-      "published": "Sat, 28 Nov 2026 07:20:38 GMT",
+      "title": "GreatHorn Cloud Email Security Platform - Cybersecurity Insiders",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNLTFUVHIzbS1TUEltaDM2Zk9ORWw4SWk0bkRfZnRmRFBybkxMMFg3cVV2V0t5SWZNMzZXdVBwMzdPdGRqN1g0WmFGaVNpbFk2bDBrT0p4SVQ3aUxTdmtwTUh0RWdHRGdrRGVoYUh1aVAwOHpGNXIwVUZ3R29GZjdQUDZzQjhPQ1pBdDhMZVpVS0dYV2k4Njcta2xHcGw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNLTFUVHIzbS1TUEltaDM2Zk9ORWw4SWk0bkRfZnRmRFBybkxMMFg3cVV2V0t5SWZNMzZXdVBwMzdPdGRqN1g0WmFGaVNpbFk2bDBrT0p4SVQ3aUxTdmtwTUh0RWdHRGdrRGVoYUh1aVAwOHpGNXIwVUZ3R29GZjdQUDZzQjhPQ1pBdDhMZVpVS0dYV2k4Njcta2xHcGw?oc=5\" target=\"_blank\">GreatHorn Cloud Email Security Platform</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cybersecurity Insiders</font>",
+      "published": "Sun, 29 Nov 2026 04:35:44 GMT",
       "score": 13.0
     },
     {
       "source": "Google News Cybersecurity",
-      "title": "Aleksandr Yampolskiy, SecurityScorecard CEO, Releases Cybersecurity Joke Book CTRL + ALT + DEFEAT - Delaware Business Now",
-      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPdnVXYTBRdUpNRExHZHBJd0w4LWlzX05RR3pYTXp2TU5jamFZbDFBZEhCSk5Gemt3cnp6RURka29fWjRpSUo5Q2lsVzZ0SnRRd2x6N3NGN0ZPakdJdnRnbjVhdmNfTlRjdVQ5VzJTUnFSRE9uTVNzQ1pIY0pnY3owSTllVmFwSjJDV1d3MEU0RlVZVkNnMXJxQWl0NmFSWGlPX19ZQk1kQVpTWkdCVVZGbVZ0ZmpJTHh0aUpaWS0wdW9nMFRhNkhZVnllTk5uRXNiYnhzN1d1YkRpeE5HcXE4SmhhTklWWWhROW5Mbk9UZFlkUUllMVlxUGEtZ1BJLTg3SDRrUi1Lb0FEYnhzd1JGSkVPekJ6elNaXzlHVEVOUDVyVDlCdm11MnFta0FlaFJxYlE?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgJBVV95cUxPdnVXYTBRdUpNRExHZHBJd0w4LWlzX05RR3pYTXp2TU5jamFZbDFBZEhCSk5Gemt3cnp6RURka29fWjRpSUo5Q2lsVzZ0SnRRd2x6N3NGN0ZPakdJdnRnbjVhdmNfTlRjdVQ5VzJTUnFSRE9uTVNzQ1pIY0pnY3owSTllVmFwSjJDV1d3MEU0RlVZVkNnMXJxQWl0NmFSWGlPX19ZQk1kQVpTWkdCVVZGbVZ0ZmpJTHh0aUpaWS0wdW9nMFRhNkhZVnllTk5uRXNiYnhzN1d1YkRpeE5HcXE4SmhhTklWWWhROW5Mbk9UZFlkUUllMVlxUGEtZ1BJLTg3SDRrUi1Lb0FEYnhzd1JGSkVPekJ6elNaXzlHVEVOUDVyVDlCdm11MnFta0FlaFJxYlE?oc=5\" target=\"_blank\">Aleksandr Yampolskiy, SecurityScorecard CEO, Releases Cybersecurity Joke Book CTRL + ALT + DEFEAT</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Delaware Business Now</font>",
-      "published": "Sat, 28 Nov 2026 05:10:14 GMT",
+      "title": "Air Force cloud breach may have exposed sensitive military information - Scripps News",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNi1QOFJWdzBMc29adHJiaW1qR3I4M0paeFFha2hTbllkdzZJLTdlMEpEb29BUWY4bl9MTmJFWHJwelRNZ0RveGp3a1VFOEtKaW1Gc0tyc25ubHEzOFVWcGd4enZvb3E4VlAwWFJUN1BzbmE2em94VUdMdTNJRXdEbWNXajRqcksyRnFfc2lQOEpSLTFIM3NnQWZHM2RvcjRENEtpMHRZV0NwSkNaUHFrVW9OWmd0OFRzU2pwTG13S0xVdUZTV3JPd2JGNGtJR1dGQTNpdmU2T3BZV3BmbTRz?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNi1QOFJWdzBMc29adHJiaW1qR3I4M0paeFFha2hTbllkdzZJLTdlMEpEb29BUWY4bl9MTmJFWHJwelRNZ0RveGp3a1VFOEtKaW1Gc0tyc25ubHEzOFVWcGd4enZvb3E4VlAwWFJUN1BzbmE2em94VUdMdTNJRXdEbWNXajRqcksyRnFfc2lQOEpSLTFIM3NnQWZHM2RvcjRENEtpMHRZV0NwSkNaUHFrVW9OWmd0OFRzU2pwTG13S0xVdUZTV3JPd2JGNGtJR1dGQTNpdmU2T3BZV3BmbTRz?oc=5\" target=\"_blank\">Air Force cloud breach may have exposed sensitive military information</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Scripps News</font>",
+      "published": "Sun, 29 Nov 2026 08:52:42 GMT",
+      "score": 13.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "Hackers got into the Air Force cloud computing system but critical parts not impacted - NBC10 Philadelphia",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLW9vWXFMZFZtYW9BWlVGM2w5cXhRX29xODR2RHJjYTk0YmNicmsxVlI4cXpBT0VUM0txZEl1U3p4ekp2ems5amRfWnFXdVRJZFpYUWo2ZXlrWks3LTJUdnY0c1dObUJnUDltMWVNbFRVM2NZcWtrR0NCSEJoYjUxWHRZdDlJamxWMnJybXFQSXY1aTRRWkd6Y1E3RGluYUpCRFByVk5VRktwTmFKT2tvbFY2T0hqOERFZ01oV0hudGVubGNvaEFvU3VRMjRxOXRJZW9B0gHbAUFVX3lxTE1MT1l5bnJIX1RjQlJHV1pranFVcjN4ZV94aGluOWpKYUVZQlBYOXdSdnFzVHFHd0VhcUpjYjFGQjhQc3UzaTlCSVliMHR2YURiM3dIdmFHVFJ4ZERhMmZmQTBlOGxVel8yRkczcE9sMWVFdDFHN193UFl5eW4xS09hd09nLTd4TWVIT2NXa3FTYjdOeFJFd1pLVlRmTVdXS2QyUVZuOW9lVHRnY1U2LXlwR0h4VDBlUUFwakszRm5HMlZhajZteUJhSmphSFZxWkZZcDVISGNDcC1rWQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLW9vWXFMZFZtYW9BWlVGM2w5cXhRX29xODR2RHJjYTk0YmNicmsxVlI4cXpBT0VUM0txZEl1U3p4ekp2ems5amRfWnFXdVRJZFpYUWo2ZXlrWks3LTJUdnY0c1dObUJnUDltMWVNbFRVM2NZcWtrR0NCSEJoYjUxWHRZdDlJamxWMnJybXFQSXY1aTRRWkd6Y1E3RGluYUpCRFByVk5VRktwTmFKT2tvbFY2T0hqOERFZ01oV0hudGVubGNvaEFvU3VRMjRxOXRJZW9B0gHbAUFVX3lxTE1MT1l5bnJIX1RjQlJHV1pranFVcjN4ZV94aGluOWpKYUVZQlBYOXdSdnFzVHFHd0VhcUpjYjFGQjhQc3UzaTlCSVliMHR2YURiM3dIdmFHVFJ4ZERhMmZmQTBlOGxVel8yRkczcE9sMWVFdDFHN193UFl5eW4xS09hd09nLTd4TWVIT2NXa3FTYjdOeFJFd1pLVlRmTVdXS2QyUVZuOW9lVHRnY1U2LXlwR0h4VDBlUUFwakszRm5HMlZhajZteUJhSmphSFZxWkZZcDVISGNDcC1rWQ?oc=5\" target=\"_blank\">Hackers got into the Air Force cloud computing system but critical parts not impacted</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NBC10 Philadelphia</font>",
+      "published": "Sat, 28 Nov 2026 20:01:51 GMT",
       "score": 13.0
     },
     {
@@ -197,12 +93,116 @@
       "score": 12.0
     },
     {
-      "source": "The Hacker News",
-      "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
-      "url": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
-      "summary": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one what is actually happening across the environment that week. Someone pulls them together the week before, cleans them up, and presents a picture of a program that is,",
-      "published": "Fri, 27 Nov 2026 16:02:18 +0530",
+      "source": "BleepingComputer",
+      "title": "College Board confirms data breach after unauthorized password changes",
+      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+      "published": "Sat, 28 Nov 2026 12:45:59 -0500",
       "score": 12.0
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+      "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+      "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+      "published": "Sat, 28 Nov 2026 10:32:49 -0500",
+      "score": 12.0
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "New Boston Scientific data breach exposes personal, medical info",
+      "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
+      "summary": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]",
+      "published": "Fri, 27 Nov 2026 13:57:42 -0500",
+      "score": 12.0
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
+      "url": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
+      "summary": "Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized infrastructure management, access controls, and resource lifecycle automation can help reduce these risks. [...]",
+      "published": "Fri, 27 Nov 2026 10:00:10 -0500",
+      "score": 12.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "How Can We Still Be Making These 10 Cybersecurity Mistakes? - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONzlfQ0p6Y0E2d1lTaEZELTUzVzZmUXYtS3IyclZBSDB6cU9aaWtLQ2FHVU1ob25IcUxOSkY2NjhHMzQ1R2tiQm1zZ2xqejVOV2tYZWM3cE91VThEOFdPazdHdDNySVNST3RNTG9feVBNS1RhNi1oY3ItQThFSkRrZ0YxNW9TSE96UEloVDhoa0Y1a2lXVU5R?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxONzlfQ0p6Y0E2d1lTaEZELTUzVzZmUXYtS3IyclZBSDB6cU9aaWtLQ2FHVU1ob25IcUxOSkY2NjhHMzQ1R2tiQm1zZ2xqejVOV2tYZWM3cE91VThEOFdPazdHdDNySVNST3RNTG9feVBNS1RhNi1oY3ItQThFSkRrZ0YxNW9TSE96UEloVDhoa0Y1a2lXVU5R?oc=5\" target=\"_blank\">How Can We Still Be Making These 10 Cybersecurity Mistakes?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WSJ</font>",
+      "published": "Sun, 29 Nov 2026 11:31:58 GMT",
+      "score": 10.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "Government’s first job is security. It’s done little for cybersecurity. - The Boston Globe",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaW1OQ0tUWVF5dEpPcGp6UjZQWVpWVndNYUFqeXNMLXJWeXFOcDhFNzJObm5jVjE1Uy01eE1TdGNpcEhWZ1JNbFBjQzNWeHpZbUZvMW9leFVHTWdHZDdPZFJoN0lIUTAxTW5BWjBBY190R20tNWpyU3lkX3hxS3gwWFZkTk9BRXc?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxQaW1OQ0tUWVF5dEpPcGp6UjZQWVpWVndNYUFqeXNMLXJWeXFOcDhFNzJObm5jVjE1Uy01eE1TdGNpcEhWZ1JNbFBjQzNWeHpZbUZvMW9leFVHTWdHZDdPZFJoN0lIUTAxTW5BWjBBY190R20tNWpyU3lkX3hxS3gwWFZkTk9BRXc?oc=5\" target=\"_blank\">Government’s first job is security. It’s done little for cybersecurity.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Boston Globe</font>",
+      "published": "Sun, 29 Nov 2026 08:05:01 GMT",
+      "score": 10.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "Defend the Entire Digital Ecosystem: An Enterprise Cybersecurity Guideline for Hong Kong Organisations - Hong Kong Computer Emergency Response Team Coordination Centre",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOFh6c3VzbUlrQ3B2eF8wSTk1MGNIT0lDX0hQN2E4YWtDT1pLWS1XYmRQaTJDMG9pRDhZamJGSzBXNVM0cWxkWjlDTFl3M1d5UWN4YkpjTnJwVWNpcUp0SWtlbWdJeGFETEwySGVvclh0NDVCejhScVlodUJhUGZVWDZlaHdKRUU4MDhORmVaX0w1WF9tOFRMeXZiVkgydlA3ZVItVE5GSjUtNnI3UTVyeTVVTG9ob3RKdXA5dzJSSzdFM3M3Z3RyLWdrU0VDSWRTS2hQMnVVbTIzR2M?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOFh6c3VzbUlrQ3B2eF8wSTk1MGNIT0lDX0hQN2E4YWtDT1pLWS1XYmRQaTJDMG9pRDhZamJGSzBXNVM0cWxkWjlDTFl3M1d5UWN4YkpjTnJwVWNpcUp0SWtlbWdJeGFETEwySGVvclh0NDVCejhScVlodUJhUGZVWDZlaHdKRUU4MDhORmVaX0w1WF9tOFRMeXZiVkgydlA3ZVItVE5GSjUtNnI3UTVyeTVVTG9ob3RKdXA5dzJSSzdFM3M3Z3RyLWdrU0VDSWRTS2hQMnVVbTIzR2M?oc=5\" target=\"_blank\">Defend the Entire Digital Ecosystem: An Enterprise Cybersecurity Guideline for Hong Kong Organisations</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Hong Kong Computer Emergency Response Team Coordination Centre</font>",
+      "published": "Sun, 29 Nov 2026 12:13:13 GMT",
+      "score": 10.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "\"For a long time, Israel has been a global leader in cybersecurity, and I don't expect that to change\" - CTech",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xeVVwaXlrdTZFTkJCZ2pub1pSZ2dPSW1uQlpVcndWVVgzR0RFbWF5V3M4cXlXeW5LaTJLM1g0TExja3d0MFV5QndPdDhpaEdRelhRNlZZd0JKS1dHbnNsemNqMjdKZXM?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xeVVwaXlrdTZFTkJCZ2pub1pSZ2dPSW1uQlpVcndWVVgzR0RFbWF5V3M4cXlXeW5LaTJLM1g0TExja3d0MFV5QndPdDhpaEdRelhRNlZZd0JKS1dHbnNsemNqMjdKZXM?oc=5\" target=\"_blank\">\"For a long time, Israel has been a global leader in cybersecurity, and I don't expect that to change\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CTech</font>",
+      "published": "Sun, 29 Nov 2026 09:54:00 GMT",
+      "score": 10.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "Why Corporate Mandates Are Key to Securing Distributed Enterprises - Cybersecurity Insiders",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTWdSelBncDIyYXZ5UGNBTGs3QjVGbFVIWUJSNDdvV0o2ZlFOZHNWc0ZIRUg5OFA1ZTltNmZLaDkxRlVzalJ3X3drRVk4dURGRTI3WVRWSXp1NkRGRThGMFgtLU9RM3FpOFNRV2tnSmZLNVNudnl3OS12REFEaHY3QVhtS2V0c3BkVHRpRUJpRGxQVzNNMHloTWF6eFZjYTFWbnZWdFhDWW9MUQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTWdSelBncDIyYXZ5UGNBTGs3QjVGbFVIWUJSNDdvV0o2ZlFOZHNWc0ZIRUg5OFA1ZTltNmZLaDkxRlVzalJ3X3drRVk4dURGRTI3WVRWSXp1NkRGRThGMFgtLU9RM3FpOFNRV2tnSmZLNVNudnl3OS12REFEaHY3QVhtS2V0c3BkVHRpRUJpRGxQVzNNMHloTWF6eFZjYTFWbnZWdFhDWW9MUQ?oc=5\" target=\"_blank\">Why Corporate Mandates Are Key to Securing Distributed Enterprises</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cybersecurity Insiders</font>",
+      "published": "Sun, 29 Nov 2026 07:39:03 GMT",
+      "score": 10.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "3 Cybersecurity Stocks to Watch as Energy Infrastructure Threats Rise - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTDNoQmFWbDAwRGQ0bzRWS1Q4NmFnLXF1Z1l4MnN1QmpvVnhSUDlxWFpOeW1lZXExdnhFa1JHRzRLWDNidk9lTlE2bHV0UGxocnBkbjhHcmdES05sMjFlbm82eTFoOXpUWUdJemdOeWpuVDJLOXVQSzJkRXJZSE9zdW11aFhILWdNYUc4Nl9WbkpHTGFFQlJIUDkzQVh0RUwx?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOTDNoQmFWbDAwRGQ0bzRWS1Q4NmFnLXF1Z1l4MnN1QmpvVnhSUDlxWFpOeW1lZXExdnhFa1JHRzRLWDNidk9lTlE2bHV0UGxocnBkbjhHcmdES05sMjFlbm82eTFoOXpUWUdJemdOeWpuVDJLOXVQSzJkRXJZSE9zdW11aFhILWdNYUc4Nl9WbkpHTGFFQlJIUDkzQVh0RUwx?oc=5\" target=\"_blank\">3 Cybersecurity Stocks to Watch as Energy Infrastructure Threats Rise</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+      "published": "Sun, 29 Nov 2026 08:08:47 GMT",
+      "score": 10.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "Urgent security fix issued for code vital to estimated 70% of all websites - ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTkhKRUU5X0xmTUNicTRMSmQxSzdPdGFROWpTdU9qLTE4WGNFb2NmOE9XUG14cFliVVZUQTNfX2c5dTlzOGxlSkZGNTRHOTVyTXRCU3prdmNMbVlUcUVtbE9laTh6bGpkQU9iSXpZamJaZ2pWSXMwU2hoNEV4REh4SklZN2cyTUNpUG1ZOThMQ2tNTTRkU1FTeXREc2xHN0ViMVHSAacBQVVfeXFMTjRfS0lLcE9XVmtIQlNOanRZcVBVV1ZXTEVMQWE2MkhvWnZpUGVKazM1dlg2aXcxeGtBLTF4R09JR3J1QXhWZTlfYnZ0T3YwUWM3ZENuUVpVZFVSTXU0T1NUa0RPVi1WVi1oUkpmRGJiMm52eS1pdGo1dVd0R1hDRWtyZ0E4ZVpzclRkc1piSXFmVnhCNks4MV96NEg2N2x4VURtb3Nyd2c?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPTkhKRUU5X0xmTUNicTRMSmQxSzdPdGFROWpTdU9qLTE4WGNFb2NmOE9XUG14cFliVVZUQTNfX2c5dTlzOGxlSkZGNTRHOTVyTXRCU3prdmNMbVlUcUVtbE9laTh6bGpkQU9iSXpZamJaZ2pWSXMwU2hoNEV4REh4SklZN2cyTUNpUG1ZOThMQ2tNTTRkU1FTeXREc2xHN0ViMVHSAacBQVVfeXFMTjRfS0lLcE9XVmtIQlNOanRZcVBVV1ZXTEVMQWE2MkhvWnZpUGVKazM1dlg2aXcxeGtBLTF4R09JR3J1QXhWZTlfYnZ0T3YwUWM3ZENuUVpVZFVSTXU0T1NUa0RPVi1WVi1oUkpmRGJiMm52eS1pdGo1dVd0R1hDRWtyZ0E4ZVpzclRkc1piSXFmVnhCNks4MV96NEg2N2x4VURtb3Nyd2c?oc=5\" target=\"_blank\">Urgent security fix issued for code vital to estimated 70% of all websites</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ABC News - Breaking News, Latest News and Videos</font>",
+      "published": "Sun, 29 Nov 2026 09:53:00 GMT",
+      "score": 10.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "Legislative briefing focuses on responsible AI policy, cybersecurity, and its role in government - Maui Now",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOemp1dkFUN2xHcFlnZG9xNkdIa184N0N2RjFLNHZSOXJCajBwbzAwYWpfdXllb1l5UFBzNjh5RV96bGJqRDlQbWhzb1RWRjN6TzBtMVVqbzBEREhkcFBOYlN3RlhhcG9pUjh4U2w4V2gtbmFaYmZSalJKWEhKZGIxaGJvRFhNMHlVNVBOeXB4bzYwQmNrSUtfMDFXb3NTdjVKcEFkdTFUSkpiMHNnNzJMMGt5dGM3bk9SUFZBanY0QmRRcG9k?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxOemp1dkFUN2xHcFlnZG9xNkdIa184N0N2RjFLNHZSOXJCajBwbzAwYWpfdXllb1l5UFBzNjh5RV96bGJqRDlQbWhzb1RWRjN6TzBtMVVqbzBEREhkcFBOYlN3RlhhcG9pUjh4U2w4V2gtbmFaYmZSalJKWEhKZGIxaGJvRFhNMHlVNVBOeXB4bzYwQmNrSUtfMDFXb3NTdjVKcEFkdTFUSkpiMHNnNzJMMGt5dGM3bk9SUFZBanY0QmRRcG9k?oc=5\" target=\"_blank\">Legislative briefing focuses on responsible AI policy, cybersecurity, and its role in government</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Maui Now</font>",
+      "published": "Sat, 28 Nov 2026 22:00:00 GMT",
+      "score": 10.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "Direct notifications to myColorado users affected by cybersecurity incident to go out Monday - Denver7",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNUpXWmcwV2tmU1FheXdsNVZWNXVGeTY5VmRPbmFzM1J2Zk9iS0hZLXNBVDJ5bE1ZeU1GQjJ1aU95WnBZTXl3RHZmaGdmTlFLRzR3QVFVR1pUSDFaeUVjNnhtOXQwZnM5UjlRRmVFRG5XalJhbXNKZ1IzZE5YU2pXWFJDb2FlclJKQkM1cHV0MVg0aGZyVGlnM3duemFRWnhybmhkek53M1NuUnIxeUM0NUVSdS1HN3ZzVnNBMV93ang1Zmplb3NRVEx2V3Y?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxNNUpXWmcwV2tmU1FheXdsNVZWNXVGeTY5VmRPbmFzM1J2Zk9iS0hZLXNBVDJ5bE1ZeU1GQjJ1aU95WnBZTXl3RHZmaGdmTlFLRzR3QVFVR1pUSDFaeUVjNnhtOXQwZnM5UjlRRmVFRG5XalJhbXNKZ1IzZE5YU2pXWFJDb2FlclJKQkM1cHV0MVg0aGZyVGlnM3duemFRWnhybmhkek53M1NuUnIxeUM0NUVSdS1HN3ZzVnNBMV93ang1Zmplb3NRVEx2V3Y?oc=5\" target=\"_blank\">Direct notifications to myColorado users affected by cybersecurity incident to go out Monday</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Denver7</font>",
+      "published": "Sat, 28 Nov 2026 20:36:09 GMT",
+      "score": 10.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "AI Labs Surge Remote Hiring for Cybersecurity and Reverse Engineering Talent at Up to 40/Hour + Video - Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9td0o0NkZFM256Y3ZMTDN0MXFWY3pjR1BqWEZUZUEwUWtIaFU5UDgzWTZRczI1bkU4bVpZ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiO0FVX3lxTE9td0o0NkZFM256Y3ZMTDN0MXFWY3pjR1BqWEZUZUEwUWtIaFU5UDgzWTZRczI1bkU4bVpZ?oc=5\" target=\"_blank\">AI Labs Surge Remote Hiring for Cybersecurity and Reverse Engineering Talent at Up to 40/Hour + Video</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Howl.Link</font>",
+      "published": "Sun, 29 Nov 2026 06:07:18 GMT",
+      "score": 10.0
     }
   ]
 }
