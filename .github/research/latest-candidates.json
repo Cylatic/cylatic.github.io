@@ -1,33 +1,9 @@
 {
-  "generated_at_utc": "2026-12-03T03:59:02.540518+00:00",
+  "generated_at_utc": "2026-12-04T05:21:20.595928+00:00",
   "publication_enabled": false,
   "editorial_note": "Candidates require human/editorial review and original technical work before publication.",
   "feed_errors": [],
   "candidates": [
-    {
-      "source": "CISA",
-      "title": "Nextgen Healthcare Mirth Connect",
-      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsma-26-335-01.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack.</strong></p> <p>The following versions of Nextgen Healthcare Mirth Connect are affected:</p> <ul> <li>BridgeLink &lt;26.3.1 (CVE-2026-128050, CVE-2026-128061, CVE-2026-128062)</li> </ul> <div class=\"csaf-table\"> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-priority=\"persist\">CVSS</th> <th role=\"columnheader\">Vendor</th> <th role=\"columnheader\">Equipment</th> </tr> </thead> <tbody> <tr> <td>v3 9.8</td> <td>Innovar Healthcare</td> <td>BridgeLink</td> </tr> </tbody> </table> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"sta",
-      "published": "Tue, 01 Dec 26 12:00:00 +0000",
-      "score": 32.0
-    },
-    {
-      "source": "CISA",
-      "title": "OFFIS DCMTK (DICOM Toolkit)",
-      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsma-26-335-02.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product.</strong></p> <p>The following versions of OFFIS DCMTK (DICOM Toolkit) are affected:</p> <ul> <li>Toolkit &gt;=3.5.4|&lt;=3.7.0 (CVE-2026-125130, CVE-2026-126500)</li> </ul> <div class=\"csaf-table\"> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-priority=\"persist\">CVSS</th> <th role=\"columnheader\">Vendor</th> <th role=\"columnheader\">Equipment</th> </tr> </thead> <tbody> <tr> <td>v3 9.1</td> <td>OFFIS DCMTK</td> <td>Toolkit</td> </tr> </tbody> </table> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"colu",
-      "published": "Tue, 01 Dec 26 12:00:00 +0000",
-      "score": 28.0
-    },
-    {
-      "source": "CISA",
-      "title": "WAGO OS Linux",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-335-01.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify root-owned PROFIBUS parameters, including device addressing and SSA settings.</strong></p> <p>The following versions of WAGO OS Linux are affected:</p> <ul> <li>custom wago_os_linux &lt;4.10.0 (70) installed on CC100 0751-9x01 (CVE-2026-80466, CVE-2026-88850)</li> <li>custom wago_os_linux &lt;4.10.0 (70) installed on Edge Controller 0752-8303-8000-0002 (CVE-2026-80466, CVE-2026-88850)</li> <li>custom wago_os_linux &lt;4.10.0 (70) installed on PFC100 G2 0750-811x-xxxx-xxxx (CVE-2026-80466, CVE-2026-88850)</li> <li>custom wago_os_linux &lt;4.10.0 (70) installed on PFC200 G2 0750-821x-xxx-xxx (CVE-2026-80466, CVE-2026-88850)</li> <li>custom wago_os_linux &lt;4.10.0 (70) in",
-      "published": "Tue, 01 Dec 26 12:00:00 +0000",
-      "score": 28.0
-    },
     {
       "source": "CISA",
       "title": "Defense Critical Infrastructure Community Coordination Guide",
@@ -38,6 +14,14 @@
     },
     {
       "source": "The Hacker News",
+      "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+      "summary": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and security researcher Duarte Santos published his full analysis on Tuesday. No confirmed attacks using the flaw have",
+      "published": "Thu, 03 Dec 2026 15:03:45 +0530",
+      "score": 21.0
+    },
+    {
+      "source": "The Hacker News",
       "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
       "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
       "summary": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4shell by Mohamed K. Fathy, head of cybersecurity at Robusta Technology Group. It's an incomplete fix",
@@ -45,20 +29,28 @@
       "score": 21.0
     },
     {
-      "source": "The Hacker News",
-      "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
-      "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
-      "summary": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain security company JFrog said today it identified 3,501 Hugging Face Spaces, the AI platform's hosted app pages, linked to 1,559",
-      "published": "Tue, 01 Dec 2026 18:06:27 +0530",
+      "source": "BleepingComputer",
+      "title": "Critical vBulletin flaw lets attackers run commands without logging in",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+      "summary": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
+      "published": "Thu, 03 Dec 2026 16:04:26 -0500",
       "score": 21.0
     },
     {
+      "source": "BleepingComputer",
+      "title": "UK announces ransomware payment ban for public sector orgs",
+      "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+      "summary": "The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks. [...]",
+      "published": "Thu, 03 Dec 2026 06:33:14 -0500",
+      "score": 20.0
+    },
+    {
       "source": "The Hacker News",
-      "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
-      "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
-      "summary": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, which was released on November 19, 2026. According to WP Rocket's website, the premium caching plugin is used by more",
-      "published": "Tue, 01 Dec 2026 11:50:22 +0530",
-      "score": 21.0
+      "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+      "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+      "summary": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to harvest cloud and AI-service credentials. \"In attempting to breach our systems, the malicious agent rotated through disposable accounts and proxies,",
+      "published": "Thu, 03 Dec 2026 14:26:46 +0530",
+      "score": 19.0
     },
     {
       "source": "The Hacker News",
@@ -85,20 +77,76 @@
       "score": 19.0
     },
     {
-      "source": "BleepingComputer",
-      "title": "HPE warns of hardcoded credentials in Networking COP platform",
-      "url": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
-      "summary": "Hewlett Packard Enterprise (HPE) released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform, including two maximum-severity hardcoded credentials flaws. [...]",
-      "published": "Wed, 02 Dec 2026 06:31:04 -0500",
+      "source": "SecurityWeek",
+      "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
+      "url": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
+      "summary": "<p>The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom.</p> <p>The post <a href=\"https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/\">Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "published": "Thu, 03 Dec 2026 16:51:28 +0000",
       "score": 19.0
     },
     {
+      "source": "SecurityWeek",
+      "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
+      "url": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
+      "summary": "<p>Accenture says the incident is limited to a service delivery environment for one client after INC claimed to steal 35 GB of data.</p> <p>The post <a href=\"https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/\">Accenture Responds to INC Ransomware Group’s Data Theft Claims</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "published": "Thu, 03 Dec 2026 12:01:49 +0000",
+      "score": 19.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "Cybersecurity Supply Chain Risk Management (C-SCRM) - CISA (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRHBwVURfdFNXaFpTdEF1TWM0dHQ0UFlmUFVycXpGbThsMGpVUXpQN1EwdUVLcmFJSW1wYko2dWxzYWVNNmFPU09zNGJSVEhOMzczZ2ZJYi1GTVJvdlpHZEVuTng0eUFyVkc1dEgzNUJwWDJsckZTd2JBQkRZSF9vNEZVR2tYU3dKV3E3M2NFSDBOOU9ON1FTZw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNRHBwVURfdFNXaFpTdEF1TWM0dHQ0UFlmUFVycXpGbThsMGpVUXpQN1EwdUVLcmFJSW1wYko2dWxzYWVNNmFPU09zNGJSVEhOMzczZ2ZJYi1GTVJvdlpHZEVuTng0eUFyVkc1dEgzNUJwWDJsckZTd2JBQkRZSF9vNEZVR2tYU3dKV3E3M2NFSDBOOU9ON1FTZw?oc=5\" target=\"_blank\">Cybersecurity Supply Chain Risk Management (C-SCRM)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CISA (.gov)</font>",
+      "published": "Thu, 03 Dec 2026 20:11:19 GMT",
+      "score": 19.0
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+      "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+      "summary": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe. \"Instead of a bogus MSI installer, the infostealer now arrives as a heavily obfuscated JScript file that unpacks a PowerShell stager, a small loader, a",
+      "published": "Thu, 03 Dec 2026 19:43:09 +0530",
+      "score": 18.0
+    },
+    {
       "source": "BleepingComputer",
-      "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
-      "summary": "AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services. Token Security examines the emergence of the \"checkpoint web\" and why AI agents need distinct identities, permissions, and accountability. [...]",
-      "published": "Wed, 02 Dec 2026 12:18:56 -0500",
+      "title": "Microsoft: November Windows updates break Autodesk cloud sync",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
+      "summary": "Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043). [...]",
+      "published": "Thu, 03 Dec 2026 05:20:08 -0500",
+      "score": 18.0
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "HPE Patches Critical Flaws in Central On-Premises Platform",
+      "url": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/",
+      "summary": "<p>Hardcoded credentials in the management platform could allow unauthenticated attackers to log in over SSH or obtain and/or modify sensitive information.</p> <p>The post <a href=\"https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/\">HPE Patches Critical Flaws in Central On-Premises Platform</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "published": "Thu, 03 Dec 2026 10:54:19 +0000",
+      "score": 18.0
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+      "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+      "summary": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires no credentials or user interaction. It comes into play only where fragmented IPv6 traffic reaches a vulnerable kernel.",
+      "published": "Thu, 03 Dec 2026 23:53:43 +0530",
       "score": 16.0
+    },
+    {
+      "source": "The Hacker News",
+      "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+      "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+      "summary": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it. Some are using AI to collect and sort stolen credentials. Others are hiding malicious code in places few people think to check. Even security checks are being used as bait,",
+      "published": "Thu, 03 Dec 2026 23:15:35 +0530",
+      "score": 16.0
+    },
+    {
+      "source": "CISA",
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "summary": "<p>CISA has added one new vulnerability to its&nbsp;<a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\">Known Exploited Vulnerabilities (KEV) Catalog</a>, based on evidence of active exploitation.</p> <ul type=\"disc\"> <li><a class=\"Hyperlink SCXW183119198 BCX8\" href=\"https://www.cve.org/CVERecord?id=CVE-2026-87887\" target=\"_blank\" rel=\"noreferrer noopener\"><u>CVE-2026-87887</u></a> Acronis Backup Incorrect Authorization Vulnerability</li> </ul> <p>This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise.</p> <p><a href=\"https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk\">Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk</a> establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and r",
+      "published": "Thu, 03 Dec 26 12:00:00 +0000",
+      "score": 15.0
     },
     {
       "source": "The Hacker News",
@@ -109,99 +157,51 @@
       "score": 15.0
     },
     {
-      "source": "The Hacker News",
-      "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-61500 (CVSS v4 score: 9.3) - A use of cryptographically weak pseudo-random number generator",
-      "published": "Tue, 01 Dec 2026 10:40:24 +0530",
+      "source": "BleepingComputer",
+      "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+      "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+      "summary": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]",
+      "published": "Thu, 03 Dec 2026 09:14:17 -0500",
       "score": 15.0
     },
     {
       "source": "BleepingComputer",
-      "title": "pCloud confirms hackers accessed encrypted password vaults",
-      "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
-      "summary": "pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack. [...]",
-      "published": "Wed, 02 Dec 2026 11:06:23 -0500",
+      "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+      "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+      "summary": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]",
+      "published": "Thu, 03 Dec 2026 08:30:00 -0500",
       "score": 15.0
     },
     {
       "source": "BleepingComputer",
-      "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
-      "summary": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]",
-      "published": "Tue, 01 Dec 2026 15:35:25 -0500",
+      "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
+      "summary": "Microsoft has confirmed that Windows 11 updates released since October 2026 are causing boot issues on systems with outdated PxHlpa64.sys drivers. [...]",
+      "published": "Thu, 03 Dec 2026 02:25:58 -0500",
       "score": 15.0
     },
     {
       "source": "Google News Cybersecurity",
-      "title": "Sec-ACE: Measuring What Cybersecurity Agents Can Actually Do - Cisco Blogs",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSy1iQnNFSUtZUURTUVRYd3BUVzVZb3luS0VtOWY1MzJKY1VsNUJYTG90eC1iSTBwTV9GQ2xkR1pyQl9kcnJ4U1lNSWR1QURFRHNHVVFyeEV5X05YVWlKV2lJdm5KOHJBM2djcmFkcDhuY3N1eHV2cDU2V0xBdERpVzBGNmJUS2NvUVlla3lB?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOSy1iQnNFSUtZUURTUVRYd3BUVzVZb3luS0VtOWY1MzJKY1VsNUJYTG90eC1iSTBwTV9GQ2xkR1pyQl9kcnJ4U1lNSWR1QURFRHNHVVFyeEV5X05YVWlKV2lJdm5KOHJBM2djcmFkcDhuY3N1eHV2cDU2V0xBdERpVzBGNmJUS2NvUVlla3lB?oc=5\" target=\"_blank\">Sec-ACE: Measuring What Cybersecurity Agents Can Actually Do</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cisco Blogs</font>",
-      "published": "Wed, 02 Dec 2026 14:05:01 GMT",
-      "score": 13.0
-    },
-    {
-      "source": "Google News Cybersecurity",
-      "title": "Agentic attacks, critical flaws fuel demand for incident response - Cybersecurity Dive",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQUVmYVJ2NERhajBNOVZRRHd0ZGNVQk1mZzFETTlJdU9ZYll0VUtOOURlbTVXdFVYS0xaSDlYMHlhZ1ZSbTA3MVBNdGtWaGFueW5reUgyVUE1V0hGaGNLQzRDLWNLMTBkeURiYUtlV0JPOFlNSzJYdEMzU19BS2ZkNzRVZFdvWWtpYlNjYmxlMW1HV3NtcEpYWVhOTTRCajNKczIyNQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPQUVmYVJ2NERhajBNOVZRRHd0ZGNVQk1mZzFETTlJdU9ZYll0VUtOOURlbTVXdFVYS0xaSDlYMHlhZ1ZSbTA3MVBNdGtWaGFueW5reUgyVUE1V0hGaGNLQzRDLWNLMTBkeURiYUtlV0JPOFlNSzJYdEMzU19BS2ZkNzRVZFdvWWtpYlNjYmxlMW1HV3NtcEpYWVhOTTRCajNKczIyNQ?oc=5\" target=\"_blank\">Agentic attacks, critical flaws fuel demand for incident response</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cybersecurity Dive</font>",
-      "published": "Wed, 02 Dec 2026 22:00:14 GMT",
-      "score": 13.0
-    },
-    {
-      "source": "Google News Cybersecurity",
-      "title": "Exclusive: New Cisco benchmark tests whether AI agents can do real cybersecurity work - SiliconANGLE",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSEwtRkluRUpKa1RNbEhlajlhT29tUVB4ZURPTUtkZ3BlRDlmeHRiNER4bUxkVFlfMkZhNGdrZ3Y3a3ZhZHl5WXByQ2wzZW1VTTc3WWxWdVp3VFRqaXdIdFdqQW93TGhDVmpCT294UGwxYlo1a2hKQXI1SkxBLTZ4ZDBUZjlONTN5UVVJX0xtYnl1dFRvOEpPYmVJNXQzOVg4Ml9LNHc4MW1JVUtETHFLSkY5YV9YbDZSb3Y0d3Fn?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxQSEwtRkluRUpKa1RNbEhlajlhT29tUVB4ZURPTUtkZ3BlRDlmeHRiNER4bUxkVFlfMkZhNGdrZ3Y3a3ZhZHl5WXByQ2wzZW1VTTc3WWxWdVp3VFRqaXdIdFdqQW93TGhDVmpCT294UGwxYlo1a2hKQXI1SkxBLTZ4ZDBUZjlONTN5UVVJX0xtYnl1dFRvOEpPYmVJNXQzOVg4Ml9LNHc4MW1JVUtETHFLSkY5YV9YbDZSb3Y0d3Fn?oc=5\" target=\"_blank\">Exclusive: New Cisco benchmark tests whether AI agents can do real cybersecurity work</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SiliconANGLE</font>",
-      "published": "Wed, 02 Dec 2026 14:00:00 GMT",
+      "title": "Cisco Unveils Sec-ACE Benchmark for Cybersecurity AI - THE ELEC, Korea Electronics Industry Media",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kZmpaOVZzQTdOWnZHQXBKdkFLMDhjMUtjaWx3dlRCQTlianFhWkVmeEQzZVZvWXhiX1hLNmtWWUllRUd1NFhzMHZWN0JoTjRFWkRBRkIwRHNPc0tfNHdRT2hBYnlqaWc?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kZmpaOVZzQTdOWnZHQXBKdkFLMDhjMUtjaWx3dlRCQTlianFhWkVmeEQzZVZvWXhiX1hLNmtWWUllRUd1NFhzMHZWN0JoTjRFWkRBRkIwRHNPc0tfNHdRT2hBYnlqaWc?oc=5\" target=\"_blank\">Cisco Unveils Sec-ACE Benchmark for Cybersecurity AI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">THE ELEC, Korea Electronics Industry Media</font>",
+      "published": "Fri, 04 Dec 2026 01:20:13 GMT",
       "score": 13.0
     },
     {
       "source": "The Hacker News",
-      "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
-      "url": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
-      "summary": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from the bottom up, and that gap shapes how those teams think about security. People get so wrapped up in the complexity of these technologies that they",
-      "published": "Wed, 02 Dec 2026 17:00:00 +0530",
+      "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+      "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, CVE-2026-87887 (CVSS score: 7.5), has been",
+      "published": "Fri, 04 Dec 2026 09:49:14 +0530",
       "score": 12.0
     },
     {
       "source": "The Hacker News",
-      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
-      "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
-      "summary": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server. Campaigns distributing the malware have targeted Android device users in Romania and the U.A.E. toward the end of September and beginning of October 2026, according to Slovak cybersecurity",
-      "published": "Wed, 02 Dec 2026 14:56:17 +0530",
-      "score": 12.0
-    },
-    {
-      "source": "The Hacker News",
-      "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
-      "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
-      "summary": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system. \"A vulnerability in older versions of iOS allows malware to compromise your iPhone simply by visiting a malicious website, putting all your apps, including WhatsApp, at",
-      "published": "Tue, 01 Dec 2026 22:20:26 +0530",
-      "score": 12.0
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
-      "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
-      "summary": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday. The 18-year-old bug, tracked as CVE-2026-97631, allows an attacker who can reach a machine over the network while it boots to run code on it before the operating system loads. In lab",
-      "published": "Tue, 01 Dec 2026 22:01:45 +0530",
-      "score": 12.0
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
-      "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
-      "summary": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach. After one approval from the developer, a later update to that kit could send their real Anthropic, OpenAI, or GitHub key to a server the attacker controls, with no new prompt, Endor Labs",
-      "published": "Tue, 01 Dec 2026 21:10:23 +0530",
-      "score": 12.0
-    },
-    {
-      "source": "The Hacker News",
-      "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
-      "url": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
-      "summary": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses. Security leaders face a difficult balancing act: maintaining high detection standards, meeting SLAs, retaining skilled analysts, and protecting profit margins in an increasingly competitive market. Hiring more",
-      "published": "Tue, 01 Dec 2026 17:03:30 +0530",
+      "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+      "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+      "summary": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action. The one requirement is network access to the controller's online services, the interface used to program and manage it. Thirteen of the 26 affected products have a fixed version",
+      "published": "Thu, 03 Dec 2026 23:13:10 +0530",
       "score": 12.0
     }
   ]
