@@ -1,48 +1,16 @@
 {
-  "generated_at_utc": "2026-12-05T13:29:35.217715+00:00",
+  "generated_at_utc": "2026-12-06T13:42:33.533841+00:00",
   "publication_enabled": false,
   "editorial_note": "Candidates require human/editorial review and original technical work before publication.",
   "feed_errors": [],
   "candidates": [
     {
-      "source": "BleepingComputer",
-      "title": "Hackers now exploiting critical Veeam flaws patched in August",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-      "summary": "Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]",
-      "published": "Fri, 04 Dec 2026 05:50:25 -0500",
-      "score": 29.0
-    },
-    {
-      "source": "The Hacker News",
-      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-      "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
-      "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme. As part of the National Cyber Action Plan due to be announced later this month, hospitals, councils, and schools will be banned from paying ransoms",
-      "published": "Fri, 04 Dec 2026 12:38:57 +0530",
-      "score": 28.0
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "UK Advances Targeted Ransomware Payment Ban",
-      "url": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
-      "summary": "<p>Public sector organizations and critical infrastructure operators will be banned from paying ransoms, and larger firms must report attacks.</p> <p>The post <a href=\"https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/\">UK Advances Targeted Ransomware Payment Ban</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-      "published": "Fri, 04 Dec 2026 10:42:06 +0000",
-      "score": 27.0
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-      "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
-      "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
-      "published": "Fri, 04 Dec 2026 02:37:14 -0500",
+      "source": "Google News Cybersecurity",
+      "title": "UK Moves to Ban Ransomware Payments by Public Sector and Critical Infrastructure Operators - Homeland Security Today",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOS2FxelRFMVBWb2JNYmdHMlhrcUVJNTh2c3h3Z0V4d1J6SHFHWUx1aVlCcU1DNFlqV0YwMnlYQmo3bU9vZlRUX0p3bU12dlZpWVk4SVUyVTQwQmw0Tm9GMVlTQkNHTEpVUnMzdEEwODlFdlItdnd0TC1yZng4T3M5TnpCSkhOMlJzcHdiUGZndmRzV1I2UTRpazNRR09zVm44SUg2NXhyMWhldnV2UTQwNlpuTEZ4MnlYZGx3MmJRV0VScENjMzFRSEFublFrN3dTRUpFaUVYVm01bHNBazJtUUpDOA?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxOS2FxelRFMVBWb2JNYmdHMlhrcUVJNTh2c3h3Z0V4d1J6SHFHWUx1aVlCcU1DNFlqV0YwMnlYQmo3bU9vZlRUX0p3bU12dlZpWVk4SVUyVTQwQmw0Tm9GMVlTQkNHTEpVUnMzdEEwODlFdlItdnd0TC1yZng4T3M5TnpCSkhOMlJzcHdiUGZndmRzV1I2UTRpazNRR09zVm44SUg2NXhyMWhldnV2UTQwNlpuTEZ4MnlYZGx3MmJRV0VScENjMzFRSEFublFrN3dTRUpFaUVYVm01bHNBazJtUUpDOA?oc=5\" target=\"_blank\">UK Moves to Ban Ransomware Payments by Public Sector and Critical Infrastructure Operators</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Homeland Security Today</font>",
+      "published": "Sat, 05 Dec 2026 15:52:39 GMT",
       "score": 26.0
-    },
-    {
-      "source": "CISA",
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "summary": "<div class=\"OutlineElement Ltr SCXW1462417 BCX8\"> <p>CISA has added three new vulnerabilities to its <a class=\"Hyperlink SCXW1462417 BCX8\" href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\" rel=\"noreferrer noopener\"><u>Known Exploited Vulnerabilities (KEV) Catalog</u></a>, based on evidence of active exploitation.</p> <div class=\"ListContainerWrapper SCXW129498037 BCX8\"> <ul> <li> <div class=\"ListContainerWrapper SCXW233858518 BCX8\"> <p lang=\"EN-US\"><a class=\"Hyperlink SCXW233858518 BCX8\" href=\"https://www.cve.org/CVERecord?id=CVE-2026-80325\" target=\"_blank\" rel=\"noreferrer noopener\"><u>CVE-2026-80325</u></a> Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability</p> </div> </li> <li> <div class=\"ListContainerWrapper SCXW233858518 BCX8\"> <p lang=\"EN-US\"><a class=\"Hyperlink SCXW233858518 BCX8\" href=\"https://www.cve.org/CVERecord?id=CVE-2026-80326\" target=\"_blank\" rel=\"noreferrer noopener\"><u>CVE-2026-80326</u></a> Ping Identity PingIDM",
-      "published": "Fri, 04 Dec 26 12:00:00 +0000",
-      "score": 25.0
     },
     {
       "source": "The Hacker News",
@@ -53,14 +21,6 @@
       "score": 25.0
     },
     {
-      "source": "SecurityWeek",
-      "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
-      "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
-      "summary": "<p>A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure.</p> <p>The post <a href=\"https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/\">Another Acronis Backup Plugin Zero-Day Exploited in Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-      "published": "Fri, 04 Dec 2026 08:02:45 +0000",
-      "score": 23.0
-    },
-    {
       "source": "BleepingComputer",
       "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
       "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
@@ -69,52 +29,44 @@
       "score": 21.0
     },
     {
-      "source": "BleepingComputer",
-      "title": "Critical vBulletin flaw lets attackers run commands without logging in",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
-      "summary": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
-      "published": "Thu, 03 Dec 2026 16:04:26 -0500",
-      "score": 21.0
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
-      "url": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
-      "summary": "<p>The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom.</p> <p>The post <a href=\"https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/\">Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-      "published": "Thu, 03 Dec 2026 16:51:28 +0000",
-      "score": 19.0
-    },
-    {
       "source": "The Hacker News",
-      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
-      "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
-      "summary": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe. \"Instead of a bogus MSI installer, the infostealer now arrives as a heavily obfuscated JScript file that unpacks a PowerShell stager, a small loader, a",
-      "published": "Thu, 03 Dec 2026 19:43:09 +0530",
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.",
+      "published": "Sat, 05 Dec 2026 22:58:53 +0530",
+      "score": 20.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "TSA’s Resilient SI Initiative Brings Together Cybersecurity and AI Companies to Protect U.S. Critical Infrastructure - Homeland Security Today",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPQ2Z6SllVT3FFaDloZ1pKX19Xc0V3ajlqeTBHM3FOOGhmOVE5NlBBYlg2Si1jay02WmVVSmNLNWJuQTlmRGRyUEtDRHpzazJIaWJVYzE5OUdNZnhYdkpJSHFDR3VvMEk5dlF0cmVxQ3VaYXU4MDRqdl9hZldRRm1vRFRKRU5tZ2JwVm9GVDFkVmpOOEplTTJjcWtEWUl1VWpzTEx0RHBJVnR2SFRQSTE3dkllblBnY3hEU1NfRHRiZTlXSE0xbVM0LUxiRVVZSTJTRmxDcXhKN09QTjFXQTlRMmhVM3U5ZWo5S25aemwzbHhwanJ0VjFWeVhoZmlJTjZuQXRBUThZNFROSGZq?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAJBVV95cUxPQ2Z6SllVT3FFaDloZ1pKX19Xc0V3ajlqeTBHM3FOOGhmOVE5NlBBYlg2Si1jay02WmVVSmNLNWJuQTlmRGRyUEtDRHpzazJIaWJVYzE5OUdNZnhYdkpJSHFDR3VvMEk5dlF0cmVxQ3VaYXU4MDRqdl9hZldRRm1vRFRKRU5tZ2JwVm9GVDFkVmpOOEplTTJjcWtEWUl1VWpzTEx0RHBJVnR2SFRQSTE3dkllblBnY3hEU1NfRHRiZTlXSE0xbVM0LUxiRVVZSTJTRmxDcXhKN09QTjFXQTlRMmhVM3U5ZWo5S25aemwzbHhwanJ0VjFWeVhoZmlJTjZuQXRBUThZNFROSGZq?oc=5\" target=\"_blank\">TSA’s Resilient SI Initiative Brings Together Cybersecurity and AI Companies to Protect U.S. Critical Infrastructure</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Homeland Security Today</font>",
+      "published": "Sat, 05 Dec 2026 16:15:23 GMT",
+      "score": 18.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "Pentagon Pushes Cybersecurity for Weapon Systems and Critical Infrastructure - Israel Defense",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fRVh4S0sydjJQMVlEdHk1Wm4tWmgxSjNSQWcxZ1hVR0Y4YzExejFYbFdfdVVFeXdWekEtYnF4NDVWcVlDRWVXMXc3bnJEWXJlbUZHZmRWRVI?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fRVh4S0sydjJQMVlEdHk1Wm4tWmgxSjNSQWcxZ1hVR0Y4YzExejFYbFdfdVVFeXdWekEtYnF4NDVWcVlDRWVXMXc3bnJEWXJlbUZHZmRWRVI?oc=5\" target=\"_blank\">Pentagon Pushes Cybersecurity for Weapon Systems and Critical Infrastructure</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Israel Defense</font>",
+      "published": "Sun, 06 Dec 2026 12:00:26 GMT",
+      "score": 18.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "MINNEAPOLIMEDIA NEWS | Minnesota Authorizes Approximately $365,000 in Disaster Assistance for Winona County Following Two Ransomware Attacks - MinneapoliMedia",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPc1paSkZBR2czLUdocnlWWXYxaGRoVktZU1RXUnFWdlN3WGEyaXMtSHd6YlpFZkJTRjF4d1l5TE55VXRaUnFwRjU2Q0dNd3o3LUpJUVhxc1JjeWgtUkIzUGJGdEhhMm44T1hJVjhPR3RpeUhTaENLRy0zT1FsY0dIS1VIc0xZaklFNm12TlRGakVoSll4ZGRTNEhsaWMtdS03WFJDOTU2TU1uZEJfMF9nRDZNbTlSTzNKdGMyWVBBaDVmMDV5T2lCRTZpbw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxPc1paSkZBR2czLUdocnlWWXYxaGRoVktZU1RXUnFWdlN3WGEyaXMtSHd6YlpFZkJTRjF4d1l5TE55VXRaUnFwRjU2Q0dNd3o3LUpJUVhxc1JjeWgtUkIzUGJGdEhhMm44T1hJVjhPR3RpeUhTaENLRy0zT1FsY0dIS1VIc0xZaklFNm12TlRGakVoSll4ZGRTNEhsaWMtdS03WFJDOTU2TU1uZEJfMF9nRDZNbTlSTzNKdGMyWVBBaDVmMDV5T2lCRTZpbw?oc=5\" target=\"_blank\">MINNEAPOLIMEDIA NEWS | Minnesota Authorizes Approximately $365,000 in Disaster Assistance for Winona County Following Two Ransomware Attacks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MinneapoliMedia</font>",
+      "published": "Sun, 06 Dec 2026 07:21:35 GMT",
       "score": 18.0
     },
     {
       "source": "The Hacker News",
-      "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
-      "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-      "summary": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires no credentials or user interaction. It comes into play only where fragmented IPv6 traffic reaches a vulnerable kernel.",
-      "published": "Thu, 03 Dec 2026 23:53:43 +0530",
-      "score": 16.0
-    },
-    {
-      "source": "The Hacker News",
-      "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
-      "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
-      "summary": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it. Some are using AI to collect and sort stolen credentials. Others are hiding malicious code in places few people think to check. Even security checks are being used as bait,",
-      "published": "Thu, 03 Dec 2026 23:15:35 +0530",
-      "score": 16.0
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "OpenEMR healthcare software bugs exploited for credential theft",
-      "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-      "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
-      "published": "Fri, 04 Dec 2026 08:05:24 -0500",
-      "score": 16.0
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The weaknesses are in the underlying mathematics and have always existed,\" the companies said. According to",
+      "published": "Sat, 05 Dec 2026 23:42:30 +0530",
+      "score": 15.0
     },
     {
       "source": "The Hacker News",
@@ -133,60 +85,12 @@
       "score": 15.0
     },
     {
-      "source": "The Hacker News",
-      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-      "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-      "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed. Operation ShadowCloud is the moniker assigned to a cyber attack cluster that has targeted government sectors in Asia and Africa using backdoors",
-      "published": "Fri, 04 Dec 2026 17:32:04 +0530",
+      "source": "BleepingComputer",
+      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+      "published": "Sat, 05 Dec 2026 14:29:11 -0500",
       "score": 15.0
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-      "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-      "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says it will stop sending prompts like these. It described the responses on Wednesday as a security countermeasure against suspected automated abuse. Its",
-      "published": "Fri, 04 Dec 2026 17:06:14 +0530",
-      "score": 15.0
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Acquia Data Breach Puts Customer Credentials at Risk",
-      "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
-      "summary": "<p>The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines.</p> <p>The post <a href=\"https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/\">Acquia Data Breach Puts Customer Credentials at Risk</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-      "published": "Fri, 04 Dec 2026 11:34:01 +0000",
-      "score": 15.0
-    },
-    {
-      "source": "Google News Cybersecurity",
-      "title": "Cybersecurity pros are in a pressure cooker — and living for it - Business Insider",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLWRHZGJCc25fR2Y0cjIwSDJxOG9jQ0ExeDVfVERsaUx1NlV4TFN3anB0ajNTT3hLbnVpNHZaeVdPVFg0ZU1heUQ0aF9nYzdYTWtZZDlneVFXcWJsdHBSeEgzN1Q1QTgtTk1aVlhtMW5Ec2tQYU1rN0ZuOVUyT1ZBVE84RXBpMi00QzdFLQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxQLWRHZGJCc25fR2Y0cjIwSDJxOG9jQ0ExeDVfVERsaUx1NlV4TFN3anB0ajNTT3hLbnVpNHZaeVdPVFg0ZU1heUQ0aF9nYzdYTWtZZDlneVFXcWJsdHBSeEgzN1Q1QTgtTk1aVlhtMW5Ec2tQYU1rN0ZuOVUyT1ZBVE84RXBpMi00QzdFLQ?oc=5\" target=\"_blank\">Cybersecurity pros are in a pressure cooker — and living for it</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Business Insider</font>",
-      "published": "Sat, 05 Dec 2026 10:54:00 GMT",
-      "score": 15.0
-    },
-    {
-      "source": "Google News Cybersecurity",
-      "title": "The Case for Cybersecurity Stock Fortinet Getting a Billings Bump in 2027 - Barron's",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWWpGTFMyS0tzOWM2ZEFldnlPTTZGS01LYlgxak9qV3IwN1NfNlRYd3lIQjNhRDZpWUxiZWtGVWZ1dXFrQkZxREJjc1FnRDJrdFZLck80ZEtzYmg2UFlHYzBTRmpTcm5Jdl9tWjZ0ZTJYcHdxX0o1enJCZHhkLVBXUlg1UTNIMmhOaEJnTw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxQWWpGTFMyS0tzOWM2ZEFldnlPTTZGS01LYlgxak9qV3IwN1NfNlRYd3lIQjNhRDZpWUxiZWtGVWZ1dXFrQkZxREJjc1FnRDJrdFZLck80ZEtzYmg2UFlHYzBTRmpTcm5Jdl9tWjZ0ZTJYcHdxX0o1enJCZHhkLVBXUlg1UTNIMmhOaEJnTw?oc=5\" target=\"_blank\">The Case for Cybersecurity Stock Fortinet Getting a Billings Bump in 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Barron's</font>",
-      "published": "Fri, 04 Dec 2026 22:04:00 GMT",
-      "score": 14.0
-    },
-    {
-      "source": "Google News Cybersecurity",
-      "title": "DHS releases $653M RFP for network, cloud and cyber contract - Federal News Network",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUmVPanZnVzUtaGNsNHFENG5oQ1dvaFNCWWtULXY2bEtGMXdUdllpemc5cmN5UndMSkhEeFRKQ3A2ck9PR21iUnQycldpb1VodUczUDZKRkFaWnVDYkV5OE1Hc2Z1c1k5M3FrRkprRmFkNjJwVTFJdFNWNmNFR2YtVEVuMThCUkVLMkM4aElZME96cEtrcWxPRW5RTmRXcjRSRXJwcEtNUmNDV3VLYlFQS0RR?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPUmVPanZnVzUtaGNsNHFENG5oQ1dvaFNCWWtULXY2bEtGMXdUdllpemc5cmN5UndMSkhEeFRKQ3A2ck9PR21iUnQycldpb1VodUczUDZKRkFaWnVDYkV5OE1Hc2Z1c1k5M3FrRkprRmFkNjJwVTFJdFNWNmNFR2YtVEVuMThCUkVLMkM4aElZME96cEtrcWxPRW5RTmRXcjRSRXJwcEtNUmNDV3VLYlFQS0RR?oc=5\" target=\"_blank\">DHS releases $653M RFP for network, cloud and cyber contract</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Federal News Network</font>",
-      "published": "Sat, 05 Dec 2026 04:47:46 GMT",
-      "score": 13.0
-    },
-    {
-      "source": "Google News Cybersecurity",
-      "title": "Cyber Security & Cloud Expo Global 2027 - Biometric Update",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWThleEczYU5fMjRLUTBMNk9SYjQzekY2VldpZzRSQjNxT0ItQXRXX1FUWFBTNWliQkhfckdpLUozd3I2R3pPMTBKWi1Sb3BOZjhRNjFwYUY2eE1QWEVrNXhaLUpMcVB0ODdYcHlCNWh6eUdkT1NhT3hXVU9BUzZsNExB?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNWThleEczYU5fMjRLUTBMNk9SYjQzekY2VldpZzRSQjNxT0ItQXRXX1FUWFBTNWliQkhfckdpLUozd3I2R3pPMTBKWi1Sb3BOZjhRNjFwYUY2eE1QWEVrNXhaLUpMcVB0ODdYcHlCNWh6eUdkT1NhT3hXVU9BUzZsNExB?oc=5\" target=\"_blank\">Cyber Security & Cloud Expo Global 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Biometric Update</font>",
-      "published": "Sat, 05 Dec 2026 10:30:00 GMT",
-      "score": 13.0
     },
     {
       "source": "The Hacker News",
@@ -203,6 +107,102 @@
       "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on the app marketplace under the name MySupport and targeted iPhone users in Italy. Statistics",
       "published": "Sat, 05 Dec 2026 11:25:22 +0530",
       "score": 12.0
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+      "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+      "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky. The exact initial infection vector remains unknown. EAGERBEE (",
+      "published": "Fri, 04 Dec 2026 21:46:11 +0530",
+      "score": 12.0
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Mixpanel discloses new security breach impacting customers",
+      "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+      "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+      "published": "Sat, 05 Dec 2026 15:33:30 -0500",
+      "score": 12.0
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "GL.iNet admits using reverse shells on routers during breach response",
+      "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+      "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
+      "published": "Sat, 05 Dec 2026 10:05:15 -0500",
+      "score": 12.0
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+      "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+      "summary": "[...]",
+      "published": "Sat, 05 Dec 2026 09:10:19 -0500",
+      "score": 12.0
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "G.SKILL website hacked to distribute malware in software downloads",
+      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+      "published": "Fri, 04 Dec 2026 16:56:42 -0500",
+      "score": 12.0
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+      "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+      "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
+      "published": "Fri, 04 Dec 2026 13:09:49 -0500",
+      "score": 12.0
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+      "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+      "summary": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
+      "published": "Fri, 04 Dec 2026 10:00:10 -0500",
+      "score": 12.0
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+      "summary": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
+      "published": "Fri, 04 Dec 2026 09:15:23 -0500",
+      "score": 12.0
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+      "url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+      "summary": "<p>She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions.</p> <p>The post <a href=\"https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/\">British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "published": "Sat, 05 Dec 2026 18:48:22 +0000",
+      "score": 11.0
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
+      "url": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
+      "summary": "<p>Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw.</p> <p>The post <a href=\"https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/\">In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "published": "Fri, 04 Dec 2026 15:13:53 +0000",
+      "score": 11.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "First Trust NASDAQ Cybersecurity ETF (CIBR) stock price, news, quote and history - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KVmo5cENNOFg1VE5sNUdlUDRNTnV2NHQ4TjFxYkpsN2Z0c2t0NWVHblVPb204SHJ2S1ZfQU1xN0RyRUQ5VWtnblVBa0VxV1A0Qnc?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KVmo5cENNOFg1VE5sNUdlUDRNTnV2NHQ4TjFxYkpsN2Z0c2t0NWVHblVPb204SHJ2S1ZfQU1xN0RyRUQ5VWtnblVBa0VxV1A0Qnc?oc=5\" target=\"_blank\">First Trust NASDAQ Cybersecurity ETF (CIBR) stock price, news, quote and history</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance UK</font>",
+      "published": "Sun, 06 Dec 2026 11:30:47 GMT",
+      "score": 10.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "South Africa’s Transnet declares force majeure after cybersecurity incident - SRN News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWVBfaFBpUXpZSElfRTc1SlBWOEwwcnJDNVBqdEt5TEdXM1F6UUd6dWZxSkpUenQ1TmZIbGlmQ3VSRlpqamRlWVZZbkN4S0l3T1o3eHZpUmtCbi1CRkpuUGI3MjRpSXFBSllnWDFQQVJPRGRrR2hOeUNaT1BoV3EwWTJGRTdMZmVGVWlNdTc0R1B1N3lOandQT0RkMA?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPWVBfaFBpUXpZSElfRTc1SlBWOEwwcnJDNVBqdEt5TEdXM1F6UUd6dWZxSkpUenQ1TmZIbGlmQ3VSRlpqamRlWVZZbkN4S0l3T1o3eHZpUmtCbi1CRkpuUGI3MjRpSXFBSllnWDFQQVJPRGRrR2hOeUNaT1BoV3EwWTJGRTdMZmVGVWlNdTc0R1B1N3lOandQT0RkMA?oc=5\" target=\"_blank\">South Africa’s Transnet declares force majeure after cybersecurity incident</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SRN News</font>",
+      "published": "Sun, 06 Dec 2026 13:29:10 GMT",
+      "score": 10.0
     }
   ]
 }
