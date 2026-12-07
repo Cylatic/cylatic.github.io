@@ -1,32 +1,56 @@
 {
-  "generated_at_utc": "2026-12-06T13:42:33.533841+00:00",
+  "generated_at_utc": "2026-12-07T15:44:11.536073+00:00",
   "publication_enabled": false,
   "editorial_note": "Candidates require human/editorial review and original technical work before publication.",
   "feed_errors": [],
   "candidates": [
     {
-      "source": "Google News Cybersecurity",
-      "title": "UK Moves to Ban Ransomware Payments by Public Sector and Critical Infrastructure Operators - Homeland Security Today",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOS2FxelRFMVBWb2JNYmdHMlhrcUVJNTh2c3h3Z0V4d1J6SHFHWUx1aVlCcU1DNFlqV0YwMnlYQmo3bU9vZlRUX0p3bU12dlZpWVk4SVUyVTQwQmw0Tm9GMVlTQkNHTEpVUnMzdEEwODlFdlItdnd0TC1yZng4T3M5TnpCSkhOMlJzcHdiUGZndmRzV1I2UTRpazNRR09zVm44SUg2NXhyMWhldnV2UTQwNlpuTEZ4MnlYZGx3MmJRV0VScENjMzFRSEFublFrN3dTRUpFaUVYVm01bHNBazJtUUpDOA?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxOS2FxelRFMVBWb2JNYmdHMlhrcUVJNTh2c3h3Z0V4d1J6SHFHWUx1aVlCcU1DNFlqV0YwMnlYQmo3bU9vZlRUX0p3bU12dlZpWVk4SVUyVTQwQmw0Tm9GMVlTQkNHTEpVUnMzdEEwODlFdlItdnd0TC1yZng4T3M5TnpCSkhOMlJzcHdiUGZndmRzV1I2UTRpazNRR09zVm44SUg2NXhyMWhldnV2UTQwNlpuTEZ4MnlYZGx3MmJRV0VScENjMzFRSEFublFrN3dTRUpFaUVYVm01bHNBazJtUUpDOA?oc=5\" target=\"_blank\">UK Moves to Ban Ransomware Payments by Public Sector and Critical Infrastructure Operators</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Homeland Security Today</font>",
-      "published": "Sat, 05 Dec 2026 15:52:39 GMT",
-      "score": 26.0
+      "source": "BleepingComputer",
+      "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+      "published": "Mon, 07 Dec 2026 04:34:17 -0500",
+      "score": 36.0
     },
     {
       "source": "The Hacker News",
-      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them. The vulnerabilities are listed below - CVE-2026-80325 (CVSS score: 9.3)",
-      "published": "Sat, 05 Dec 2026 11:21:09 +0530",
-      "score": 25.0
+      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+      "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity. \"Successful exploitation could allow an attacker to execute code on affected devices over a network.",
+      "published": "Mon, 07 Dec 2026 18:26:26 +0530",
+      "score": 30.0
+    },
+    {
+      "source": "The Hacker News",
+      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+      "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+      "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met. The flaw, tracked as CVE-2026-145693 (CVSS score: 9.3), affects",
+      "published": "Mon, 07 Dec 2026 11:46:21 +0530",
+      "score": 27.0
     },
     {
       "source": "BleepingComputer",
-      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-      "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
-      "published": "Fri, 04 Dec 2026 14:18:19 -0500",
-      "score": 21.0
+      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+      "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+      "published": "Mon, 07 Dec 2026 03:30:41 -0500",
+      "score": 27.0
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+      "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+      "summary": "<p>The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf.</p> <p>The post <a href=\"https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/\">Microsoft Warns of Exploited Exchange Zero-Day</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "published": "Mon, 07 Dec 2026 07:48:45 +0000",
+      "score": 26.0
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+      "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+      "summary": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's launch and how compromised gaming PCs can expose corporate credentials and sessions. [...]",
+      "published": "Mon, 07 Dec 2026 10:00:10 -0500",
+      "score": 22.0
     },
     {
       "source": "The Hacker News",
@@ -37,28 +61,12 @@
       "score": 20.0
     },
     {
-      "source": "Google News Cybersecurity",
-      "title": "TSA’s Resilient SI Initiative Brings Together Cybersecurity and AI Companies to Protect U.S. Critical Infrastructure - Homeland Security Today",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPQ2Z6SllVT3FFaDloZ1pKX19Xc0V3ajlqeTBHM3FOOGhmOVE5NlBBYlg2Si1jay02WmVVSmNLNWJuQTlmRGRyUEtDRHpzazJIaWJVYzE5OUdNZnhYdkpJSHFDR3VvMEk5dlF0cmVxQ3VaYXU4MDRqdl9hZldRRm1vRFRKRU5tZ2JwVm9GVDFkVmpOOEplTTJjcWtEWUl1VWpzTEx0RHBJVnR2SFRQSTE3dkllblBnY3hEU1NfRHRiZTlXSE0xbVM0LUxiRVVZSTJTRmxDcXhKN09QTjFXQTlRMmhVM3U5ZWo5S25aemwzbHhwanJ0VjFWeVhoZmlJTjZuQXRBUThZNFROSGZq?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAJBVV95cUxPQ2Z6SllVT3FFaDloZ1pKX19Xc0V3ajlqeTBHM3FOOGhmOVE5NlBBYlg2Si1jay02WmVVSmNLNWJuQTlmRGRyUEtDRHpzazJIaWJVYzE5OUdNZnhYdkpJSHFDR3VvMEk5dlF0cmVxQ3VaYXU4MDRqdl9hZldRRm1vRFRKRU5tZ2JwVm9GVDFkVmpOOEplTTJjcWtEWUl1VWpzTEx0RHBJVnR2SFRQSTE3dkllblBnY3hEU1NfRHRiZTlXSE0xbVM0LUxiRVVZSTJTRmxDcXhKN09QTjFXQTlRMmhVM3U5ZWo5S25aemwzbHhwanJ0VjFWeVhoZmlJTjZuQXRBUThZNFROSGZq?oc=5\" target=\"_blank\">TSA’s Resilient SI Initiative Brings Together Cybersecurity and AI Companies to Protect U.S. Critical Infrastructure</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Homeland Security Today</font>",
-      "published": "Sat, 05 Dec 2026 16:15:23 GMT",
-      "score": 18.0
-    },
-    {
-      "source": "Google News Cybersecurity",
-      "title": "Pentagon Pushes Cybersecurity for Weapon Systems and Critical Infrastructure - Israel Defense",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fRVh4S0sydjJQMVlEdHk1Wm4tWmgxSjNSQWcxZ1hVR0Y4YzExejFYbFdfdVVFeXdWekEtYnF4NDVWcVlDRWVXMXc3bnJEWXJlbUZHZmRWRVI?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fRVh4S0sydjJQMVlEdHk1Wm4tWmgxSjNSQWcxZ1hVR0Y4YzExejFYbFdfdVVFeXdWekEtYnF4NDVWcVlDRWVXMXc3bnJEWXJlbUZHZmRWRVI?oc=5\" target=\"_blank\">Pentagon Pushes Cybersecurity for Weapon Systems and Critical Infrastructure</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Israel Defense</font>",
-      "published": "Sun, 06 Dec 2026 12:00:26 GMT",
-      "score": 18.0
-    },
-    {
-      "source": "Google News Cybersecurity",
-      "title": "MINNEAPOLIMEDIA NEWS | Minnesota Authorizes Approximately $365,000 in Disaster Assistance for Winona County Following Two Ransomware Attacks - MinneapoliMedia",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPc1paSkZBR2czLUdocnlWWXYxaGRoVktZU1RXUnFWdlN3WGEyaXMtSHd6YlpFZkJTRjF4d1l5TE55VXRaUnFwRjU2Q0dNd3o3LUpJUVhxc1JjeWgtUkIzUGJGdEhhMm44T1hJVjhPR3RpeUhTaENLRy0zT1FsY0dIS1VIc0xZaklFNm12TlRGakVoSll4ZGRTNEhsaWMtdS03WFJDOTU2TU1uZEJfMF9nRDZNbTlSTzNKdGMyWVBBaDVmMDV5T2lCRTZpbw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxPc1paSkZBR2czLUdocnlWWXYxaGRoVktZU1RXUnFWdlN3WGEyaXMtSHd6YlpFZkJTRjF4d1l5TE55VXRaUnFwRjU2Q0dNd3o3LUpJUVhxc1JjeWgtUkIzUGJGdEhhMm44T1hJVjhPR3RpeUhTaENLRy0zT1FsY0dIS1VIc0xZaklFNm12TlRGakVoSll4ZGRTNEhsaWMtdS03WFJDOTU2TU1uZEJfMF9nRDZNbTlSTzNKdGMyWVBBaDVmMDV5T2lCRTZpbw?oc=5\" target=\"_blank\">MINNEAPOLIMEDIA NEWS | Minnesota Authorizes Approximately $365,000 in Disaster Assistance for Winona County Following Two Ransomware Attacks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MinneapoliMedia</font>",
-      "published": "Sun, 06 Dec 2026 07:21:35 GMT",
-      "score": 18.0
+      "source": "SecurityWeek",
+      "title": "US Power Giant NRG Reveals Customer Data Theft",
+      "url": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
+      "summary": "<p>The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier.</p> <p>The post <a href=\"https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/\">US Power Giant NRG Reveals Customer Data Theft</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "published": "Mon, 07 Dec 2026 12:49:10 +0000",
+      "score": 19.0
     },
     {
       "source": "The Hacker News",
@@ -69,19 +77,11 @@
       "score": 15.0
     },
     {
-      "source": "The Hacker News",
-      "title": "The State of Cybersecurity in the Age of AI",
-      "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-      "summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in visibility. At the same time, organizations",
-      "published": "Sat, 05 Dec 2026 16:46:48 +0530",
-      "score": 15.0
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-      "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which",
-      "published": "Sat, 05 Dec 2026 16:34:59 +0530",
+      "source": "BleepingComputer",
+      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+      "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+      "published": "Sun, 06 Dec 2026 16:27:55 -0500",
       "score": 15.0
     },
     {
@@ -93,116 +93,116 @@
       "score": 15.0
     },
     {
-      "source": "The Hacker News",
-      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-      "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a",
-      "published": "Sat, 05 Dec 2026 16:47:01 +0530",
-      "score": 12.0
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-      "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on the app marketplace under the name MySupport and targeted iPhone users in Italy. Statistics",
-      "published": "Sat, 05 Dec 2026 11:25:22 +0530",
-      "score": 12.0
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-      "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-      "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky. The exact initial infection vector remains unknown. EAGERBEE (",
-      "published": "Fri, 04 Dec 2026 21:46:11 +0530",
-      "score": 12.0
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Mixpanel discloses new security breach impacting customers",
-      "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-      "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
-      "published": "Sat, 05 Dec 2026 15:33:30 -0500",
-      "score": 12.0
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "GL.iNet admits using reverse shells on routers during breach response",
-      "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-      "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
-      "published": "Sat, 05 Dec 2026 10:05:15 -0500",
-      "score": 12.0
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
-      "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
-      "summary": "[...]",
-      "published": "Sat, 05 Dec 2026 09:10:19 -0500",
-      "score": 12.0
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "G.SKILL website hacked to distribute malware in software downloads",
-      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-      "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
-      "published": "Fri, 04 Dec 2026 16:56:42 -0500",
-      "score": 12.0
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-      "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-      "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
-      "published": "Fri, 04 Dec 2026 13:09:49 -0500",
-      "score": 12.0
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-      "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-      "summary": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
-      "published": "Fri, 04 Dec 2026 10:00:10 -0500",
-      "score": 12.0
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-      "summary": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
-      "published": "Fri, 04 Dec 2026 09:15:23 -0500",
-      "score": 12.0
-    },
-    {
       "source": "SecurityWeek",
-      "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
-      "url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
-      "summary": "<p>She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions.</p> <p>The post <a href=\"https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/\">British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-      "published": "Sat, 05 Dec 2026 18:48:22 +0000",
-      "score": 11.0
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
-      "url": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
-      "summary": "<p>Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw.</p> <p>The post <a href=\"https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/\">In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-      "published": "Fri, 04 Dec 2026 15:13:53 +0000",
-      "score": 11.0
+      "title": "Mixpanel Resets Credentials in Response to Cyberattack",
+      "url": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
+      "summary": "<p>Hackers exploited a vulnerability in third-party, open source software to access its systems.</p> <p>The post <a href=\"https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/\">Mixpanel Resets Credentials in Response to Cyberattack</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "published": "Mon, 07 Dec 2026 12:00:38 +0000",
+      "score": 15.0
     },
     {
       "source": "Google News Cybersecurity",
-      "title": "First Trust NASDAQ Cybersecurity ETF (CIBR) stock price, news, quote and history - Yahoo Finance UK",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KVmo5cENNOFg1VE5sNUdlUDRNTnV2NHQ4TjFxYkpsN2Z0c2t0NWVHblVPb204SHJ2S1ZfQU1xN0RyRUQ5VWtnblVBa0VxV1A0Qnc?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KVmo5cENNOFg1VE5sNUdlUDRNTnV2NHQ4TjFxYkpsN2Z0c2t0NWVHblVPb204SHJ2S1ZfQU1xN0RyRUQ5VWtnblVBa0VxV1A0Qnc?oc=5\" target=\"_blank\">First Trust NASDAQ Cybersecurity ETF (CIBR) stock price, news, quote and history</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance UK</font>",
-      "published": "Sun, 06 Dec 2026 11:30:47 GMT",
-      "score": 10.0
+      "title": "Cybersecurity is not just a technology issue, it’s a people problem - TechRadar",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaTRFdWZTWk84U3lIOU5nMkpFNGFTWDZETDJOVjlSbmpWQUIydS1qazl4TWk4a2NWbVRsZ0d6MUVqUnpTUlhCZEJrdW5aYkx3NFlvV3prejQ1TGhfYUFhLU94ZGhXWno1bDJjR21QNGx5N25VNU83U0swcXJXOEtQaU40M0J5RGZVY3JxOU0tRVpnNU54SzlOZHRKbw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPaTRFdWZTWk84U3lIOU5nMkpFNGFTWDZETDJOVjlSbmpWQUIydS1qazl4TWk4a2NWbVRsZ0d6MUVqUnpTUlhCZEJrdW5aYkx3NFlvV3prejQ1TGhfYUFhLU94ZGhXWno1bDJjR21QNGx5N25VNU83U0swcXJXOEtQaU40M0J5RGZVY3JxOU0tRVpnNU54SzlOZHRKbw?oc=5\" target=\"_blank\">Cybersecurity is not just a technology issue, it’s a people problem</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechRadar</font>",
+      "published": "Mon, 07 Dec 2026 11:06:26 GMT",
+      "score": 15.0
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+      "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
+      "summary": "<p>Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges.</p> <p>The post <a href=\"https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/\">CISA Adds Exploited Azure API Management Vulnerability to KEV</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "published": "Mon, 07 Dec 2026 11:03:36 +0000",
+      "score": 14.0
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
+      "url": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
+      "summary": "<p>The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server.</p> <p>The post <a href=\"https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/\">Critical PingIDM Vulnerabilities Exploited in Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "published": "Mon, 07 Dec 2026 10:49:47 +0000",
+      "score": 14.0
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+      "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
+      "summary": "<p>Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers prepare to drop P-256.</p> <p>The post <a href=\"https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/\">OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "published": "Mon, 07 Dec 2026 09:35:00 +0000",
+      "score": 14.0
     },
     {
       "source": "Google News Cybersecurity",
-      "title": "South Africa’s Transnet declares force majeure after cybersecurity incident - SRN News",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWVBfaFBpUXpZSElfRTc1SlBWOEwwcnJDNVBqdEt5TEdXM1F6UUd6dWZxSkpUenQ1TmZIbGlmQ3VSRlpqamRlWVZZbkN4S0l3T1o3eHZpUmtCbi1CRkpuUGI3MjRpSXFBSllnWDFQQVJPRGRrR2hOeUNaT1BoV3EwWTJGRTdMZmVGVWlNdTc0R1B1N3lOandQT0RkMA?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPWVBfaFBpUXpZSElfRTc1SlBWOEwwcnJDNVBqdEt5TEdXM1F6UUd6dWZxSkpUenQ1TmZIbGlmQ3VSRlpqamRlWVZZbkN4S0l3T1o3eHZpUmtCbi1CRkpuUGI3MjRpSXFBSllnWDFQQVJPRGRrR2hOeUNaT1BoV3EwWTJGRTdMZmVGVWlNdTc0R1B1N3lOandQT0RkMA?oc=5\" target=\"_blank\">South Africa’s Transnet declares force majeure after cybersecurity incident</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SRN News</font>",
-      "published": "Sun, 06 Dec 2026 13:29:10 GMT",
-      "score": 10.0
+      "title": "3 ways to rearchitect identity for the agentic era - Cybersecurity Dive",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONjZVZlg4dUxWQTJ0c2h0YTFGRHhaVC0yS083c0tpY1FYRHdpc2VXYk1LWXNXMFJ6aVo0eEIzUkREMERwdDhHNXZTQzJlV3NCNjk2Rk4tM3NtUXZkd3JZdlJhSUlMaGstRWJzOXlmSDhrdjJKbDM5akV0VVVDRVFJNUdsNDNFbjduMkJUejQtUldkcVZ2amthamowRUpsVjQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxONjZVZlg4dUxWQTJ0c2h0YTFGRHhaVC0yS083c0tpY1FYRHdpc2VXYk1LWXNXMFJ6aVo0eEIzUkREMERwdDhHNXZTQzJlV3NCNjk2Rk4tM3NtUXZkd3JZdlJhSUlMaGstRWJzOXlmSDhrdjJKbDM5akV0VVVDRVFJNUdsNDNFbjduMkJUejQtUldkcVZ2amthamowRUpsVjQ?oc=5\" target=\"_blank\">3 ways to rearchitect identity for the agentic era</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cybersecurity Dive</font>",
+      "published": "Mon, 07 Dec 2026 14:48:45 GMT",
+      "score": 14.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "VerifyAI Agents Introduces Identity Verification Infrastructure for AI Agent Cybersecurity - Palm Beach Daily News",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUDZxc3ZxQ0UyYWo1Rmk5VGpjWnFDRzZxYU8xMmt6RV9Xd0F1Q1RVZXg3bUZfamMtd0REbW41QjduaHlPdmphbEo4aFlMQ28yMk83czkwRXhpTndjcEVKcHN1ZG5XeEF1dmZZOWIyZGU5cnBmU2dNRzd4OFByMTN0eHdHZVZ3OGxRUGxraGFfWHFMSXVITWNLTlFYdnppNGJKd1Q4Q19vY3p3OWdZTjNyV1J3X1NyOWFtd1NPT2NldThXNkpLbDc4XzhLVl9aYmd4MWF6dXNGN1NLVG9BN3pvQW9QMmhwVVBR?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUDZxc3ZxQ0UyYWo1Rmk5VGpjWnFDRzZxYU8xMmt6RV9Xd0F1Q1RVZXg3bUZfamMtd0REbW41QjduaHlPdmphbEo4aFlMQ28yMk83czkwRXhpTndjcEVKcHN1ZG5XeEF1dmZZOWIyZGU5cnBmU2dNRzd4OFByMTN0eHdHZVZ3OGxRUGxraGFfWHFMSXVITWNLTlFYdnppNGJKd1Q4Q19vY3p3OWdZTjNyV1J3X1NyOWFtd1NPT2NldThXNkpLbDc4XzhLVl9aYmd4MWF6dXNGN1NLVG9BN3pvQW9QMmhwVVBR?oc=5\" target=\"_blank\">VerifyAI Agents Introduces Identity Verification Infrastructure for AI Agent Cybersecurity</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Palm Beach Daily News</font>",
+      "published": "Mon, 07 Dec 2026 10:42:04 GMT",
+      "score": 14.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "Cloudflare and More Cybersecurity Stocks That Offer Upside After a Stunning Rally - Barron's",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRjRvVTVqaFR4U1dpM3JfOVJLUFhOYkpqR3ZuUUl3bXlMbDktYjNLT3RiVlY0N1NxTGt3Y1NjNUZ2VlE0Vjc3TDlZY0tmLUVDSll0YU9FdzZ2TVpLV2haZ3FKc3B3aUJUUTdidlYwcjNQcHV3TzVFWlA1WV8zSE9Cekg1NU9lV2JCVXJveGVZbjNIUDR6Q2RBRGN3?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPRjRvVTVqaFR4U1dpM3JfOVJLUFhOYkpqR3ZuUUl3bXlMbDktYjNLT3RiVlY0N1NxTGt3Y1NjNUZ2VlE0Vjc3TDlZY0tmLUVDSll0YU9FdzZ2TVpLV2haZ3FKc3B3aUJUUTdidlYwcjNQcHV3TzVFWlA1WV8zSE9Cekg1NU9lV2JCVXJveGVZbjNIUDR6Q2RBRGN3?oc=5\" target=\"_blank\">Cloudflare and More Cybersecurity Stocks That Offer Upside After a Stunning Rally</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Barron's</font>",
+      "published": "Mon, 07 Dec 2026 13:21:00 GMT",
+      "score": 13.0
+    },
+    {
+      "source": "The Hacker News",
+      "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+      "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+      "summary": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activity across alerts that nobody has time to review. Detection needs to account for how these behaviors relate, across",
+      "published": "Mon, 07 Dec 2026 19:14:30 +0530",
+      "score": 12.0
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+      "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+      "summary": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents, including himself and his family. \"Poland was ruled for years by an organized criminal group,\" Tusk wrote in an X post, referring to the Law and Justice (",
+      "published": "Mon, 07 Dec 2026 17:09:40 +0530",
+      "score": 12.0
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+      "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+      "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka. Targets of the spear-phishing attacks primarily include government entities, telecommunications",
+      "published": "Mon, 07 Dec 2026 13:58:10 +0530",
+      "score": 12.0
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+      "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+      "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a high level, the issue allows authorization rules on the API to be bypassed,",
+      "published": "Mon, 07 Dec 2026 11:12:14 +0530",
+      "score": 12.0
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "DoorDash hack allegedly exposed 274 million email addresses",
+      "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+      "summary": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
+      "published": "Mon, 07 Dec 2026 09:51:42 -0500",
+      "score": 12.0
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "TeamViewer urges customers to patch max severity RCE chain",
+      "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+      "summary": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
+      "published": "Mon, 07 Dec 2026 07:21:42 -0500",
+      "score": 12.0
     }
   ]
 }
