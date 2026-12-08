@@ -1,17 +1,9 @@
 {
-  "generated_at_utc": "2026-12-07T15:44:11.536073+00:00",
+  "generated_at_utc": "2026-12-08T15:41:06.554427+00:00",
   "publication_enabled": false,
   "editorial_note": "Candidates require human/editorial review and original technical work before publication.",
   "feed_errors": [],
   "candidates": [
-    {
-      "source": "BleepingComputer",
-      "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
-      "published": "Mon, 07 Dec 2026 04:34:17 -0500",
-      "score": 36.0
-    },
     {
       "source": "The Hacker News",
       "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
@@ -30,19 +22,19 @@
     },
     {
       "source": "BleepingComputer",
-      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-      "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
-      "published": "Mon, 07 Dec 2026 03:30:41 -0500",
-      "score": 27.0
+      "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
+      "published": "Tue, 08 Dec 2026 06:35:20 -0500",
+      "score": 26.0
     },
     {
-      "source": "SecurityWeek",
-      "title": "Microsoft Warns of Exploited Exchange Zero-Day",
-      "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
-      "summary": "<p>The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf.</p> <p>The post <a href=\"https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/\">Microsoft Warns of Exploited Exchange Zero-Day</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-      "published": "Mon, 07 Dec 2026 07:48:45 +0000",
-      "score": 26.0
+      "source": "BleepingComputer",
+      "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+      "summary": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected systems. [...]",
+      "published": "Tue, 08 Dec 2026 10:01:11 -0500",
+      "score": 24.0
     },
     {
       "source": "BleepingComputer",
@@ -53,12 +45,20 @@
       "score": 22.0
     },
     {
-      "source": "The Hacker News",
-      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-      "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.",
-      "published": "Sat, 05 Dec 2026 22:58:53 +0530",
-      "score": 20.0
+      "source": "BleepingComputer",
+      "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+      "published": "Mon, 07 Dec 2026 04:34:17 -0500",
+      "score": 22.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "Cybersecurity: When a zero-day hits public bodies - Open Access Government",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNT3piQUp2eTg4TkRfWlAtRW9SLW9TYThwTUwxd2o3Y0RhSmw5dF9rRHJjN2RvdWJsN0oxamZYM3VqMFNVM3RzeERGUjF2MXFWc1UtZHVNN2J4ZHdSZFI3Z0V0U1N0T1BUejhzSDk1Q0xjVlMtNzNoanhIZDdzY0xzaHBMOS1QSnFqaDFqckM1cVJzNzJYWmpMdg?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNT3piQUp2eTg4TkRfWlAtRW9SLW9TYThwTUwxd2o3Y0RhSmw5dF9rRHJjN2RvdWJsN0oxamZYM3VqMFNVM3RzeERGUjF2MXFWc1UtZHVNN2J4ZHdSZFI3Z0V0U1N0T1BUejhzSDk1Q0xjVlMtNzNoanhIZDdzY0xzaHBMOS1QSnFqaDFqckM1cVJzNzJYWmpMdg?oc=5\" target=\"_blank\">Cybersecurity: When a zero-day hits public bodies</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Open Access Government</font>",
+      "published": "Tue, 08 Dec 2026 09:36:10 GMT",
+      "score": 22.0
     },
     {
       "source": "SecurityWeek",
@@ -69,139 +69,139 @@
       "score": 19.0
     },
     {
+      "source": "CISA",
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "summary": "<p>CISA has added one new vulnerability to its&nbsp;<a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\">Known Exploited Vulnerabilities (KEV) Catalog</a>, based on evidence of active exploitation.</p> <ul type=\"disc\"> <li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-145693\" target=\"_blank\">CVE-2026-145693</a> Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability</li> </ul> <p>This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise.</p> <p><a href=\"https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk\">Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk</a> establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and",
+      "published": "Mon, 07 Dec 26 12:00:00 +0000",
+      "score": 18.0
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+      "summary": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
+      "published": "Mon, 07 Dec 2026 17:32:02 -0500",
+      "score": 18.0
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+      "summary": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
+      "published": "Mon, 07 Dec 2026 17:15:18 -0500",
+      "score": 18.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "Data center cybersecurity gaps spill into OT/ICS environments, putting operational and critical infrastructure at risk - Industrial Cyber",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUlJFYWZ4eHVpUGhnX21kNVRNRkk0aTU0V05sZlgwZHd0QndZdnpRUVZ2SmhmRUlxeXdFdXZYYW5kMjhHVlpfa05uRldQWXRQMThXalBhYWJvbHMxVzhrS0NTcE1YbERXSVNJdWtGWXh3TEdDb1ZZUVhaa0hQcnhRNEJHUDJaWlZLRko0NE1PLUZjcDgtMHVhTmZ0VXYxdmcyYkNEZHN5TjFYenFfV3V1LTJudDlhYTE0T0pLMGo0RWNUZ1RuUVB4SDN3c1NjUXp6ckkzejFCNkVPYUVtUHJ4aGV3?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUlJFYWZ4eHVpUGhnX21kNVRNRkk0aTU0V05sZlgwZHd0QndZdnpRUVZ2SmhmRUlxeXdFdXZYYW5kMjhHVlpfa05uRldQWXRQMThXalBhYWJvbHMxVzhrS0NTcE1YbERXSVNJdWtGWXh3TEdDb1ZZUVhaa0hQcnhRNEJHUDJaWlZLRko0NE1PLUZjcDgtMHVhTmZ0VXYxdmcyYkNEZHN5TjFYenFfV3V1LTJudDlhYTE0T0pLMGo0RWNUZ1RuUVB4SDN3c1NjUXp6ckkzejFCNkVPYUVtUHJ4aGV3?oc=5\" target=\"_blank\">Data center cybersecurity gaps spill into OT/ICS environments, putting operational and critical infrastructure at risk</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Industrial Cyber</font>",
+      "published": "Tue, 08 Dec 2026 06:51:12 GMT",
+      "score": 18.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "Cybersecurity expert explains risks following school district ransomware attack - WBBJ-TV",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMnh1cTRLR2ZHRVcxYWJ1T2hBUkJEcGhxbzMxRmk1dmoxTUo0UW9GMWdsNm01dDN4NEVnakNIWU1UVmZ4aXdOeVZITXlBZXRGMzdqcHJuUTZsTGJMc2hvd29rc0dWeU9TT2haVjJMZjJER0t4RGd2dnFOMzJheWtYYWFQZjhHR2I1R18zTEVEdkdySDhsbFI5aUNfeHdQbWdoU1VXMzNRTGNDaG5pRFZvM2YybFDSAcgBQVVfeXFMUEhaTkJ1MkVGMEF3X3JDZVNFZHU4TFpsWU8wVHdIQ1J3TnZraVR2TVdqTExSM2VnOVJoUmQySS1yZ3lMbnBiaG5aLUZwMXJBUGdBWVBzYWh0M1Fza19LSlJEMjZITUJtbWtHcUFMSk1pdnJOTnJDMDN1bVFLenRQRXBrMGY0UkdaLXlsTmJPTnlDcUxLSG93RmF6cUhlTlRQRjZ4ZHRQNWhYOVJyMGlIakJFeExnVGR2YWVnSXNnYmNwdEpHMkNOZ2I?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQMnh1cTRLR2ZHRVcxYWJ1T2hBUkJEcGhxbzMxRmk1dmoxTUo0UW9GMWdsNm01dDN4NEVnakNIWU1UVmZ4aXdOeVZITXlBZXRGMzdqcHJuUTZsTGJMc2hvd29rc0dWeU9TT2haVjJMZjJER0t4RGd2dnFOMzJheWtYYWFQZjhHR2I1R18zTEVEdkdySDhsbFI5aUNfeHdQbWdoU1VXMzNRTGNDaG5pRFZvM2YybFDSAcgBQVVfeXFMUEhaTkJ1MkVGMEF3X3JDZVNFZHU4TFpsWU8wVHdIQ1J3TnZraVR2TVdqTExSM2VnOVJoUmQySS1yZ3lMbnBiaG5aLUZwMXJBUGdBWVBzYWh0M1Fza19LSlJEMjZITUJtbWtHcUFMSk1pdnJOTnJDMDN1bVFLenRQRXBrMGY0UkdaLXlsTmJPTnlDcUxLSG93RmF6cUhlTlRQRjZ4ZHRQNWhYOVJyMGlIakJFeExnVGR2YWVnSXNnYmNwdEpHMkNOZ2I?oc=5\" target=\"_blank\">Cybersecurity expert explains risks following school district ransomware attack</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WBBJ-TV</font>",
+      "published": "Tue, 08 Dec 2026 04:30:00 GMT",
+      "score": 18.0
+    },
+    {
       "source": "The Hacker News",
-      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-      "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \"The weaknesses are in the underlying mathematics and have always existed,\" the companies said. According to",
-      "published": "Sat, 05 Dec 2026 23:42:30 +0530",
-      "score": 15.0
+      "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+      "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+      "summary": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infrastructure software maker's own automation accounts were used to run credential-stealing code in its repositories, researchers found. So far, \"we have not identified evidence that",
+      "published": "Tue, 08 Dec 2026 14:18:17 +0530",
+      "score": 16.0
     },
     {
       "source": "BleepingComputer",
-      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-      "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
-      "published": "Sun, 06 Dec 2026 16:27:55 -0500",
-      "score": 15.0
+      "title": "HashiCorp GitHub breach exposes keys used to publish software",
+      "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+      "summary": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
+      "published": "Mon, 07 Dec 2026 13:25:28 -0500",
+      "score": 16.0
     },
     {
-      "source": "BleepingComputer",
-      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-      "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
-      "published": "Sat, 05 Dec 2026 14:29:11 -0500",
-      "score": 15.0
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Mixpanel Resets Credentials in Response to Cyberattack",
-      "url": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
-      "summary": "<p>Hackers exploited a vulnerability in third-party, open source software to access its systems.</p> <p>The post <a href=\"https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/\">Mixpanel Resets Credentials in Response to Cyberattack</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-      "published": "Mon, 07 Dec 2026 12:00:38 +0000",
-      "score": 15.0
-    },
-    {
-      "source": "Google News Cybersecurity",
-      "title": "Cybersecurity is not just a technology issue, it’s a people problem - TechRadar",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaTRFdWZTWk84U3lIOU5nMkpFNGFTWDZETDJOVjlSbmpWQUIydS1qazl4TWk4a2NWbVRsZ0d6MUVqUnpTUlhCZEJrdW5aYkx3NFlvV3prejQ1TGhfYUFhLU94ZGhXWno1bDJjR21QNGx5N25VNU83U0swcXJXOEtQaU40M0J5RGZVY3JxOU0tRVpnNU54SzlOZHRKbw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPaTRFdWZTWk84U3lIOU5nMkpFNGFTWDZETDJOVjlSbmpWQUIydS1qazl4TWk4a2NWbVRsZ0d6MUVqUnpTUlhCZEJrdW5aYkx3NFlvV3prejQ1TGhfYUFhLU94ZGhXWno1bDJjR21QNGx5N25VNU83U0swcXJXOEtQaU40M0J5RGZVY3JxOU0tRVpnNU54SzlOZHRKbw?oc=5\" target=\"_blank\">Cybersecurity is not just a technology issue, it’s a people problem</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechRadar</font>",
-      "published": "Mon, 07 Dec 2026 11:06:26 GMT",
+      "source": "The Hacker News",
+      "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, tracked as CVE-2026-145693 (CVSS score: 9.3), has been described as a spoofing vulnerability impacting Exchange Server. \"Microsoft Exchange Server",
+      "published": "Tue, 08 Dec 2026 11:40:57 +0530",
       "score": 15.0
     },
     {
       "source": "SecurityWeek",
-      "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
-      "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
-      "summary": "<p>Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges.</p> <p>The post <a href=\"https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/\">CISA Adds Exploited Azure API Management Vulnerability to KEV</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-      "published": "Mon, 07 Dec 2026 11:03:36 +0000",
-      "score": 14.0
+      "title": "HashiCorp Restricts Software Releases Following Cyberattack",
+      "url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
+      "summary": "<p>Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases.</p> <p>The post <a href=\"https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/\">HashiCorp Restricts Software Releases Following Cyberattack</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "published": "Tue, 08 Dec 2026 13:29:32 +0000",
+      "score": 15.0
     },
     {
       "source": "SecurityWeek",
-      "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
-      "url": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
-      "summary": "<p>The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server.</p> <p>The post <a href=\"https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/\">Critical PingIDM Vulnerabilities Exploited in Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-      "published": "Mon, 07 Dec 2026 10:49:47 +0000",
-      "score": 14.0
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
-      "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
-      "summary": "<p>Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers prepare to drop P-256.</p> <p>The post <a href=\"https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/\">OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-      "published": "Mon, 07 Dec 2026 09:35:00 +0000",
+      "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
+      "url": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
+      "summary": "<p>The software maker has released 38 new and updated security notes and advisories addressing 58 vulnerabilities.</p> <p>The post <a href=\"https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/\">SAP Patches Critical Flaws on December 2026 Patch Day</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "published": "Tue, 08 Dec 2026 15:02:56 +0000",
       "score": 14.0
     },
     {
       "source": "Google News Cybersecurity",
-      "title": "3 ways to rearchitect identity for the agentic era - Cybersecurity Dive",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONjZVZlg4dUxWQTJ0c2h0YTFGRHhaVC0yS083c0tpY1FYRHdpc2VXYk1LWXNXMFJ6aVo0eEIzUkREMERwdDhHNXZTQzJlV3NCNjk2Rk4tM3NtUXZkd3JZdlJhSUlMaGstRWJzOXlmSDhrdjJKbDM5akV0VVVDRVFJNUdsNDNFbjduMkJUejQtUldkcVZ2amthamowRUpsVjQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxONjZVZlg4dUxWQTJ0c2h0YTFGRHhaVC0yS083c0tpY1FYRHdpc2VXYk1LWXNXMFJ6aVo0eEIzUkREMERwdDhHNXZTQzJlV3NCNjk2Rk4tM3NtUXZkd3JZdlJhSUlMaGstRWJzOXlmSDhrdjJKbDM5akV0VVVDRVFJNUdsNDNFbjduMkJUejQtUldkcVZ2amthamowRUpsVjQ?oc=5\" target=\"_blank\">3 ways to rearchitect identity for the agentic era</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cybersecurity Dive</font>",
-      "published": "Mon, 07 Dec 2026 14:48:45 GMT",
-      "score": 14.0
+      "title": "AI Is Accelerating Cyberattacks. How Can Organizations Keep Up? - Microsoft Source",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNejR2ZjRpdm1HclRvdzhIUml5TFgxWmMtS1RBNmtjVklKSzVzWW1YbVZ5SXl6cUdiZGJVMDQtM0xERkthMENnWGNTREhaSlNnSUdjcVZIMGxnUjZJS3RQZlhod2s3YzI4ZWFSaFRFakJyb3pSSS1LT3YyQ0RGUmJtZ1g0X0hmR0xQN1dNbDdHUWFWMElvQ0dJblA4R0Y?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNejR2ZjRpdm1HclRvdzhIUml5TFgxWmMtS1RBNmtjVklKSzVzWW1YbVZ5SXl6cUdiZGJVMDQtM0xERkthMENnWGNTREhaSlNnSUdjcVZIMGxnUjZJS3RQZlhod2s3YzI4ZWFSaFRFakJyb3pSSS1LT3YyQ0RGUmJtZ1g0X0hmR0xQN1dNbDdHUWFWMElvQ0dJblA4R0Y?oc=5\" target=\"_blank\">AI Is Accelerating Cyberattacks. How Can Organizations Keep Up?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Microsoft Source</font>",
+      "published": "Tue, 08 Dec 2026 13:09:19 GMT",
+      "score": 13.0
     },
     {
       "source": "Google News Cybersecurity",
-      "title": "VerifyAI Agents Introduces Identity Verification Infrastructure for AI Agent Cybersecurity - Palm Beach Daily News",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUDZxc3ZxQ0UyYWo1Rmk5VGpjWnFDRzZxYU8xMmt6RV9Xd0F1Q1RVZXg3bUZfamMtd0REbW41QjduaHlPdmphbEo4aFlMQ28yMk83czkwRXhpTndjcEVKcHN1ZG5XeEF1dmZZOWIyZGU5cnBmU2dNRzd4OFByMTN0eHdHZVZ3OGxRUGxraGFfWHFMSXVITWNLTlFYdnppNGJKd1Q4Q19vY3p3OWdZTjNyV1J3X1NyOWFtd1NPT2NldThXNkpLbDc4XzhLVl9aYmd4MWF6dXNGN1NLVG9BN3pvQW9QMmhwVVBR?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUDZxc3ZxQ0UyYWo1Rmk5VGpjWnFDRzZxYU8xMmt6RV9Xd0F1Q1RVZXg3bUZfamMtd0REbW41QjduaHlPdmphbEo4aFlMQ28yMk83czkwRXhpTndjcEVKcHN1ZG5XeEF1dmZZOWIyZGU5cnBmU2dNRzd4OFByMTN0eHdHZVZ3OGxRUGxraGFfWHFMSXVITWNLTlFYdnppNGJKd1Q4Q19vY3p3OWdZTjNyV1J3X1NyOWFtd1NPT2NldThXNkpLbDc4XzhLVl9aYmd4MWF6dXNGN1NLVG9BN3pvQW9QMmhwVVBR?oc=5\" target=\"_blank\">VerifyAI Agents Introduces Identity Verification Infrastructure for AI Agent Cybersecurity</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Palm Beach Daily News</font>",
-      "published": "Mon, 07 Dec 2026 10:42:04 GMT",
-      "score": 14.0
-    },
-    {
-      "source": "Google News Cybersecurity",
-      "title": "Cloudflare and More Cybersecurity Stocks That Offer Upside After a Stunning Rally - Barron's",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRjRvVTVqaFR4U1dpM3JfOVJLUFhOYkpqR3ZuUUl3bXlMbDktYjNLT3RiVlY0N1NxTGt3Y1NjNUZ2VlE0Vjc3TDlZY0tmLUVDSll0YU9FdzZ2TVpLV2haZ3FKc3B3aUJUUTdidlYwcjNQcHV3TzVFWlA1WV8zSE9Cekg1NU9lV2JCVXJveGVZbjNIUDR6Q2RBRGN3?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPRjRvVTVqaFR4U1dpM3JfOVJLUFhOYkpqR3ZuUUl3bXlMbDktYjNLT3RiVlY0N1NxTGt3Y1NjNUZ2VlE0Vjc3TDlZY0tmLUVDSll0YU9FdzZ2TVpLV2haZ3FKc3B3aUJUUTdidlYwcjNQcHV3TzVFWlA1WV8zSE9Cekg1NU9lV2JCVXJveGVZbjNIUDR6Q2RBRGN3?oc=5\" target=\"_blank\">Cloudflare and More Cybersecurity Stocks That Offer Upside After a Stunning Rally</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Barron's</font>",
-      "published": "Mon, 07 Dec 2026 13:21:00 GMT",
+      "title": "Palo Alto Networks Stock And 2 Cybersecurity Picks For Rising AI Security Spending - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdENGR0ttNFFnOFRYdmJONWlNZDFURDJXVnlERW5lTE9FaWsxamxHSXZHQTV3ZFpFWU9rbnBJclFwUzdHSnR4M21oNm9ORDNzT1pCdUEyc25rMmluaERrZmtzTmdtVlRCS2tMN3V5cFlhM05BNGNKNF83eWVKS3pmRWlaUkNHblJJTXByNC10N0ZPd3V0?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOdENGR0ttNFFnOFRYdmJONWlNZDFURDJXVnlERW5lTE9FaWsxamxHSXZHQTV3ZFpFWU9rbnBJclFwUzdHSnR4M21oNm9ORDNzT1pCdUEyc25rMmluaERrZmtzTmdtVlRCS2tMN3V5cFlhM05BNGNKNF83eWVKS3pmRWlaUkNHblJJTXByNC10N0ZPd3V0?oc=5\" target=\"_blank\">Palo Alto Networks Stock And 2 Cybersecurity Picks For Rising AI Security Spending</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+      "published": "Tue, 08 Dec 2026 13:11:02 GMT",
       "score": 13.0
     },
     {
       "source": "The Hacker News",
-      "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
-      "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
-      "summary": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activity across alerts that nobody has time to review. Detection needs to account for how these behaviors relate, across",
-      "published": "Mon, 07 Dec 2026 19:14:30 +0530",
+      "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+      "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+      "summary": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations. See what your web app exposes. Start your 30-day free trial → The systems in these attacks were familiar:",
+      "published": "Tue, 08 Dec 2026 17:09:46 +0530",
       "score": 12.0
     },
     {
       "source": "The Hacker News",
-      "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
-      "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
-      "summary": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents, including himself and his family. \"Poland was ruled for years by an organized criminal group,\" Tusk wrote in an X post, referring to the Law and Justice (",
-      "published": "Mon, 07 Dec 2026 17:09:40 +0530",
+      "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+      "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+      "summary": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The bug, tracked as CVE-2026-143532, was announced on the kernel's CVE list at the close of a two-week stretch, November 24 to December 7, in which the project issued more than",
+      "published": "Tue, 08 Dec 2026 16:50:18 +0530",
       "score": 12.0
     },
     {
       "source": "The Hacker News",
-      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
-      "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
-      "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka. Targets of the spear-phishing attacks primarily include government entities, telecommunications",
-      "published": "Mon, 07 Dec 2026 13:58:10 +0530",
+      "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+      "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+      "summary": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay attacks, which are used to collect live card data and transmit it to cybercriminals in real-time",
+      "published": "Tue, 08 Dec 2026 16:19:13 +0530",
       "score": 12.0
     },
     {
       "source": "The Hacker News",
-      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
-      "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-      "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a high level, the issue allows authorization rules on the API to be bypassed,",
-      "published": "Mon, 07 Dec 2026 11:12:14 +0530",
+      "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+      "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+      "summary": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from someone you don't know might be a scam,\" WhatsApp said in a blog post. \"Scam Alert will pause the chat and give you more information, like where they're messaging you from, and any groups you have in",
+      "published": "Tue, 08 Dec 2026 13:14:42 +0530",
       "score": 12.0
     },
     {
-      "source": "BleepingComputer",
-      "title": "DoorDash hack allegedly exposed 274 million email addresses",
-      "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
-      "summary": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
-      "published": "Mon, 07 Dec 2026 09:51:42 -0500",
-      "score": 12.0
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "TeamViewer urges customers to patch max severity RCE chain",
-      "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
-      "summary": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
-      "published": "Mon, 07 Dec 2026 07:21:42 -0500",
+      "source": "The Hacker News",
+      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+      "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter Adversary Operations (CAO), the \"human guided agentic attack\" took place between October 4 and 9, 2026, and involved the attacker compromising the Apereo",
+      "published": "Mon, 07 Dec 2026 23:20:04 +0530",
       "score": 12.0
     }
   ]
