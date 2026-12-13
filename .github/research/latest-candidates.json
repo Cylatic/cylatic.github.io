@@ -1,73 +1,9 @@
 {
-  "generated_at_utc": "2026-12-12T19:50:40.017955+00:00",
+  "generated_at_utc": "2026-12-13T19:15:18.268866+00:00",
   "publication_enabled": false,
   "editorial_note": "Candidates require human/editorial review and original technical work before publication.",
   "feed_errors": [],
   "candidates": [
-    {
-      "source": "The Hacker News",
-      "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-      "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-      "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence. \"Successful exploitation requires an affected application to use ASP.NET Forms",
-      "published": "Fri, 11 Dec 2026 10:33:54 +0530",
-      "score": 61.0
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-      "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
-      "summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
-      "published": "Thu, 10 Dec 2026 18:15:51 -0500",
-      "score": 28.0
-    },
-    {
-      "source": "The Hacker News",
-      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-      "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-      "summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which attributed the group to multiple months-long intrusions targeting",
-      "published": "Fri, 11 Dec 2026 14:49:37 +0530",
-      "score": 27.0
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
-      "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
-      "summary": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle by integrating advanced, AI-assisted code analysis to proactively identify and remediate potential",
-      "published": "Fri, 11 Dec 2026 12:36:30 +0530",
-      "score": 27.0
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
-      "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
-      "summary": "Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as critical infrastructure and how to defend against threats at the carrier level. [...]",
-      "published": "Fri, 11 Dec 2026 10:01:11 -0500",
-      "score": 27.0
-    },
-    {
-      "source": "The Hacker News",
-      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-      "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-      "summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its completed review. That information sat in the company's",
-      "published": "Fri, 11 Dec 2026 17:30:03 +0530",
-      "score": 24.0
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-      "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
-      "published": "Fri, 11 Dec 2026 04:34:17 -0500",
-      "score": 24.0
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-      "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-      "summary": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]",
-      "published": "Fri, 11 Dec 2026 12:09:20 -0500",
-      "score": 20.0
-    },
     {
       "source": "The Hacker News",
       "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
@@ -75,22 +11,6 @@
       "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes. The company does not say whether any of the",
       "published": "Sat, 12 Dec 2026 15:40:06 +0530",
       "score": 19.0
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
-      "url": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
-      "summary": "<p>Investigators seized the group’s Tor-based domains, and four suspected group members were arrested in Ukraine.</p> <p>The post <a href=\"https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/\">Authorities Dismantle Chaos Ransomware Infrastructure</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-      "published": "Fri, 11 Dec 2026 12:15:28 +0000",
-      "score": 19.0
-    },
-    {
-      "source": "Google News Cybersecurity",
-      "title": "South Portland Cybersecurity Incident Identified as Ransomware Attack, Remains Under Investigation Nearly a Month Later - The Maine Wire",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxON3dBWVREZGlIYjVPRFFOVjhhT3Fmand4WjcydXNDZ2lhT3d5SU9VOG52RzF0TXhyeklZekJBNy11VEsyQnF4QXVXMFpBSF96Sm10YmJHUTE4ckk4b2FyWTNIOGoxZzFJR3poS1pJUUJ3Y1loNnNQOVRlVGl2U2ZPcHdDalNMT2VxSElBSHVFcUpVM081bFcybU1NaDhsT0lWb2pYMUVRVElWTm5qZURxWkFfRk5JTzVZV1VmeGotUzNjUXpDOWpCbldBaUVoS2k2bEhKQWNOZXlPWTNJVTN0R3hHRndOQmtTVWNBTQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxON3dBWVREZGlIYjVPRFFOVjhhT3Fmand4WjcydXNDZ2lhT3d5SU9VOG52RzF0TXhyeklZekJBNy11VEsyQnF4QXVXMFpBSF96Sm10YmJHUTE4ckk4b2FyWTNIOGoxZzFJR3poS1pJUUJ3Y1loNnNQOVRlVGl2U2ZPcHdDalNMT2VxSElBSHVFcUpVM081bFcybU1NaDhsT0lWb2pYMUVRVElWTm5qZURxWkFfRk5JTzVZV1VmeGotUzNjUXpDOWpCbldBaUVoS2k2bEhKQWNOZXlPWTNJVTN0R3hHRndOQmtTVWNBTQ?oc=5\" target=\"_blank\">South Portland Cybersecurity Incident Identified as Ransomware Attack, Remains Under Investigation Nearly a Month Later</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Maine Wire</font>",
-      "published": "Sat, 12 Dec 2026 15:05:11 GMT",
-      "score": 18.0
     },
     {
       "source": "BleepingComputer",
@@ -101,11 +21,11 @@
       "score": 16.0
     },
     {
-      "source": "CISA",
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "summary": "<p>CISA has added one new vulnerability to its&nbsp;<a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\">Known Exploited Vulnerabilities (KEV) Catalog</a>, based on evidence of active exploitation.</p> <ul type=\"disc\"> <li><a class=\"Hyperlink SCXW132809344 BCX8\" href=\"https://www.cve.org/CVERecord?id=CVE-2026-140097\" target=\"_blank\" rel=\"noreferrer noopener\"><u>CVE-2026-140097</u></a>&nbsp;Vite Improper Encoding or Escaping of Output Vulnerability</li> </ul> <p>This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise.</p> <p><a href=\"https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk\">Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk</a> establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV ",
-      "published": "Fri, 11 Dec 26 12:00:00 +0000",
+      "source": "The Hacker News",
+      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target&nbsp; Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland,",
+      "published": "Sun, 13 Dec 2026 11:44:43 +0530",
       "score": 15.0
     },
     {
@@ -117,11 +37,11 @@
       "score": 15.0
     },
     {
-      "source": "The Hacker News",
-      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-      "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-      "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots. The vulnerability is a high-severity out-of-bounds read in the Windows HTTP.sys driver that could be exploited to leak the contents",
-      "published": "Fri, 11 Dec 2026 19:07:18 +0530",
+      "source": "BleepingComputer",
+      "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+      "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+      "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
+      "published": "Sun, 13 Dec 2026 10:26:13 -0500",
       "score": 15.0
     },
     {
@@ -141,43 +61,19 @@
       "score": 15.0
     },
     {
-      "source": "BleepingComputer",
-      "title": "Unpatched critical orjson Python library flaws allow code execution",
-      "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-      "summary": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]",
-      "published": "Fri, 11 Dec 2026 12:48:35 -0500",
-      "score": 15.0
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Microsoft confirms Windows Hello issues after December updates",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
-      "summary": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
-      "published": "Fri, 11 Dec 2026 03:23:15 -0500",
-      "score": 15.0
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
-      "url": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/",
-      "summary": "<p>Intel’s INT31 team showed how a malicious cloud tenant could escape a VM and run code in the host kernel via network card drivers.</p> <p>The post <a href=\"https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/\">Intel&#8217;s Etherscape Attack Turns Network Cards Into a VM Escape Route</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-      "published": "Fri, 11 Dec 2026 09:33:14 +0000",
-      "score": 14.0
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
-      "url": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
-      "summary": "<p>There are more than 2 million internet-accessible IIS servers and approximately 17.8 million IIS web properties.</p> <p>The post <a href=\"https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/\">Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-      "published": "Fri, 11 Dec 2026 08:56:38 +0000",
+      "source": "Google News Cybersecurity",
+      "title": "Kazakhstan, U.S. company Fortinet sign deal to strengthen cybersecurity cooperation - Qazinform",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSGxZUG9NMkV2WUVwNDVVR2VRSzZ6bkNZSXZUX0RwUTQzV3lXVmhaVlhfWVhKRFd5SnVSeTZuVFJRNTlJMEE3YlhaMHZWU0dvQnVNQ2NybGxQZlE3QmZTbXQwemk5NS1sTVdRdUo4VzV1WS04VlliN1lDaWljc1o0a1FQQzNGNUI4ZlJWZWhsM1FhSTdSSjhfbVhkdDBibWlSS2t2OTJkYk9ZejRXTWxyVk9fS1fSAbQBQVVfeXFMTWdPWXVBc2lWQnYzVUY3UzROTGVZTHF1eFh4dDFNSnlfTXhRM1hiSDdPZ2p6Rno2bmFnUnIzV3pOMzV4dm90RmIxdjlfX1ZLbkRZZFprMWZGeHBzTnRhakZid01JNUExS01TYnhLdTBjZzFGRFllY1dmUEdMbkJVMXZLY2Vla3JuOUdNZWt2ZDAyejhfdFhvZ2s1VF9lTlZ3UEFWMHlQYVhQaTRXaFhyMDdPRXVy?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQSGxZUG9NMkV2WUVwNDVVR2VRSzZ6bkNZSXZUX0RwUTQzV3lXVmhaVlhfWVhKRFd5SnVSeTZuVFJRNTlJMEE3YlhaMHZWU0dvQnVNQ2NybGxQZlE3QmZTbXQwemk5NS1sTVdRdUo4VzV1WS04VlliN1lDaWljc1o0a1FQQzNGNUI4ZlJWZWhsM1FhSTdSSjhfbVhkdDBibWlSS2t2OTJkYk9ZejRXTWxyVk9fS1fSAbQBQVVfeXFMTWdPWXVBc2lWQnYzVUY3UzROTGVZTHF1eFh4dDFNSnlfTXhRM1hiSDdPZ2p6Rno2bmFnUnIzV3pOMzV4dm90RmIxdjlfX1ZLbkRZZFprMWZGeHBzTnRhakZid01JNUExS01TYnhLdTBjZzFGRFllY1dmUEdMbkJVMXZLY2Vla3JuOUdNZWt2ZDAyejhfdFhvZ2s1VF9lTlZ3UEFWMHlQYVhQaTRXaFhyMDdPRXVy?oc=5\" target=\"_blank\">Kazakhstan, U.S. company Fortinet sign deal to strengthen cybersecurity cooperation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Qazinform</font>",
+      "published": "Sun, 13 Dec 2026 15:27:34 GMT",
       "score": 14.0
     },
     {
       "source": "Google News Cybersecurity",
-      "title": "Covenant Health Receives National Recognition for Cybersecurity Program That Helps Protect Patient Care - Citizen Tribune",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVWpCekdGM1JoV2dwTk9tc2ZoV2VfdnpfRm0taHBxcWhsODFyWDRvSGF6X29vczAwSDhrdElHdjhnZDlDOWRxQWxhMTBXMkxfVHNleklybGdlTVdpM1BYNWljMmd3SExablc4cUdHenVkai01ZVNmV0tKa2g0OEVTUVlvTHJjS0dOLXdRRktEQ2FNMUppQ2p4Z1JQaTEyU1dpM2RlS0NuYUZhdkh3VDhZUEtyU0h1LWZJOUZmNlRGcjN0dGZGaFktN1N0ak5XS0V2bWlrQUhSXzVnWVNqYXpLcFVwZzRybXBy?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVWpCekdGM1JoV2dwTk9tc2ZoV2VfdnpfRm0taHBxcWhsODFyWDRvSGF6X29vczAwSDhrdElHdjhnZDlDOWRxQWxhMTBXMkxfVHNleklybGdlTVdpM1BYNWljMmd3SExablc4cUdHenVkai01ZVNmV0tKa2g0OEVTUVlvTHJjS0dOLXdRRktEQ2FNMUppQ2p4Z1JQaTEyU1dpM2RlS0NuYUZhdkh3VDhZUEtyU0h1LWZJOUZmNlRGcjN0dGZGaFktN1N0ak5XS0V2bWlrQUhSXzVnWVNqYXpLcFVwZzRybXBy?oc=5\" target=\"_blank\">Covenant Health Receives National Recognition for Cybersecurity Program That Helps Protect Patient Care</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Citizen Tribune</font>",
-      "published": "Sat, 12 Dec 2026 14:00:00 GMT",
+      "title": "HKBN, Sangfor partner on cloud infrastructure and cybersecurity services - Telecompaper",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQnl4TVZFdHRkMFBPNHFTTUlDRXFwUjJPelUyOUdvYkk5Wk1mQ0QxNW02UVFSLUJramM3MURSOFI0Um1BMUpNbzlaM3A4czZmNGktU3VNUUFyN1lrenNMTGhvTExMbm9tcXdhS2VEN041eWVNNEF5T0hHRERSUmVDREpESzZpdzFSY3JKZ2NrOGZXV185ZU5yRC1aNHI3WTE5bUdZZEU1SFJzeUpTTVpsdUgtRVA?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQQnl4TVZFdHRkMFBPNHFTTUlDRXFwUjJPelUyOUdvYkk5Wk1mQ0QxNW02UVFSLUJramM3MURSOFI0Um1BMUpNbzlaM3A4czZmNGktU3VNUUFyN1lrenNMTGhvTExMbm9tcXdhS2VEN041eWVNNEF5T0hHRERSUmVDREpESzZpdzFSY3JKZ2NrOGZXV185ZU5yRC1aNHI3WTE5bUdZZEU1SFJzeUpTTVpsdUgtRVA?oc=5\" target=\"_blank\">HKBN, Sangfor partner on cloud infrastructure and cybersecurity services</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Telecompaper</font>",
+      "published": "Sun, 13 Dec 2026 10:32:38 GMT",
       "score": 13.0
     },
     {
@@ -197,12 +93,116 @@
       "score": 12.0
     },
     {
-      "source": "The Hacker News",
-      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-      "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve",
-      "published": "Fri, 11 Dec 2026 22:11:37 +0530",
+      "source": "BleepingComputer",
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+      "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
+      "published": "Sat, 12 Dec 2026 12:50:56 -0500",
       "score": 12.0
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+      "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+      "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
+      "published": "Fri, 11 Dec 2026 15:16:48 -0500",
+      "score": 12.0
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+      "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+      "summary": "<p>The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year.</p> <p>The post <a href=\"https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/\">AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "published": "Sat, 12 Dec 2026 10:06:50 +0000",
+      "score": 11.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "San Antonio looks to be a leader on cybersecurity - San Antonio Report",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTDM0dTVLNnFIa2NHN1NfN0paVUV4YU91UXZXN2xRcGRtYl9OX2NiQkNsMF8tS2R4Q2RkUjk1elphVE5UenpLcEtfWHNFNWNtdC1INU81bk5yRUJ1U1o3dTgtRGliMG0wMk1UMWFoV1YzX2t2Q19wT2FadExoOFV2UWd2cU9BSTZYbnlFQ3R1UQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNTDM0dTVLNnFIa2NHN1NfN0paVUV4YU91UXZXN2xRcGRtYl9OX2NiQkNsMF8tS2R4Q2RkUjk1elphVE5UenpLcEtfWHNFNWNtdC1INU81bk5yRUJ1U1o3dTgtRGliMG0wMk1UMWFoV1YzX2t2Q19wT2FadExoOFV2UWd2cU9BSTZYbnlFQ3R1UQ?oc=5\" target=\"_blank\">San Antonio looks to be a leader on cybersecurity</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">San Antonio Report</font>",
+      "published": "Sun, 13 Dec 2026 11:00:00 GMT",
+      "score": 10.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "2026 in Review: The Year That Cybersecurity Went Autonomous - GovTech",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTXBzdTNQR29nUVFDUHpWczJlQW9PZmtISWlfQThHT3VRelVqQjBSemoxZTA2aFJKS3JWdjIzM2dQTFVOcnlEbnpOekpkRGhINkZoOXBMb2xxaFE1bUZaQkYtMzFCaVlQZWFEaVVuZ3h1blozU0x2MjdkQm1TRGZ6b2sxZ2JsZGtpZVJVMVJoVzdMbHM1YkVXZEkxRGp3LU1TTlZtSWN6R3pLUmpXUXZyLTVHaXA?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOTXBzdTNQR29nUVFDUHpWczJlQW9PZmtISWlfQThHT3VRelVqQjBSemoxZTA2aFJKS3JWdjIzM2dQTFVOcnlEbnpOekpkRGhINkZoOXBMb2xxaFE1bUZaQkYtMzFCaVlQZWFEaVVuZ3h1blozU0x2MjdkQm1TRGZ6b2sxZ2JsZGtpZVJVMVJoVzdMbHM1YkVXZEkxRGp3LU1TTlZtSWN6R3pLUmpXUXZyLTVHaXA?oc=5\" target=\"_blank\">2026 in Review: The Year That Cybersecurity Went Autonomous</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GovTech</font>",
+      "published": "Sun, 13 Dec 2026 10:15:01 GMT",
+      "score": 10.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "Social Security teases major changes in ‘digital-first’ push during cybersecurity crackdown - New York Post",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQelFqRTlnNU1OeWRBN0RpRmN2dlhvQ0N5aVo3TWpyN3h1VzZRR3dVOFdRMXM3NlE0bUlxY2hNSHItWE05Ty11VEx6YTZzR1E1cjFraXA1ZHFPVjZnbU41bjJJbzVoODdRZnZLejZpQTFXekxVb2ZpbVV4c0toRjFweVNFYzlST0N1bVFvSUtWTXo3bXhDOFBOY3BTVTJKZ2t5amZKalBBSmV2YkJjZ0FJZnhJckdQOGxFSHJCYVZYRS0weGNtdlpoVXZhMnF2ZVVF?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxQelFqRTlnNU1OeWRBN0RpRmN2dlhvQ0N5aVo3TWpyN3h1VzZRR3dVOFdRMXM3NlE0bUlxY2hNSHItWE05Ty11VEx6YTZzR1E1cjFraXA1ZHFPVjZnbU41bjJJbzVoODdRZnZLejZpQTFXekxVb2ZpbVV4c0toRjFweVNFYzlST0N1bVFvSUtWTXo3bXhDOFBOY3BTVTJKZ2t5amZKalBBSmV2YkJjZ0FJZnhJckdQOGxFSHJCYVZYRS0weGNtdlpoVXZhMnF2ZVVF?oc=5\" target=\"_blank\">Social Security teases major changes in ‘digital-first’ push during cybersecurity crackdown</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">New York Post</font>",
+      "published": "Sun, 13 Dec 2026 15:41:00 GMT",
+      "score": 10.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 12 - Security Affairs",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcGdjZG40M2wxWndrTEpaWjBkY0xubjB1MlJMdEdhZVlxU3B3dmJKM1N3SkliY2ZtMmhtcGMzQTR4SnJaQlhSTzlmd3VKamlXb1pKMVhIOGlyLXpEclBHR3BqbmxpTng1dzZ3azJqcW9keDJGcUJrRzZmSkNTb0VlcWE0NDFxVnpyVkd1VWhFVFpvXzRINlk1LTFGVGrSAaIBQVVfeXFMTWhqYzE1TkV2eXBSV3d6eVFJNEk0WGc4TllrZkpyWTZhNE9uYzBNTkNFZUNCcjJobGR0bXlmbk5FV0VxdU41TVNuNFMxdktWVU1DdDhlYTdEZ3h6bkVxS3dWQ29IQ2RpR00ya0s1SzRIbUM1M1ozc201RjlsQjVoVmpsOXdqbDctUVR4N0lZWmt4aXR4LTVCb01QdWNzaVhXcnBn?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPcGdjZG40M2wxWndrTEpaWjBkY0xubjB1MlJMdEdhZVlxU3B3dmJKM1N3SkliY2ZtMmhtcGMzQTR4SnJaQlhSTzlmd3VKamlXb1pKMVhIOGlyLXpEclBHR3BqbmxpTng1dzZ3azJqcW9keDJGcUJrRzZmSkNTb0VlcWE0NDFxVnpyVkd1VWhFVFpvXzRINlk1LTFGVGrSAaIBQVVfeXFMTWhqYzE1TkV2eXBSV3d6eVFJNEk0WGc4TllrZkpyWTZhNE9uYzBNTkNFZUNCcjJobGR0bXlmbk5FV0VxdU41TVNuNFMxdktWVU1DdDhlYTdEZ3h6bkVxS3dWQ29IQ2RpR00ya0s1SzRIbUM1M1ozc201RjlsQjVoVmpsOXdqbDctUVR4N0lZWmt4aXR4LTVCb01QdWNzaVhXcnBn?oc=5\" target=\"_blank\">SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 12</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Security Affairs</font>",
+      "published": "Sun, 13 Dec 2026 18:24:28 GMT",
+      "score": 10.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "Maryland declares state of emergency amid payroll and benefits cybersecurity concern - NPR",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNXN6Yk42ajEwTFdpdjJPV1lPSWxZMnZNa2xIRG9RU3lJNU80TU9RRVJmeHBFTzV6YXFhQXlxcEY2TUlyUkQ0eVc3LXRmYmhhYVFLeWozS2tiSVotWXBMMnF2MG1nalZieFFGdHRsSGVZRlRIZTFlVG81eVdUdS0zVGFMdEh5S1Y4RjJVMGo0eWhJVkJiOGU3QUdlZEdidHVrbXFZbWFrc1R3MkVSNF9mMmVJaHdKOTZyOWtXMHYzai0yTzBaSUZ0cw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNXN6Yk42ajEwTFdpdjJPV1lPSWxZMnZNa2xIRG9RU3lJNU80TU9RRVJmeHBFTzV6YXFhQXlxcEY2TUlyUkQ0eVc3LXRmYmhhYVFLeWozS2tiSVotWXBMMnF2MG1nalZieFFGdHRsSGVZRlRIZTFlVG81eVdUdS0zVGFMdEh5S1Y4RjJVMGo0eWhJVkJiOGU3QUdlZEdidHVrbXFZbWFrc1R3MkVSNF9mMmVJaHdKOTZyOWtXMHYzai0yTzBaSUZ0cw?oc=5\" target=\"_blank\">Maryland declares state of emergency amid payroll and benefits cybersecurity concern</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NPR</font>",
+      "published": "Sat, 12 Dec 2026 22:33:44 GMT",
+      "score": 10.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "US accelerates cybersecurity upgrades as researcher predicts major catalyst for quantum security stocks in 2027 - Crypto News",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1qYzJhbV94YWVSUDZlTkpqTFhzN19uVnBBZDNDNGRxcXViZ1NYX2FPOHVJSXRIc0NiY3Fxa3gxa1Zqcm84Um9DVERBdzAtMnJkWm1xVV9mdjRHdkh2dlNXenhTOHpTaEd1M1N0amF5d3djcG9qSmdsNTBwRnhUUQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE1qYzJhbV94YWVSUDZlTkpqTFhzN19uVnBBZDNDNGRxcXViZ1NYX2FPOHVJSXRIc0NiY3Fxa3gxa1Zqcm84Um9DVERBdzAtMnJkWm1xVV9mdjRHdkh2dlNXenhTOHpTaEd1M1N0amF5d3djcG9qSmdsNTBwRnhUUQ?oc=5\" target=\"_blank\">US accelerates cybersecurity upgrades as researcher predicts major catalyst for quantum security stocks in 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Crypto News</font>",
+      "published": "Sun, 13 Dec 2026 13:43:46 GMT",
+      "score": 10.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "Cybersecurity threats target government sites in string of hacks - Fox News",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHdDNhcEI0R3YzNUJFZXd0R0FGM3EyaHRENzFvQW02b014NEZqNHY5VE16Y0xOSUtfSnBGY183ZmxhTGJOYUdCaWlHVUJ5a3h0R3J3OTNR?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHdDNhcEI0R3YzNUJFZXd0R0FGM3EyaHRENzFvQW02b014NEZqNHY5VE16Y0xOSUtfSnBGY183ZmxhTGJOYUdCaWlHVUJ5a3h0R3J3OTNR?oc=5\" target=\"_blank\">Cybersecurity threats target government sites in string of hacks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fox News</font>",
+      "published": "Sun, 13 Dec 2026 17:42:44 GMT",
+      "score": 10.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "Booz Allen Cybersecurity Benchmark Highlights Defensive AI Limitations as Autonomous Attack Capabilities Expand - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYUdDY0NxU200VkFpaHJvaTVtTUw2eUVEelFqbmg2WmttVjljRXM2Q25DYWtacU9tRGRkb2pnVW9Kbi1LWUNxUTVCMl9sLXlrcFJoelNuNGtTYmdobkJZM1dXeXRWTVZjYjlVRnpsWnp5ZW5aY3E0M0NGQnl5ckJsR3FWQmhXRDVqYU4yWnFCN1lST3V0UmM1Ui1n?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPYUdDY0NxU200VkFpaHJvaTVtTUw2eUVEelFqbmg2WmttVjljRXM2Q25DYWtacU9tRGRkb2pnVW9Kbi1LWUNxUTVCMl9sLXlrcFJoelNuNGtTYmdobkJZM1dXeXRWTVZjYjlVRnpsWnp5ZW5aY3E0M0NGQnl5ckJsR3FWQmhXRDVqYU4yWnFCN1lST3V0UmM1Ui1n?oc=5\" target=\"_blank\">Booz Allen Cybersecurity Benchmark Highlights Defensive AI Limitations as Autonomous Attack Capabilities Expand</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance UK</font>",
+      "published": "Sun, 13 Dec 2026 11:31:00 GMT",
+      "score": 10.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "62% of US cities fail email spoofing tests, exposing local governments to AI phishing - Technical.ly",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQTRPTkpBTGo0X2dsTjE3VHBvVzgwOVoxZ3hyUTF5TUE2bHlQWUNWcmgzRWtmaVRpUC1haXk2NF9STjVQYV9ObzNBb2FnVWpNYXNpVHRBYVBtU0pxRW9pdkRVaWNmQXJYQldQRTFPTW11QzlvdEVBYjFGbjU0d0ViQzlkY1liUVNl?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQTRPTkpBTGo0X2dsTjE3VHBvVzgwOVoxZ3hyUTF5TUE2bHlQWUNWcmgzRWtmaVRpUC1haXk2NF9STjVQYV9ObzNBb2FnVWpNYXNpVHRBYVBtU0pxRW9pdkRVaWNmQXJYQldQRTFPTW11QzlvdEVBYjFGbjU0d0ViQzlkY1liUVNl?oc=5\" target=\"_blank\">62% of US cities fail email spoofing tests, exposing local governments to AI phishing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Technical.ly</font>",
+      "published": "Sun, 13 Dec 2026 13:18:19 GMT",
+      "score": 10.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "Hong Kong steps up cybersecurity as nearly 600 firms seek AI security scans amid surge in attacks - Global Times",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5MQWhZLXZhQTJiQ0JLbmdOVjJSUmVRTkFuYTJrTGFLeDMxM2VQVkU5MkVMLUsyYVdwcUM3Y1FtUUdXaU9ObjNXTG5wcEkwUFQ2c1l4cWoyenlzUUgzZXY0QkNR?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5MQWhZLXZhQTJiQ0JLbmdOVjJSUmVRTkFuYTJrTGFLeDMxM2VQVkU5MkVMLUsyYVdwcUM3Y1FtUUdXaU9ObjNXTG5wcEkwUFQ2c1l4cWoyenlzUUgzZXY0QkNR?oc=5\" target=\"_blank\">Hong Kong steps up cybersecurity as nearly 600 firms seek AI security scans amid surge in attacks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Global Times</font>",
+      "published": "Sun, 13 Dec 2026 14:03:00 GMT",
+      "score": 10.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "UK Nuclear Research Agency Hit by Cybersecurity Breach - LinkedIn",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSERwNXNyMDNtcHFuSHBtbTQ5d2JBanExTXdrNkI3ckVmdERGcy1tOTJYMEZGM2d2SDY0SUg1SFJ0elVPVFBrb0NqS2hlbVgtSHJOSkJpam1kYTMtRjB1V1BFY2szTXByV3NWYTdXTnh4QkNBdFVLeUZlblc1eEhhUlphM3Z0eTd5UHcyUXloYnllZw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxNSERwNXNyMDNtcHFuSHBtbTQ5d2JBanExTXdrNkI3ckVmdERGcy1tOTJYMEZGM2d2SDY0SUg1SFJ0elVPVFBrb0NqS2hlbVgtSHJOSkJpam1kYTMtRjB1V1BFY2szTXByV3NWYTdXTnh4QkNBdFVLeUZlblc1eEhhUlphM3Z0eTd5UHcyUXloYnllZw?oc=5\" target=\"_blank\">UK Nuclear Research Agency Hit by Cybersecurity Breach</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LinkedIn</font>",
+      "published": "Sun, 13 Dec 2026 19:00:04 GMT",
+      "score": 10.0
     }
   ]
 }
