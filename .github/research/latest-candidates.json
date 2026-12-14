@@ -1,23 +1,127 @@
 {
-  "generated_at_utc": "2026-12-13T19:15:18.268866+00:00",
+  "generated_at_utc": "2026-12-14T21:11:48.149916+00:00",
   "publication_enabled": false,
   "editorial_note": "Candidates require human/editorial review and original technical work before publication.",
   "feed_errors": [],
   "candidates": [
     {
       "source": "The Hacker News",
-      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
-      "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes. The company does not say whether any of the",
-      "published": "Sat, 12 Dec 2026 15:40:06 +0530",
-      "score": 19.0
+      "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+      "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+      "summary": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited. \"Partners and customers with MiCollab and MiVB SVI systems, particularly for systems accessible from untrusted networks, should",
+      "published": "Mon, 14 Dec 2026 13:18:35 +0530",
+      "score": 29.0
+    },
+    {
+      "source": "CISA",
+      "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
+      "url": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
+      "summary": "<p>This <a href=\"https://cyber.gouv.fr/en/publications/jointly-led-international-publications/statement-on-strengthening-small-and-medium-sized-enterprises-cybersecurity-capabilities/\" target=\"_blank\">joint statement</a> from the Cybersecurity and Infrastructure Security Agency (CISA) and Group of Seven (G7) Cybersecurity Working Group partners recognizes the important role small and medium enterprises (SMEs) play in national economies, employment, and global supply chains. Cyber incidents affecting SMEs can disrupt business operations, harm economic stability, and reduce organizational resilience. SMEs face increasing cyber threats while navigating resource constraints, limited cybersecurity expertise, and digital dependencies that increase exposure and potential compromise.</p> <p>The statement highlights cybersecurity initiatives, resources, and tools used across G7 partner countries that can help strengthen SME cybersecurity. These include cyber hygiene guidance, cybersecurity matu",
+      "published": "Mon, 14 Dec 26 12:00:00 +0000",
+      "score": 24.0
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+      "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+      "summary": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today. The company confirms it worked with Intellexa and says it stopped after learning of U.S. Treasury sanctions on Intellexa, the first of",
+      "published": "Mon, 14 Dec 2026 18:46:33 +0530",
+      "score": 24.0
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
+      "url": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
+      "summary": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any other privileged identity. A typical deployment job might retrieve a cloud credential, publish a container image and update a production service. If a third-party component",
+      "published": "Mon, 14 Dec 2026 17:10:03 +0530",
+      "score": 23.0
     },
     {
       "source": "BleepingComputer",
-      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
-      "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
-      "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]",
-      "published": "Sat, 12 Dec 2026 09:10:19 -0500",
+      "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+      "summary": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]",
+      "published": "Mon, 14 Dec 2026 14:32:22 -0500",
+      "score": 21.0
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+      "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+      "summary": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on December 9, 2026, also led to the arrest of a 25-year-old Ukrainian citizen in Romania in connection with operating a",
+      "published": "Mon, 14 Dec 2026 22:22:05 +0530",
+      "score": 20.0
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+      "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+      "summary": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency. [...]",
+      "published": "Mon, 14 Dec 2026 11:36:17 -0500",
+      "score": 20.0
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Backup is now a security control: Building the 2027 MSP stack",
+      "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+      "summary": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, detection, and recovery can improve client resilience in 2027. [...]",
+      "published": "Mon, 14 Dec 2026 10:01:11 -0500",
+      "score": 20.0
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
+      "url": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
+      "summary": "<p>Tracked as CVE-2026-140097, the flaw allows unauthenticated attackers to achieve remote code execution.</p> <p>The post <a href=\"https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/\">Critical Vite Vulnerability Exploited Before CVE Publication</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "published": "Mon, 14 Dec 2026 13:30:05 +0000",
+      "score": 20.0
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "Suspected Kazu Ransomware Operator Arrested in Morocco",
+      "url": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/",
+      "summary": "<p>Active since mid-2025, the gang has hit at least 42 organizations across multiple sectors, including healthcare and government.</p> <p>The post <a href=\"https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/\">Suspected Kazu Ransomware Operator Arrested in Morocco</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "published": "Mon, 14 Dec 2026 14:27:10 +0000",
+      "score": 19.0
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
+      "url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+      "summary": "<p>A Chinese-speaking actor likely leveraged Artex to plant webshells as ransomware groups started exploiting NemesIIS.</p> <p>The post <a href=\"https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/\">US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "published": "Mon, 14 Dec 2026 11:03:06 +0000",
+      "score": 19.0
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+      "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+      "summary": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in October 2026, has been codenamed SoftSeal by Guardio. The activity is estimated to have sent tens of millions of fully",
+      "published": "Mon, 14 Dec 2026 22:31:55 +0530",
+      "score": 18.0
+    },
+    {
+      "source": "The Hacker News",
+      "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+      "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+      "summary": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user’s computer. Some hardware wallets had been tampered with before buyers even opened the box. And attackers used a company’s own bots to",
+      "published": "Mon, 14 Dec 2026 21:07:39 +0530",
+      "score": 18.0
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+      "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+      "summary": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known as NemesIIS and IIS2Bleed, respectively. \"In light of the recently disclosed NemesIIS vulnerability (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705)",
+      "published": "Mon, 14 Dec 2026 15:33:00 +0530",
+      "score": 18.0
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+      "summary": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI. The activity has been found to weaponize CVE-2026-140097 (CVSS score: 9.1), a critical improper escaping vulnerability",
+      "published": "Mon, 14 Dec 2026 13:27:25 +0530",
       "score": 16.0
     },
     {
@@ -29,11 +133,35 @@
       "score": 15.0
     },
     {
-      "source": "The Hacker News",
-      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-      "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-      "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file. The company's threat",
-      "published": "Sat, 12 Dec 2026 15:14:28 +0530",
+      "source": "BleepingComputer",
+      "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+      "summary": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
+      "published": "Mon, 14 Dec 2026 09:04:56 -0500",
+      "score": 15.0
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Microsoft: Windows Server 2016 reaches end of support next month",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
+      "summary": "Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]",
+      "published": "Mon, 14 Dec 2026 07:53:26 -0500",
+      "score": 15.0
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Microsoft says December security updates may fail on some PCs",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+      "summary": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]",
+      "published": "Mon, 14 Dec 2026 06:46:23 -0500",
+      "score": 15.0
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+      "summary": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update. [...]",
+      "published": "Mon, 14 Dec 2026 03:44:29 -0500",
       "score": 15.0
     },
     {
@@ -45,164 +173,36 @@
       "score": 15.0
     },
     {
-      "source": "BleepingComputer",
-      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-      "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
-      "published": "Sat, 12 Dec 2026 10:16:54 -0500",
-      "score": 15.0
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
-      "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
-      "summary": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]",
-      "published": "Fri, 11 Dec 2026 14:28:28 -0500",
-      "score": 15.0
-    },
-    {
       "source": "Google News Cybersecurity",
-      "title": "Kazakhstan, U.S. company Fortinet sign deal to strengthen cybersecurity cooperation - Qazinform",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSGxZUG9NMkV2WUVwNDVVR2VRSzZ6bkNZSXZUX0RwUTQzV3lXVmhaVlhfWVhKRFd5SnVSeTZuVFJRNTlJMEE3YlhaMHZWU0dvQnVNQ2NybGxQZlE3QmZTbXQwemk5NS1sTVdRdUo4VzV1WS04VlliN1lDaWljc1o0a1FQQzNGNUI4ZlJWZWhsM1FhSTdSSjhfbVhkdDBibWlSS2t2OTJkYk9ZejRXTWxyVk9fS1fSAbQBQVVfeXFMTWdPWXVBc2lWQnYzVUY3UzROTGVZTHF1eFh4dDFNSnlfTXhRM1hiSDdPZ2p6Rno2bmFnUnIzV3pOMzV4dm90RmIxdjlfX1ZLbkRZZFprMWZGeHBzTnRhakZid01JNUExS01TYnhLdTBjZzFGRFllY1dmUEdMbkJVMXZLY2Vla3JuOUdNZWt2ZDAyejhfdFhvZ2s1VF9lTlZ3UEFWMHlQYVhQaTRXaFhyMDdPRXVy?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQSGxZUG9NMkV2WUVwNDVVR2VRSzZ6bkNZSXZUX0RwUTQzV3lXVmhaVlhfWVhKRFd5SnVSeTZuVFJRNTlJMEE3YlhaMHZWU0dvQnVNQ2NybGxQZlE3QmZTbXQwemk5NS1sTVdRdUo4VzV1WS04VlliN1lDaWljc1o0a1FQQzNGNUI4ZlJWZWhsM1FhSTdSSjhfbVhkdDBibWlSS2t2OTJkYk9ZejRXTWxyVk9fS1fSAbQBQVVfeXFMTWdPWXVBc2lWQnYzVUY3UzROTGVZTHF1eFh4dDFNSnlfTXhRM1hiSDdPZ2p6Rno2bmFnUnIzV3pOMzV4dm90RmIxdjlfX1ZLbkRZZFprMWZGeHBzTnRhakZid01JNUExS01TYnhLdTBjZzFGRFllY1dmUEdMbkJVMXZLY2Vla3JuOUdNZWt2ZDAyejhfdFhvZ2s1VF9lTlZ3UEFWMHlQYVhQaTRXaFhyMDdPRXVy?oc=5\" target=\"_blank\">Kazakhstan, U.S. company Fortinet sign deal to strengthen cybersecurity cooperation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Qazinform</font>",
-      "published": "Sun, 13 Dec 2026 15:27:34 GMT",
-      "score": 14.0
-    },
-    {
-      "source": "Google News Cybersecurity",
-      "title": "HKBN, Sangfor partner on cloud infrastructure and cybersecurity services - Telecompaper",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQnl4TVZFdHRkMFBPNHFTTUlDRXFwUjJPelUyOUdvYkk5Wk1mQ0QxNW02UVFSLUJramM3MURSOFI0Um1BMUpNbzlaM3A4czZmNGktU3VNUUFyN1lrenNMTGhvTExMbm9tcXdhS2VEN041eWVNNEF5T0hHRERSUmVDREpESzZpdzFSY3JKZ2NrOGZXV185ZU5yRC1aNHI3WTE5bUdZZEU1SFJzeUpTTVpsdUgtRVA?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQQnl4TVZFdHRkMFBPNHFTTUlDRXFwUjJPelUyOUdvYkk5Wk1mQ0QxNW02UVFSLUJramM3MURSOFI0Um1BMUpNbzlaM3A4czZmNGktU3VNUUFyN1lrenNMTGhvTExMbm9tcXdhS2VEN041eWVNNEF5T0hHRERSUmVDREpESzZpdzFSY3JKZ2NrOGZXV185ZU5yRC1aNHI3WTE5bUdZZEU1SFJzeUpTTVpsdUgtRVA?oc=5\" target=\"_blank\">HKBN, Sangfor partner on cloud infrastructure and cybersecurity services</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Telecompaper</font>",
-      "published": "Sun, 13 Dec 2026 10:32:38 GMT",
+      "title": "Meta and Microsoft Outages Put Cybersecurity Back in the Spotlight - Barron's",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTGduVmlEcmpheEZ5YjBuaEhZZzJmdGtvUm8xWHBsSV9KdEZCQ2J4Y0p6RW00VGRuRC1DSGJTOW1ReVMzcHhLOG9mbEZnZWh0N3RGLUdiamE0aUp0ZnNGS0hNbG4xOWM3OFNzVkFrNDJlZTM3NmNyaEttT19VQkNVMGV3VkVuM2FOSXZWVFVn?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOTGduVmlEcmpheEZ5YjBuaEhZZzJmdGtvUm8xWHBsSV9KdEZCQ2J4Y0p6RW00VGRuRC1DSGJTOW1ReVMzcHhLOG9mbEZnZWh0N3RGLUdiamE0aUp0ZnNGS0hNbG4xOWM3OFNzVkFrNDJlZTM3NmNyaEttT19VQkNVMGV3VkVuM2FOSXZWVFVn?oc=5\" target=\"_blank\">Meta and Microsoft Outages Put Cybersecurity Back in the Spotlight</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Barron's</font>",
+      "published": "Mon, 14 Dec 2026 15:53:00 GMT",
       "score": 13.0
     },
     {
       "source": "The Hacker News",
-      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-      "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
-      "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are available, and users at risk are advised to install them and then move their",
-      "published": "Sat, 12 Dec 2026 17:18:35 +0530",
+      "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+      "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+      "summary": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package that allows AI assistants to directly interact with Zotero, a reference management application designed for collecting, organizing, and citing research",
+      "published": "Mon, 14 Dec 2026 18:46:08 +0530",
       "score": 12.0
     },
     {
       "source": "The Hacker News",
-      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-      "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
-      "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to it. The incident page still listed a full outage today, with no date for",
-      "published": "Sat, 12 Dec 2026 16:23:27 +0530",
+      "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+      "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+      "summary": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential attacker a way into an affected computer, and the company cannot confirm whether anyone used it. Genuine and tampered packages carried the same version number, 4.38.2, so",
+      "published": "Mon, 14 Dec 2026 16:29:08 +0530",
       "score": 12.0
     },
     {
-      "source": "BleepingComputer",
-      "title": "EVE Online data breach exposes players' real-world identities",
-      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-      "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
-      "published": "Sat, 12 Dec 2026 12:50:56 -0500",
+      "source": "The Hacker News",
+      "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
+      "url": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
+      "summary": "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027. \"Effective 1 January 2027, the app providers are required to create new user accounts only with SIM binding and to carry out SIM binding for user accounts already existing on 31 December 2026 in an automated manner",
+      "published": "Mon, 14 Dec 2026 14:58:23 +0530",
       "score": 12.0
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
-      "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-      "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
-      "published": "Fri, 11 Dec 2026 15:16:48 -0500",
-      "score": 12.0
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
-      "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
-      "summary": "<p>The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year.</p> <p>The post <a href=\"https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/\">AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-      "published": "Sat, 12 Dec 2026 10:06:50 +0000",
-      "score": 11.0
-    },
-    {
-      "source": "Google News Cybersecurity",
-      "title": "San Antonio looks to be a leader on cybersecurity - San Antonio Report",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTDM0dTVLNnFIa2NHN1NfN0paVUV4YU91UXZXN2xRcGRtYl9OX2NiQkNsMF8tS2R4Q2RkUjk1elphVE5UenpLcEtfWHNFNWNtdC1INU81bk5yRUJ1U1o3dTgtRGliMG0wMk1UMWFoV1YzX2t2Q19wT2FadExoOFV2UWd2cU9BSTZYbnlFQ3R1UQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNTDM0dTVLNnFIa2NHN1NfN0paVUV4YU91UXZXN2xRcGRtYl9OX2NiQkNsMF8tS2R4Q2RkUjk1elphVE5UenpLcEtfWHNFNWNtdC1INU81bk5yRUJ1U1o3dTgtRGliMG0wMk1UMWFoV1YzX2t2Q19wT2FadExoOFV2UWd2cU9BSTZYbnlFQ3R1UQ?oc=5\" target=\"_blank\">San Antonio looks to be a leader on cybersecurity</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">San Antonio Report</font>",
-      "published": "Sun, 13 Dec 2026 11:00:00 GMT",
-      "score": 10.0
-    },
-    {
-      "source": "Google News Cybersecurity",
-      "title": "2026 in Review: The Year That Cybersecurity Went Autonomous - GovTech",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTXBzdTNQR29nUVFDUHpWczJlQW9PZmtISWlfQThHT3VRelVqQjBSemoxZTA2aFJKS3JWdjIzM2dQTFVOcnlEbnpOekpkRGhINkZoOXBMb2xxaFE1bUZaQkYtMzFCaVlQZWFEaVVuZ3h1blozU0x2MjdkQm1TRGZ6b2sxZ2JsZGtpZVJVMVJoVzdMbHM1YkVXZEkxRGp3LU1TTlZtSWN6R3pLUmpXUXZyLTVHaXA?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOTXBzdTNQR29nUVFDUHpWczJlQW9PZmtISWlfQThHT3VRelVqQjBSemoxZTA2aFJKS3JWdjIzM2dQTFVOcnlEbnpOekpkRGhINkZoOXBMb2xxaFE1bUZaQkYtMzFCaVlQZWFEaVVuZ3h1blozU0x2MjdkQm1TRGZ6b2sxZ2JsZGtpZVJVMVJoVzdMbHM1YkVXZEkxRGp3LU1TTlZtSWN6R3pLUmpXUXZyLTVHaXA?oc=5\" target=\"_blank\">2026 in Review: The Year That Cybersecurity Went Autonomous</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GovTech</font>",
-      "published": "Sun, 13 Dec 2026 10:15:01 GMT",
-      "score": 10.0
-    },
-    {
-      "source": "Google News Cybersecurity",
-      "title": "Social Security teases major changes in ‘digital-first’ push during cybersecurity crackdown - New York Post",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQelFqRTlnNU1OeWRBN0RpRmN2dlhvQ0N5aVo3TWpyN3h1VzZRR3dVOFdRMXM3NlE0bUlxY2hNSHItWE05Ty11VEx6YTZzR1E1cjFraXA1ZHFPVjZnbU41bjJJbzVoODdRZnZLejZpQTFXekxVb2ZpbVV4c0toRjFweVNFYzlST0N1bVFvSUtWTXo3bXhDOFBOY3BTVTJKZ2t5amZKalBBSmV2YkJjZ0FJZnhJckdQOGxFSHJCYVZYRS0weGNtdlpoVXZhMnF2ZVVF?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxQelFqRTlnNU1OeWRBN0RpRmN2dlhvQ0N5aVo3TWpyN3h1VzZRR3dVOFdRMXM3NlE0bUlxY2hNSHItWE05Ty11VEx6YTZzR1E1cjFraXA1ZHFPVjZnbU41bjJJbzVoODdRZnZLejZpQTFXekxVb2ZpbVV4c0toRjFweVNFYzlST0N1bVFvSUtWTXo3bXhDOFBOY3BTVTJKZ2t5amZKalBBSmV2YkJjZ0FJZnhJckdQOGxFSHJCYVZYRS0weGNtdlpoVXZhMnF2ZVVF?oc=5\" target=\"_blank\">Social Security teases major changes in ‘digital-first’ push during cybersecurity crackdown</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">New York Post</font>",
-      "published": "Sun, 13 Dec 2026 15:41:00 GMT",
-      "score": 10.0
-    },
-    {
-      "source": "Google News Cybersecurity",
-      "title": "SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 12 - Security Affairs",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcGdjZG40M2wxWndrTEpaWjBkY0xubjB1MlJMdEdhZVlxU3B3dmJKM1N3SkliY2ZtMmhtcGMzQTR4SnJaQlhSTzlmd3VKamlXb1pKMVhIOGlyLXpEclBHR3BqbmxpTng1dzZ3azJqcW9keDJGcUJrRzZmSkNTb0VlcWE0NDFxVnpyVkd1VWhFVFpvXzRINlk1LTFGVGrSAaIBQVVfeXFMTWhqYzE1TkV2eXBSV3d6eVFJNEk0WGc4TllrZkpyWTZhNE9uYzBNTkNFZUNCcjJobGR0bXlmbk5FV0VxdU41TVNuNFMxdktWVU1DdDhlYTdEZ3h6bkVxS3dWQ29IQ2RpR00ya0s1SzRIbUM1M1ozc201RjlsQjVoVmpsOXdqbDctUVR4N0lZWmt4aXR4LTVCb01QdWNzaVhXcnBn?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPcGdjZG40M2wxWndrTEpaWjBkY0xubjB1MlJMdEdhZVlxU3B3dmJKM1N3SkliY2ZtMmhtcGMzQTR4SnJaQlhSTzlmd3VKamlXb1pKMVhIOGlyLXpEclBHR3BqbmxpTng1dzZ3azJqcW9keDJGcUJrRzZmSkNTb0VlcWE0NDFxVnpyVkd1VWhFVFpvXzRINlk1LTFGVGrSAaIBQVVfeXFMTWhqYzE1TkV2eXBSV3d6eVFJNEk0WGc4TllrZkpyWTZhNE9uYzBNTkNFZUNCcjJobGR0bXlmbk5FV0VxdU41TVNuNFMxdktWVU1DdDhlYTdEZ3h6bkVxS3dWQ29IQ2RpR00ya0s1SzRIbUM1M1ozc201RjlsQjVoVmpsOXdqbDctUVR4N0lZWmt4aXR4LTVCb01QdWNzaVhXcnBn?oc=5\" target=\"_blank\">SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 12</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Security Affairs</font>",
-      "published": "Sun, 13 Dec 2026 18:24:28 GMT",
-      "score": 10.0
-    },
-    {
-      "source": "Google News Cybersecurity",
-      "title": "Maryland declares state of emergency amid payroll and benefits cybersecurity concern - NPR",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNXN6Yk42ajEwTFdpdjJPV1lPSWxZMnZNa2xIRG9RU3lJNU80TU9RRVJmeHBFTzV6YXFhQXlxcEY2TUlyUkQ0eVc3LXRmYmhhYVFLeWozS2tiSVotWXBMMnF2MG1nalZieFFGdHRsSGVZRlRIZTFlVG81eVdUdS0zVGFMdEh5S1Y4RjJVMGo0eWhJVkJiOGU3QUdlZEdidHVrbXFZbWFrc1R3MkVSNF9mMmVJaHdKOTZyOWtXMHYzai0yTzBaSUZ0cw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNXN6Yk42ajEwTFdpdjJPV1lPSWxZMnZNa2xIRG9RU3lJNU80TU9RRVJmeHBFTzV6YXFhQXlxcEY2TUlyUkQ0eVc3LXRmYmhhYVFLeWozS2tiSVotWXBMMnF2MG1nalZieFFGdHRsSGVZRlRIZTFlVG81eVdUdS0zVGFMdEh5S1Y4RjJVMGo0eWhJVkJiOGU3QUdlZEdidHVrbXFZbWFrc1R3MkVSNF9mMmVJaHdKOTZyOWtXMHYzai0yTzBaSUZ0cw?oc=5\" target=\"_blank\">Maryland declares state of emergency amid payroll and benefits cybersecurity concern</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NPR</font>",
-      "published": "Sat, 12 Dec 2026 22:33:44 GMT",
-      "score": 10.0
-    },
-    {
-      "source": "Google News Cybersecurity",
-      "title": "US accelerates cybersecurity upgrades as researcher predicts major catalyst for quantum security stocks in 2027 - Crypto News",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1qYzJhbV94YWVSUDZlTkpqTFhzN19uVnBBZDNDNGRxcXViZ1NYX2FPOHVJSXRIc0NiY3Fxa3gxa1Zqcm84Um9DVERBdzAtMnJkWm1xVV9mdjRHdkh2dlNXenhTOHpTaEd1M1N0amF5d3djcG9qSmdsNTBwRnhUUQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE1qYzJhbV94YWVSUDZlTkpqTFhzN19uVnBBZDNDNGRxcXViZ1NYX2FPOHVJSXRIc0NiY3Fxa3gxa1Zqcm84Um9DVERBdzAtMnJkWm1xVV9mdjRHdkh2dlNXenhTOHpTaEd1M1N0amF5d3djcG9qSmdsNTBwRnhUUQ?oc=5\" target=\"_blank\">US accelerates cybersecurity upgrades as researcher predicts major catalyst for quantum security stocks in 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Crypto News</font>",
-      "published": "Sun, 13 Dec 2026 13:43:46 GMT",
-      "score": 10.0
-    },
-    {
-      "source": "Google News Cybersecurity",
-      "title": "Cybersecurity threats target government sites in string of hacks - Fox News",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHdDNhcEI0R3YzNUJFZXd0R0FGM3EyaHRENzFvQW02b014NEZqNHY5VE16Y0xOSUtfSnBGY183ZmxhTGJOYUdCaWlHVUJ5a3h0R3J3OTNR?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHdDNhcEI0R3YzNUJFZXd0R0FGM3EyaHRENzFvQW02b014NEZqNHY5VE16Y0xOSUtfSnBGY183ZmxhTGJOYUdCaWlHVUJ5a3h0R3J3OTNR?oc=5\" target=\"_blank\">Cybersecurity threats target government sites in string of hacks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fox News</font>",
-      "published": "Sun, 13 Dec 2026 17:42:44 GMT",
-      "score": 10.0
-    },
-    {
-      "source": "Google News Cybersecurity",
-      "title": "Booz Allen Cybersecurity Benchmark Highlights Defensive AI Limitations as Autonomous Attack Capabilities Expand - Yahoo Finance UK",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYUdDY0NxU200VkFpaHJvaTVtTUw2eUVEelFqbmg2WmttVjljRXM2Q25DYWtacU9tRGRkb2pnVW9Kbi1LWUNxUTVCMl9sLXlrcFJoelNuNGtTYmdobkJZM1dXeXRWTVZjYjlVRnpsWnp5ZW5aY3E0M0NGQnl5ckJsR3FWQmhXRDVqYU4yWnFCN1lST3V0UmM1Ui1n?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPYUdDY0NxU200VkFpaHJvaTVtTUw2eUVEelFqbmg2WmttVjljRXM2Q25DYWtacU9tRGRkb2pnVW9Kbi1LWUNxUTVCMl9sLXlrcFJoelNuNGtTYmdobkJZM1dXeXRWTVZjYjlVRnpsWnp5ZW5aY3E0M0NGQnl5ckJsR3FWQmhXRDVqYU4yWnFCN1lST3V0UmM1Ui1n?oc=5\" target=\"_blank\">Booz Allen Cybersecurity Benchmark Highlights Defensive AI Limitations as Autonomous Attack Capabilities Expand</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance UK</font>",
-      "published": "Sun, 13 Dec 2026 11:31:00 GMT",
-      "score": 10.0
-    },
-    {
-      "source": "Google News Cybersecurity",
-      "title": "62% of US cities fail email spoofing tests, exposing local governments to AI phishing - Technical.ly",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQTRPTkpBTGo0X2dsTjE3VHBvVzgwOVoxZ3hyUTF5TUE2bHlQWUNWcmgzRWtmaVRpUC1haXk2NF9STjVQYV9ObzNBb2FnVWpNYXNpVHRBYVBtU0pxRW9pdkRVaWNmQXJYQldQRTFPTW11QzlvdEVBYjFGbjU0d0ViQzlkY1liUVNl?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQTRPTkpBTGo0X2dsTjE3VHBvVzgwOVoxZ3hyUTF5TUE2bHlQWUNWcmgzRWtmaVRpUC1haXk2NF9STjVQYV9ObzNBb2FnVWpNYXNpVHRBYVBtU0pxRW9pdkRVaWNmQXJYQldQRTFPTW11QzlvdEVBYjFGbjU0d0ViQzlkY1liUVNl?oc=5\" target=\"_blank\">62% of US cities fail email spoofing tests, exposing local governments to AI phishing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Technical.ly</font>",
-      "published": "Sun, 13 Dec 2026 13:18:19 GMT",
-      "score": 10.0
-    },
-    {
-      "source": "Google News Cybersecurity",
-      "title": "Hong Kong steps up cybersecurity as nearly 600 firms seek AI security scans amid surge in attacks - Global Times",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5MQWhZLXZhQTJiQ0JLbmdOVjJSUmVRTkFuYTJrTGFLeDMxM2VQVkU5MkVMLUsyYVdwcUM3Y1FtUUdXaU9ObjNXTG5wcEkwUFQ2c1l4cWoyenlzUUgzZXY0QkNR?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5MQWhZLXZhQTJiQ0JLbmdOVjJSUmVRTkFuYTJrTGFLeDMxM2VQVkU5MkVMLUsyYVdwcUM3Y1FtUUdXaU9ObjNXTG5wcEkwUFQ2c1l4cWoyenlzUUgzZXY0QkNR?oc=5\" target=\"_blank\">Hong Kong steps up cybersecurity as nearly 600 firms seek AI security scans amid surge in attacks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Global Times</font>",
-      "published": "Sun, 13 Dec 2026 14:03:00 GMT",
-      "score": 10.0
-    },
-    {
-      "source": "Google News Cybersecurity",
-      "title": "UK Nuclear Research Agency Hit by Cybersecurity Breach - LinkedIn",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSERwNXNyMDNtcHFuSHBtbTQ5d2JBanExTXdrNkI3ckVmdERGcy1tOTJYMEZGM2d2SDY0SUg1SFJ0elVPVFBrb0NqS2hlbVgtSHJOSkJpam1kYTMtRjB1V1BFY2szTXByV3NWYTdXTnh4QkNBdFVLeUZlblc1eEhhUlphM3Z0eTd5UHcyUXloYnllZw?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxNSERwNXNyMDNtcHFuSHBtbTQ5d2JBanExTXdrNkI3ckVmdERGcy1tOTJYMEZGM2d2SDY0SUg1SFJ0elVPVFBrb0NqS2hlbVgtSHJOSkJpam1kYTMtRjB1V1BFY2szTXByV3NWYTdXTnh4QkNBdFVLeUZlblc1eEhhUlphM3Z0eTd5UHcyUXloYnllZw?oc=5\" target=\"_blank\">UK Nuclear Research Agency Hit by Cybersecurity Breach</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LinkedIn</font>",
-      "published": "Sun, 13 Dec 2026 19:00:04 GMT",
-      "score": 10.0
     }
   ]
 }
