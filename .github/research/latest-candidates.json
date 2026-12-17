@@ -1,9 +1,17 @@
 {
-  "generated_at_utc": "2026-12-16T15:28:55.636568+00:00",
+  "generated_at_utc": "2026-12-17T11:04:37.280485+00:00",
   "publication_enabled": false,
   "editorial_note": "Candidates require human/editorial review and original technical work before publication.",
   "feed_errors": [],
   "candidates": [
+    {
+      "source": "The Hacker News",
+      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, which runs when remote-access VPN is turned on. The company said it learned of the attacks in",
+      "published": "Thu, 17 Dec 2026 00:19:03 +0530",
+      "score": 48.0
+    },
     {
       "source": "CISA",
       "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
@@ -37,6 +45,14 @@
       "score": 39.0
     },
     {
+      "source": "BleepingComputer",
+      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+      "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
+      "published": "Wed, 16 Dec 2026 14:04:36 -0500",
+      "score": 38.0
+    },
+    {
       "source": "CISA",
       "title": "Mitsubishi Electric GX Works3",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
@@ -53,6 +69,22 @@
       "score": 36.0
     },
     {
+      "source": "The Hacker News",
+      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+      "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+      "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released yesterday for the three supported branches and, as an exception, for Drupal 10, which reached",
+      "published": "Thu, 17 Dec 2026 12:44:15 +0530",
+      "score": 35.0
+    },
+    {
+      "source": "CISA",
+      "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+      "summary": "<p>CISA has added 22 new vulnerabilities to its <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\"><u>Known Exploited Vulnerabilities (KEV) Catalog</u></a>, based on evidence of active exploitation.</p> <ul> <li><a href=\"https://www.cve.org/CVERecord?id=CVE-2022-0342\" target=\"_blank\"><u>CVE-2022-0342</u></a> Zyxel Multiple Firewalls Improper Authentication Vulnerability</li> <li><a href=\"https://www.cve.org/CVERecord?id=CVE-2022-26771\" target=\"_blank\"><u>CVE-2022-26771</u></a> Apple Multiple Products Out-of-Bounds Write Vulnerability&nbsp;</li> <li><a href=\"https://www.cve.org/CVERecord?id=CVE-2022-32793\" target=\"_blank\"><u>CVE-2022-32793</u></a> Apple Multiple Products Out-of-Bounds Write Vulnerability&nbsp;&nbsp;</li> <li><a href=\"https://www.cve.org/CVERecord?id=CVE-2023-45648\" target=\"_blank\"><u>CVE-2023-45648</u></a> Apache Tomcat Improper Input Validation Vulnerability&nbsp;&nbsp;</li> <li><a href=\"https://www.cve.org/CVERecord?id=CVE-2024-3157\" target=\"_blank",
+      "published": "Wed, 16 Dec 26 12:00:00 +0000",
+      "score": 34.0
+    },
+    {
       "source": "CISA",
       "title": "Schneider Electric PowerLogic Engineering Suite",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
@@ -66,14 +98,6 @@
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
       "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-06.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data. Siemens has released new versions for the affected products and recommends to update to the latest versions.</strong></p> <p>The following versions of Siemens Building X Access for Android/iOS are affected:</p> <ul> <li>Building X Access for Android vers:intdot/&lt;2.3.2 (CVE-2026-101194, CVE-2026-101199)</li> <li>Building X Access for iOS vers:intdot/&lt;2.3.2 (CVE-2026-101194, CVE-2026-101199)</li> </ul> <div class=\"csaf-table\"> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-pr",
       "published": "Tue, 15 Dec 26 12:00:00 +0000",
-      "score": 32.0
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
-      "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
-      "summary": "<p>The critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands.</p> <p>The post <a href=\"https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/\">CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-      "published": "Wed, 16 Dec 2026 09:30:43 +0000",
       "score": 32.0
     },
     {
@@ -173,36 +197,12 @@
       "score": 25.0
     },
     {
-      "source": "The Hacker News",
-      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-      "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
-      "summary": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated remote code execution. \"Named NemesIIS Autohunt by its authors, the worm is designed to discover,",
-      "published": "Tue, 15 Dec 2026 14:57:30 +0530",
-      "score": 24.0
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
-      "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-      "summary": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on December 9, 2026, also led to the arrest of a 25-year-old Ukrainian citizen in Romania in connection with operating a",
-      "published": "Mon, 14 Dec 2026 22:22:05 +0530",
-      "score": 20.0
-    },
-    {
       "source": "BleepingComputer",
-      "title": "Trend Micro discloses data breach after NemesIIS attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-      "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
-      "published": "Tue, 15 Dec 2026 11:00:30 -0500",
-      "score": 19.0
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Cloud security: Credentials can be rotated, but trust can't",
-      "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
-      "summary": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, restrict, and revoke federated trust relationships. [...]",
-      "published": "Tue, 15 Dec 2026 10:01:11 -0500",
-      "score": 19.0
+      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+      "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+      "published": "Wed, 16 Dec 2026 15:42:34 -0500",
+      "score": 25.0
     }
   ]
 }
