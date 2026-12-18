@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T11:04:37.280485+00:00",
+  "generated_at_utc": "2026-12-18T10:39:06.954744+00:00",
   "publication_enabled": false,
   "editorial_note": "Candidates require human/editorial review and original technical work before publication.",
   "feed_errors": [],
@@ -14,59 +14,11 @@
     },
     {
       "source": "CISA",
-      "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-04.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime and affecting multiple Schneider Electric products. Failure to apply mitigations provided below may risk unauthenticated remote code execution which could result in disruption of normal system operations and compromise of the affected systems. Schneider Electric has identified potentially affected products and is providing remediation and mitigation guidance to help customers reduce their exposure.</strong></p> <p>The following versions of Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System are affected:</p> <ul> <li>Modicon M241 vers:all/* (CVE-2026-127148)</li> <li>Modicon M251 vers:all/* (CVE-2026-127148)</li> <li>Modicon M262 vers:a",
-      "published": "Tue, 15 Dec 26 12:00:00 +0000",
-      "score": 46.0
-    },
-    {
-      "source": "CISA",
-      "title": "Schneider Electric Google Brotli Decoder",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-03.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components, including Node.js and Microsoft .NET, used in Schneider Electric products. Successful exploitation of this vulnerability could allow an unauthenticated attacker to cause a denial of service, disclose sensitive information, or potentially execute arbitrary code. This could result in disruption of normal system operations, reduced product availability, or compromise of affected systems. Schneider Electric has identified potentially affected products and is providing remediation and mitigation guidance to help customers reduce their exposure.</strong></p> <p>The following v",
-      "published": "Tue, 15 Dec 26 12:00:00 +0000",
-      "score": 44.0
-    },
-    {
-      "source": "CISA",
-      "title": "Siemens Private Mendix Platform",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-09.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of-bounds write that could allow a remote, unauthenticated attacker to cause memory corruption and potentially execute arbitrary code.</strong></p> <p>The following versions of Siemens Private Mendix Platform are affected:</p> <ul> <li>Private Mendix Platform V1.24 vers:intdot/&lt;2.8.2 (CVE-2026-114938)</li> <li>Private Mendix Platform V2.8.0 vers:intdot/&lt;2.8.2 (CVE-2026-114938)</li> <li>Private Mendix Platform V2.8.1 vers:intdot/&lt;2.8.2 (CVE-2026-114938)</li> </ul> <div class=\"csaf-table\"> <table class=\"tablesaw tablesaw-stack\" data-tablesaw",
-      "published": "Tue, 15 Dec 26 12:00:00 +0000",
-      "score": 40.0
-    },
-    {
-      "source": "CISA",
-      "title": "Siemens WIBU CodeMeter Runtime",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-17.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and recommends updating to the latest versions.</strong></p> <p>The following versions of Siemens WIBU CodeMeter Runtime are affected:</p> <ul> <li>SIMATIC PCS neo V5.0 vers:all/* (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576)</li> <li>SIMATIC PCS neo V6.0 vers:all/* (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576)</li> <li>SIMATIC PCS neo V7.0 vers:intdot/&lt;7.0.1 (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576)</li> <li>SIMATIC WinCC OA V3.19 vers:intdot/&lt",
-      "published": "Tue, 15 Dec 26 12:00:00 +0000",
-      "score": 39.0
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-      "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
-      "published": "Wed, 16 Dec 2026 14:04:36 -0500",
-      "score": 38.0
-    },
-    {
-      "source": "CISA",
-      "title": "Mitsubishi Electric GX Works3",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-02.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>A security bypass vulnerability exists in the Block Password function of GX Works3. Successful exploitation of this vulnerability could allow a local attacker to bypass Block Password authentication by directly opening the control program information stored in GX Works3 project files, and then view, tamper with, destroy, or delete protected the protected control programs information.</strong></p> <p>The following versions of Mitsubishi Electric GX Works3 are affected:</p> <ul> <li>Mitsubishi Electric GX Works3 vers:all/* (CVE-2026-128787)</li> </ul> <div class=\"csaf-table\"> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-priority=\"persist\">CVSS</th> <th role=\"columnheader\">Vendor</th> <th role=\"columnheader\">Equipment</th> </tr> </t",
-      "published": "Tue, 15 Dec 26 12:00:00 +0000",
-      "score": 37.0
-    },
-    {
-      "source": "CISA",
-      "title": "CISA Malcolm",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-01.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of these vulnerabilities could allow an attacker to access unauthorized information, obtain credentials, and cause a denial-of-service condition.</strong></p> <p>The following versions of CISA Malcolm are affected:</p> <ul> <li>Malcolm &lt;=26.09.0 (CVE-2026-140285, CVE-2026-140286, CVE-2026-140287, CVE-2026-140288, CVE-2026-140296, CVE-2026-140305, CVE-2026-140308, CVE-2026-140309, CVE-2026-140310, CVE-2026-140311)</li> </ul> <div class=\"csaf-table\"> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-priority=\"persist\">CVSS</th> <th role=\"columnheader\">Vendor</th> <th role=\"columnheader\">Equipment</th> </tr> </thead> <tbody> <tr> <td>v3 8.7</td> <td>CISA</td> <td>Malcolm</td> </tr> </tbody> </table> <table clas",
-      "published": "Tue, 15 Dec 26 12:00:00 +0000",
-      "score": 36.0
+      "title": "DPS Telecom NetGuardian832-G5",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-02.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device.</strong></p> <p>The following versions of DPS Telecom NetGuardian832-G5 are affected:</p> <ul> <li>NetGuardian832-G5 &gt;=v5.0B|&lt;=v5.6I.0093 (CVE-2026-134590, CVE-2026-134906, CVE-2026-134911, CVE-2026-140328, CVE-2026-140438, CVE-2026-140439, CVE-2026-141678, CVE-2026-144494, CVE-2026-144495, CVE-2026-146742, CVE-2026-146745, CVE-2026-146852, CVE-2026-147462, CVE-2026-147468, CVE-2026-147469, CVE-2026-149190)</li> </ul> <div class=\"csaf-table\"> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-priority=\"persist\">CVSS</th> <th role=\"columnheader\">Vendor</th> <th role=\"columnheader\">Equipment</th> </tr> </thead> <tbody> <tr> ",
+      "published": "Thu, 17 Dec 26 12:00:00 +0000",
+      "score": 41.0
     },
     {
       "source": "The Hacker News",
@@ -86,123 +38,171 @@
     },
     {
       "source": "CISA",
-      "title": "Schneider Electric PowerLogic Engineering Suite",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-05.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment for configuration, integration, testing and maintenance Failure to apply the remediations provided below may risk exposure of sensitive data, which could result in unauthorized access to or modification of application data.</strong></p> <p>The following versions of Schneider Electric PowerLogic Engineering Suite are affected:</p> <ul> <li>PowerLogic Engineering Suite (PLES) vers:intdot/&lt;2.36.3, 2.36.3 (CVE-2026-132613)</li> </ul> <div class=\"csaf-table\"> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"",
-      "published": "Tue, 15 Dec 26 12:00:00 +0000",
+      "title": "Tenda Technology Co. HG15",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-07.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter firewall rules, and expose a root-owned telnet service.</strong></p> <p>The following versions of Tenda Technology Co. HG15 are affected:</p> <ul> <li>Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT &lt;=4.0.0-260302 (CVE-2026-134905, CVE-2026-146410)</li> </ul> <div class=\"csaf-table\"> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-priority=\"persist\">CVSS</th> <th role=\"columnheader\">Vendor</th> <th role=\"columnheader\">Equipment</th> </tr> </thead> <tbody> <tr> <td>v3 9.8</td> <td>Tenda Technology Co.</td> <td>Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT</td> </tr> </tbody> </table> <table class=\"tablesaw tablesaw-stack\"",
+      "published": "Thu, 17 Dec 26 12:00:00 +0000",
       "score": 32.0
     },
     {
       "source": "CISA",
-      "title": "Siemens Building X Access for Android/iOS",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-06.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data. Siemens has released new versions for the affected products and recommends to update to the latest versions.</strong></p> <p>The following versions of Siemens Building X Access for Android/iOS are affected:</p> <ul> <li>Building X Access for Android vers:intdot/&lt;2.3.2 (CVE-2026-101194, CVE-2026-101199)</li> <li>Building X Access for iOS vers:intdot/&lt;2.3.2 (CVE-2026-101194, CVE-2026-101199)</li> </ul> <div class=\"csaf-table\"> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-pr",
-      "published": "Tue, 15 Dec 26 12:00:00 +0000",
+      "title": "Tycon Systems TPDIN-SC48-20",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-09.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code.</strong></p> <p>The following versions of Tycon Systems TPDIN-SC48-20 are affected:</p> <ul> <li>TPDIN-SC48-20 V3 (switch board firmware) &gt;=All versions|&lt;3.2.0 (CVE-2026-149932, CVE-2026-149933, CVE-2026-149934, CVE-2026-149935, CVE-2026-149936, CVE-2026-149937)</li> </ul> <div class=\"csaf-table\"> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-priority=\"persist\">CVSS</th> <th role=\"columnheader\">Vendor</th> <th role=\"columnheader\">Equipment</th> </tr> </thead> <tbody> <tr> <td>v3 10</td> <td>Tycon Systems</",
+      "published": "Thu, 17 Dec 26 12:00:00 +0000",
       "score": 32.0
     },
     {
-      "source": "BleepingComputer",
-      "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-      "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
-      "published": "Wed, 16 Dec 2026 03:29:14 -0500",
-      "score": 29.0
+      "source": "CISA",
+      "title": "OFFIS DCMTK",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsma-26-351-01.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition.</strong></p> <p>The following versions of OFFIS DCMTK are affected:</p> <ul> <li>Toolkit &lt;3.6.9, &lt;3.7.1 (CVE-2026-125131, CVE-2026-44031, CVE-2026-125131, CVE-2026-44031)</li> </ul> <div class=\"csaf-table\"> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-priority=\"persist\">CVSS</th> <th role=\"columnheader\">Vendor</th> <th role=\"columnheader\">Equipment</th> </tr> </thead> <tbody> <tr> <td>v3 7.5</td> <td>OFFIS DCMTK</td> <td>Toolkit</td> </tr> </tbody> </table> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-t",
+      "published": "Thu, 17 Dec 26 12:00:00 +0000",
+      "score": 32.0
+    },
+    {
+      "source": "The Hacker News",
+      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+      "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+      "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API. \"The management console REST API of SonicWall SMA 1000 Series appliances",
+      "published": "Fri, 18 Dec 2026 10:51:26 +0530",
+      "score": 30.0
     },
     {
       "source": "CISA",
-      "title": "Siemens Polarion",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-08.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version.</strong></p> <p>The following versions of Siemens Polarion are affected:</p> <ul> <li>Polarion V2506 vers:intdot/&lt;2506.2610, vers:intdot/&lt;2506.2512 (CVE-2026-33860, CVE-2026-103861, CVE-2026-103862, CVE-2026-33859, CVE-2026-33861)</li> </ul> <div class=\"csaf-table\"> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-priority=\"persist\">CVSS</th> <th role=\"columnheader\">Vendor</th> <th role=\"columnheader\">Equipment</th> </tr> </thead> <tbody> <tr> <td>v3 8.8</td> <td>Siemens</t",
-      "published": "Tue, 15 Dec 26 12:00:00 +0000",
+      "title": "Inductive Automation Ignition",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-03.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions.</strong></p> <p>The following versions of Inductive Automation Ignition are affected:</p> <ul> <li>Ignition Gateway &gt;=8.3.0|&lt;=8.3.10, 8.1 (CVE-2026-146833)</li> </ul> <div class=\"csaf-table\"> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-priority=\"persist\">CVSS</th> <th role=\"columnheader\">Vendor</th> <th role=\"columnheader\">Equipment</th> </tr> </thead> <tbody> <tr> <td>v3 6.5</td> <td>Inductive Automation</td> <td>Ignition Gateway</td> </tr> </tbody> </table> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tab",
+      "published": "Thu, 17 Dec 26 12:00:00 +0000",
       "score": 28.0
     },
     {
       "source": "CISA",
-      "title": "Siemens COMOS",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-07.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>COMOS is affected by multiple heap-based buffer overflows in the third-party component PDFium. An attacker could exploit these vulnerabilities to achieve arbitrary code execution by tricking a user into importing or opening a crafted PDF file. Siemens has released a new version for COMOS and recommends to update to the latest version.</strong></p> <p>The following versions of Siemens COMOS are affected:</p> <ul> <li>COMOS vers:intdot/&lt;10.6.2 (CVE-2026-2648, CVE-2026-4455, CVE-2026-6305, CVE-2026-6306, CVE-2026-6361)</li> </ul> <div class=\"csaf-table\"> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-priority=\"persist\">CVSS</th> <th role=\"columnheader\">Vendor</th> <th role=\"columnheader\">Equipment</th> </tr> </thead> <tbody> <tr> <",
-      "published": "Tue, 15 Dec 26 12:00:00 +0000",
+      "title": "Lantronix Inc. EDS5000",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-05.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content.</strong></p> <p>The following versions of Lantronix Inc. EDS5000 are affected:</p> <ul> <li>EDS5000 Device Server Firmware &lt;2.3.0.1R1 (CVE-2026-147700)</li> </ul> <div class=\"csaf-table\"> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-priority=\"persist\">CVSS</th> <th role=\"columnheader\">Vendor</th> <th role=\"columnheader\">Equipment</th> </tr> </thead> <tbody> <tr> <td>v3 7.4</td> <td>Lantronix Inc.</td> <td>EDS5000 Device Server Firmware</td> </tr> </tbody> </table> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tab",
+      "published": "Thu, 17 Dec 26 12:00:00 +0000",
       "score": 28.0
     },
     {
       "source": "CISA",
-      "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-11.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>SENTRON 7KT PAC1261 Data Manager is affected by CVE-2026-98432. The vulnerability is a use-after-free in the Linux kernel’s IPv4 TCP connection handling that could allow an unauthenticated remote attacker to cause memory corruption, a denial of service, or potentially execute arbitrary code. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available.</strong></p> <p>The following versions of Siemens SENTRON 7KT PAC1261 Data Manager are affected:</p> <ul> <li>SENTRON 7KT PAC1261 Data Manager vers:all/* (CVE-2026-98432)</li> </ul> <div class=\"csaf-table\"> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-priority=\"persist\">CVSS</th> <th role=\"columnheader\">Vendor</th> <th role=\"columnhead",
-      "published": "Tue, 15 Dec 26 12:00:00 +0000",
+      "title": "Crebri Technologies ERP",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-01.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts.</strong></p> <p>The following versions of Crebri Technologies ERP are affected:</p> <ul> <li>ERP vers:all/* (CVE-2026-147536)</li> </ul> <div class=\"csaf-table\"> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-priority=\"persist\">CVSS</th> <th role=\"columnheader\">Vendor</th> <th role=\"columnheader\">Equipment</th> </tr> </thead> <tbody> <tr> <td>v3 9.8</td> <td>Crebri Technologies</td> <td>ERP</td> </tr> </tbody> </table> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-priority=\"persist\">1 Vulnerability</th> </tr> </thead> <tbody> <",
+      "published": "Thu, 17 Dec 26 12:00:00 +0000",
       "score": 28.0
     },
     {
       "source": "CISA",
-      "title": "Siemens SIMATIC S7 PLCs Web Server",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-13.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery. Successful exploitation could compromise the confidentiality, integrity, and availability of affected devices. Siemens has released new versions for several affected products and recommends to update to the latest versions. Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not or not yet available.</strong></p> <p>The following versions of Siemens SIMATIC S7 PLCs Web Server are affected:</p> <ul> <li>SIMATIC Drive Controller CPU 1504D TF (6ES7615-4DF10-0AB0) vers:all/* (CVE-2026-133110, CVE-2026-135681, CVE-2026-136204)</li> <",
-      "published": "Tue, 15 Dec 26 12:00:00 +0000",
+      "title": "Tozed Kangwei ZLT X300 5G CPE Router",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-08.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution.</strong></p> <p>The following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected:</p> <ul> <li>ZLT X300 / X300A 5G CPE Router &lt;=V7.0.0.0 (CVE-2026-147761)</li> </ul> <div class=\"csaf-table\"> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-priority=\"persist\">CVSS</th> <th role=\"columnheader\">Vendor</th> <th role=\"columnheader\">Equipment</th> </tr> </thead> <tbody> <tr> <td>v3 8.8</td> <td>Tozed Kangwei</td> <td>ZLT X300 / X300A 5G CPE Router</td> </tr> </tbody> </table> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"colu",
+      "published": "Thu, 17 Dec 26 12:00:00 +0000",
       "score": 28.0
     },
     {
       "source": "CISA",
-      "title": "Siemens SCALANCE LPE9403 and LPE9423",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-10.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>SCALANCE LPE9403 and LPE9423 with Firmware ≤ V5.0 contain memory corruption vulnerabilities. This could allow an unauthenticated attacker with adjacent network access to cause a denial-of-service condition. Siemens recommends mitigations for products where fixes are not or not yet available.</strong></p> <p>The following versions of Siemens SCALANCE LPE9403 and LPE9423 are affected:</p> <ul> <li>SCALANCE LPE9403 (6GK5998-3GS00-2AC2) vers:all/* (CVE-2026-101197, CVE-2026-101198)</li> <li>SCALANCE LPE9423 (6GK5998-3GS10-2AC2) vers:all/* (CVE-2026-101197, CVE-2026-101198)</li> </ul> <div class=\"csaf-table\"> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-priority=\"persist\">CVSS</th> <th role=\"columnheader\">Vendor</th> <th role=\"columnh",
-      "published": "Tue, 15 Dec 26 12:00:00 +0000",
+      "title": "Netis Systems MW5360",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-06.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems.</strong></p> <p>The following versions of Netis Systems MW5360 are affected:</p> <ul> <li>MW5360 Router &lt;=V1.0.1.7563 (CVE-2026-144285)</li> </ul> <div class=\"csaf-table\"> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-priority=\"persist\">CVSS</th> <th role=\"columnheader\">Vendor</th> <th role=\"columnheader\">Equipment</th> </tr> </thead> <tbody> <tr> <td>v3 10</td> <td>Netis Systems</td> <td>MW5360 Router</td> </tr> </tbody> </table> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"c",
+      "published": "Thu, 17 Dec 26 12:00:00 +0000",
       "score": 28.0
     },
     {
       "source": "CISA",
-      "title": "Siemens debsbom",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-18.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages. Siemens has released a new version for debsbom and recommends to update to the latest version.</strong></p> <p>The following versions of Siemens debsbom are affected:</p> <ul> <li>debsbom vers:intdot/&lt;0.11.0 (CVE-2026-137897)</li> </ul> <div class=\"csaf-table\"> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-priority=\"persist\">CVSS</th> <th role=\"columnheader\">Vendor</th> <th role=\"columnheader\">Equipment</th> </tr> </thead> <tbody> <tr> <td>v3 3.1</td> <td>Siemens</td> ",
-      "published": "Tue, 15 Dec 26 12:00:00 +0000",
+      "title": "Oxford Instruments Imaris Viewer",
+      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsma-26-351-02.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code.</strong></p> <p>The following versions of Oxford Instruments Imaris Viewer are affected:</p> <ul> <li>Imaris Viewer &lt;=11.01 (CVE-2026-155310, CVE-2026-155311)</li> </ul> <div class=\"csaf-table\"> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-priority=\"persist\">CVSS</th> <th role=\"columnheader\">Vendor</th> <th role=\"columnheader\">Equipment</th> </tr> </thead> <tbody> <tr> <td>v3 7.8</td> <td>Oxford Instruments</td> <td>Imaris Viewer</td> </tr> </tbody> </table> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-prior",
+      "published": "Thu, 17 Dec 26 12:00:00 +0000",
       "score": 28.0
     },
     {
       "source": "CISA",
-      "title": "Siemens Tecnomatix Plant Simulation",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-16.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to arbitrary code execution. Siemens has released new versions for the affected products and recommends to update to the latest versions.</strong></p> <p>The following versions of Siemens Tecnomatix Plant Simulation are affected:</p> <ul> <li>Tecnomatix Plant Simulation V2504 vers:intdot/&lt;2504.0021 (CVE-2026-121004, CVE-2026-121005)</li> <li>Tecnomatix Plant Simulation V2606 vers:intdot/&lt;2606.0008 (CVE-2026-121004, CVE-2026-121005)</li> </ul> <div class=\"csaf-table\"> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr",
-      "published": "Tue, 15 Dec 26 12:00:00 +0000",
-      "score": 28.0
-    },
-    {
-      "source": "CISA",
-      "title": "Advance Care IP Nurse Call System",
-      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsma-26-349-01.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of this vulnerability could allow an unauthenticated remote attacker to modify the device settings.</strong></p> <p>The following versions of Advance Care IP Nurse Call System are affected:</p> <ul> <li>IP Nurse Call System (web management interface) vers:all/* (CVE-2026-146700)</li> </ul> <div class=\"csaf-table\"> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-priority=\"persist\">CVSS</th> <th role=\"columnheader\">Vendor</th> <th role=\"columnheader\">Equipment</th> </tr> </thead> <tbody> <tr> <td>v3 5.3</td> <td>Advance Care</td> <td>IP Nurse Call System (web management interface)</td> </tr> </tbody> </table> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> ",
-      "published": "Tue, 15 Dec 26 12:00:00 +0000",
-      "score": 28.0
-    },
-    {
-      "source": "CISA",
-      "title": "Siemens SIMATIC S7-1500",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-15.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>SIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory contents or cause a denial-of-service condition, potentially compromising the confidentiality and availability of affected devices. Siemens has released new firmware versions for affected products and recommends updating to the latest versions. Siemens is preparing further fixes and recommends specific mitigations for products where fixes are not or not yet available.</strong></p> <p>The following versions of Siemens SIMATIC S7-1500 are affected:</p> <ul> <li>SIMATIC Drive Controller CPU 1504D TF (6ES7615-4DF10-0AB0) vers:all/* (CVE-2026-136161, CVE-2026-136162)</li> <li>SIMATIC Drive Controller CPU 1507D TF (6ES7615-7DF10-0AB0) vers:all/* (CVE-2026-136161, CVE-2026-1",
-      "published": "Tue, 15 Dec 26 12:00:00 +0000",
-      "score": 28.0
-    },
-    {
-      "source": "CISA",
-      "title": "Siemens SICAM FCM Configurator",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-349-12.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available.</strong></p> <p>The following versions of Siemens SICAM FCM Configurator are affected:</p> <ul> <li>SICAM FCM Configurator vers:all/* (CVE-2026-121879)</li> </ul> <div class=\"csaf-table\"> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-priority=\"persist\">CVSS</th> <th role=\"columnheader\">Vendor</th> <th role=\"columnheader\">Equipment</th> </tr> </thead> <tbody> <tr> <td>v3 9.8</td> <td>Siemens</td> <td>SICAM FCM Configurator</td> </tr> </tbody> </table> <table cl",
-      "published": "Tue, 15 Dec 26 12:00:00 +0000",
+      "title": "LPD-MAX LPD-503",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-04.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration.</strong></p> <p>The following versions of LPD-MAX LPD-503 are affected:</p> <ul> <li>LPD-503 vers:all/* (CVE-2026-123793)</li> </ul> <div class=\"csaf-table\"> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-priority=\"persist\">CVSS</th> <th role=\"columnheader\">Vendor</th> <th role=\"columnheader\">Equipment</th> </tr> </thead> <tbody> <tr> <td>v3 9.8</td> <td>LPD-MAX</td> <td>LPD-503</td> </tr> </tbody> </table> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-priority=\"persist\">1 Vulnerability</th",
+      "published": "Thu, 17 Dec 26 12:00:00 +0000",
       "score": 28.0
     },
     {
       "source": "The Hacker News",
-      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-      "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-      "summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant credential-harvesting hooks in four continuous integration (CI) scripts and patch the repository's own log redactor to let the stolen data through — converting its public GitHub",
-      "published": "Tue, 15 Dec 2026 21:52:43 +0530",
-      "score": 25.0
+      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+      "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp; WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more access. A fixed build, 1.9.3.1039, is",
+      "published": "Fri, 18 Dec 2026 11:30:54 +0530",
+      "score": 22.0
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+      "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart",
+      "published": "Fri, 18 Dec 2026 01:18:21 +0530",
+      "score": 21.0
+    },
+    {
+      "source": "The Hacker News",
+      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+      "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+      "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction. At the heart of the attack lie AI agent skills,",
+      "published": "Thu, 17 Dec 2026 20:19:19 +0530",
+      "score": 21.0
     },
     {
       "source": "BleepingComputer",
-      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-      "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
-      "published": "Wed, 16 Dec 2026 15:42:34 -0500",
-      "score": 25.0
+      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+      "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+      "published": "Fri, 18 Dec 2026 04:16:32 -0500",
+      "score": 21.0
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+      "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
+      "published": "Thu, 17 Dec 2026 10:01:11 -0500",
+      "score": 20.0
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+      "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
+      "summary": "<p>An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system.</p> <p>The post <a href=\"https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/\">SonicWall Fixes SMA 1000 Flaw After Suspected Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "published": "Fri, 18 Dec 2026 09:06:31 +0000",
+      "score": 20.0
+    },
+    {
+      "source": "CISA",
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "summary": "<div class=\"OutlineElement Ltr SCXW1462417 BCX8\"> <p>CISA has added three new vulnerabilities to its <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\"><u>Known Exploited Vulnerabilities (KEV) Catalog</u></a>, based on evidence of active exploitation.</p> <div class=\"ListContainerWrapper SCXW129498037 BCX8\"> <ul> <li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-133146\" target=\"_blank\">CVE-2026-133146</a> Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability&nbsp;</li> <li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151754\" target=\"_blank\">CVE-2026-151754</a> Barracuda Email Security Gateway OS Command Injection Vulnerability&nbsp;</li> <li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-154269\" target=\"_blank\">CVE-2026-154269</a> Drupal Core Missing Authorization Vulnerability &nbsp;</li> </ul> <p>These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterpri",
+      "published": "Thu, 17 Dec 26 12:00:00 +0000",
+      "score": 19.0
+    },
+    {
+      "source": "The Hacker News",
+      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The first vulnerability is CVE-2026-133146 (CVSS score: 9.5), an incomplete list of disallowed inputs vulnerability in",
+      "published": "Fri, 18 Dec 2026 14:26:08 +0530",
+      "score": 19.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "Global cyber agencies urge cautious adoption of agentic AI services, warn of privilege and supply chain risks - Industrial Cyber",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORU80c2pQWVdiSmIxZzNENEc4LVJWZ05USFBGWTZkWDBGdXEwdnN4SlBCQXp0aldILTh2RExDLUxUbDdzcXFLN0F1VXA0QjVmUTVsRFBQXy1tVk5YNk01OS1sWHBJR1FkdjhBQlVGUVpfS0F4czdWcjhlR3NUZVNZNzAybG5SLXBNMExwYlVORkVnOHEySWNuR04yQTR5VWIwX1NvaGkta0o5d2FXSHZnOXhRSnU3QlBBMERtMk5nLWlWaF9xX0VQYkxhVUhmd2h0NVlFWlVrOHp2eU5pS1V5eE0xdWlyQUE?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxORU80c2pQWVdiSmIxZzNENEc4LVJWZ05USFBGWTZkWDBGdXEwdnN4SlBCQXp0aldILTh2RExDLUxUbDdzcXFLN0F1VXA0QjVmUTVsRFBQXy1tVk5YNk01OS1sWHBJR1FkdjhBQlVGUVpfS0F4czdWcjhlR3NUZVNZNzAybG5SLXBNMExwYlVORkVnOHEySWNuR04yQTR5VWIwX1NvaGkta0o5d2FXSHZnOXhRSnU3QlBBMERtMk5nLWlWaF9xX0VQYkxhVUhmd2h0NVlFWlVrOHp2eU5pS1V5eE0xdWlyQUE?oc=5\" target=\"_blank\">Global cyber agencies urge cautious adoption of agentic AI services, warn of privilege and supply chain risks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Industrial Cyber</font>",
+      "published": "Fri, 18 Dec 2026 09:54:21 GMT",
+      "score": 19.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "Supply chain cybersecurity and data risk at highest level in last three years - Phys.org",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDaUlfR1JielI5UU9ZQ1lzbFJWSW80ejEwdjRSdTN3Qmh1R2hEX0ZYblJzTlR1YW9wMjJHVjB0bl9mUGxzZnZGMkhyRVdTa2VyRDBOelhMYTV1NzRTQ2kyTHpsVHFHZHpDSTFXNlFQMC1MeFpMTndn?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFBDaUlfR1JielI5UU9ZQ1lzbFJWSW80ejEwdjRSdTN3Qmh1R2hEX0ZYblJzTlR1YW9wMjJHVjB0bl9mUGxzZnZGMkhyRVdTa2VyRDBOelhMYTV1NzRTQ2kyTHpsVHFHZHpDSTFXNlFQMC1MeFpMTndn?oc=5\" target=\"_blank\">Supply chain cybersecurity and data risk at highest level in last three years</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Phys.org</font>",
+      "published": "Thu, 17 Dec 2026 21:40:08 GMT",
+      "score": 19.0
     }
   ]
 }
