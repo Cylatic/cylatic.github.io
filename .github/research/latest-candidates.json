@@ -1,17 +1,9 @@
 {
-  "generated_at_utc": "2026-12-18T10:39:06.954744+00:00",
+  "generated_at_utc": "2026-12-19T10:10:08.909596+00:00",
   "publication_enabled": false,
   "editorial_note": "Candidates require human/editorial review and original technical work before publication.",
   "feed_errors": [],
   "candidates": [
-    {
-      "source": "The Hacker News",
-      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-      "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, which runs when remote-access VPN is turned on. The company said it learned of the attacks in",
-      "published": "Thu, 17 Dec 2026 00:19:03 +0530",
-      "score": 48.0
-    },
     {
       "source": "CISA",
       "title": "DPS Telecom NetGuardian832-G5",
@@ -19,22 +11,6 @@
       "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-02.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device.</strong></p> <p>The following versions of DPS Telecom NetGuardian832-G5 are affected:</p> <ul> <li>NetGuardian832-G5 &gt;=v5.0B|&lt;=v5.6I.0093 (CVE-2026-134590, CVE-2026-134906, CVE-2026-134911, CVE-2026-140328, CVE-2026-140438, CVE-2026-140439, CVE-2026-141678, CVE-2026-144494, CVE-2026-144495, CVE-2026-146742, CVE-2026-146745, CVE-2026-146852, CVE-2026-147462, CVE-2026-147468, CVE-2026-147469, CVE-2026-149190)</li> </ul> <div class=\"csaf-table\"> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-priority=\"persist\">CVSS</th> <th role=\"columnheader\">Vendor</th> <th role=\"columnheader\">Equipment</th> </tr> </thead> <tbody> <tr> ",
       "published": "Thu, 17 Dec 26 12:00:00 +0000",
       "score": 41.0
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-      "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-      "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released yesterday for the three supported branches and, as an exception, for Drupal 10, which reached",
-      "published": "Thu, 17 Dec 2026 12:44:15 +0530",
-      "score": 35.0
-    },
-    {
-      "source": "CISA",
-      "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
-      "summary": "<p>CISA has added 22 new vulnerabilities to its <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\"><u>Known Exploited Vulnerabilities (KEV) Catalog</u></a>, based on evidence of active exploitation.</p> <ul> <li><a href=\"https://www.cve.org/CVERecord?id=CVE-2022-0342\" target=\"_blank\"><u>CVE-2022-0342</u></a> Zyxel Multiple Firewalls Improper Authentication Vulnerability</li> <li><a href=\"https://www.cve.org/CVERecord?id=CVE-2022-26771\" target=\"_blank\"><u>CVE-2022-26771</u></a> Apple Multiple Products Out-of-Bounds Write Vulnerability&nbsp;</li> <li><a href=\"https://www.cve.org/CVERecord?id=CVE-2022-32793\" target=\"_blank\"><u>CVE-2022-32793</u></a> Apple Multiple Products Out-of-Bounds Write Vulnerability&nbsp;&nbsp;</li> <li><a href=\"https://www.cve.org/CVERecord?id=CVE-2023-45648\" target=\"_blank\"><u>CVE-2023-45648</u></a> Apache Tomcat Improper Input Validation Vulnerability&nbsp;&nbsp;</li> <li><a href=\"https://www.cve.org/CVERecord?id=CVE-2024-3157\" target=\"_blank",
-      "published": "Wed, 16 Dec 26 12:00:00 +0000",
-      "score": 34.0
     },
     {
       "source": "CISA",
@@ -110,6 +86,14 @@
     },
     {
       "source": "CISA",
+      "title": "LPD-MAX LPD-503",
+      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
+      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-04.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration.</strong></p> <p>The following versions of LPD-MAX LPD-503 are affected:</p> <ul> <li>LPD-503 vers:all/* (CVE-2026-123793)</li> </ul> <div class=\"csaf-table\"> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-priority=\"persist\">CVSS</th> <th role=\"columnheader\">Vendor</th> <th role=\"columnheader\">Equipment</th> </tr> </thead> <tbody> <tr> <td>v3 9.8</td> <td>LPD-MAX</td> <td>LPD-503</td> </tr> </tbody> </table> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-priority=\"persist\">1 Vulnerability</th",
+      "published": "Thu, 17 Dec 26 12:00:00 +0000",
+      "score": 28.0
+    },
+    {
+      "source": "CISA",
       "title": "Oxford Instruments Imaris Viewer",
       "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
       "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsma-26-351-02.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code.</strong></p> <p>The following versions of Oxford Instruments Imaris Viewer are affected:</p> <ul> <li>Imaris Viewer &lt;=11.01 (CVE-2026-155310, CVE-2026-155311)</li> </ul> <div class=\"csaf-table\"> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-priority=\"persist\">CVSS</th> <th role=\"columnheader\">Vendor</th> <th role=\"columnheader\">Equipment</th> </tr> </thead> <tbody> <tr> <td>v3 7.8</td> <td>Oxford Instruments</td> <td>Imaris Viewer</td> </tr> </tbody> </table> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-prior",
@@ -118,11 +102,19 @@
     },
     {
       "source": "CISA",
-      "title": "LPD-MAX LPD-503",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-04.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration.</strong></p> <p>The following versions of LPD-MAX LPD-503 are affected:</p> <ul> <li>LPD-503 vers:all/* (CVE-2026-123793)</li> </ul> <div class=\"csaf-table\"> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-priority=\"persist\">CVSS</th> <th role=\"columnheader\">Vendor</th> <th role=\"columnheader\">Equipment</th> </tr> </thead> <tbody> <tr> <td>v3 9.8</td> <td>LPD-MAX</td> <td>LPD-503</td> </tr> </tbody> </table> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-priority=\"persist\">1 Vulnerability</th",
-      "published": "Thu, 17 Dec 26 12:00:00 +0000",
-      "score": 28.0
+      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+      "summary": "<div class=\"OutlineElement Ltr SCXW1462417 BCX8\"> <p>CISA has added 10 new vulnerabilities to its <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\"><u>Known Exploited Vulnerabilities (KEV) Catalog</u></a>, based on evidence of active exploitation.</p> <ul> <li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-146857\">CVE-2026-146857</a> Mitel MiCollab SQL Injection Vulnerability</li> <li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-146859\" target=\"_blank\">CVE-2026-146859</a> Mitel MiCollab OS Command Injection Vulnerability</li> <li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-146868\" target=\"_blank\">CVE-2026-146868</a> Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability</li> <li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-146879\" target=\"_blank\">CVE-2026-146879</a> Mitel MiCollab Use of Hard-coded Credentials Vulnerability</li> <li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-146888\" target=\"_blank\">CV",
+      "published": "Fri, 18 Dec 26 12:00:00 +0000",
+      "score": 26.0
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+      "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+      "published": "Fri, 18 Dec 2026 06:24:48 -0500",
+      "score": 24.0
     },
     {
       "source": "The Hacker News",
@@ -189,20 +181,28 @@
       "score": 19.0
     },
     {
-      "source": "Google News Cybersecurity",
-      "title": "Global cyber agencies urge cautious adoption of agentic AI services, warn of privilege and supply chain risks - Industrial Cyber",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORU80c2pQWVdiSmIxZzNENEc4LVJWZ05USFBGWTZkWDBGdXEwdnN4SlBCQXp0aldILTh2RExDLUxUbDdzcXFLN0F1VXA0QjVmUTVsRFBQXy1tVk5YNk01OS1sWHBJR1FkdjhBQlVGUVpfS0F4czdWcjhlR3NUZVNZNzAybG5SLXBNMExwYlVORkVnOHEySWNuR04yQTR5VWIwX1NvaGkta0o5d2FXSHZnOXhRSnU3QlBBMERtMk5nLWlWaF9xX0VQYkxhVUhmd2h0NVlFWlVrOHp2eU5pS1V5eE0xdWlyQUE?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxORU80c2pQWVdiSmIxZzNENEc4LVJWZ05USFBGWTZkWDBGdXEwdnN4SlBCQXp0aldILTh2RExDLUxUbDdzcXFLN0F1VXA0QjVmUTVsRFBQXy1tVk5YNk01OS1sWHBJR1FkdjhBQlVGUVpfS0F4czdWcjhlR3NUZVNZNzAybG5SLXBNMExwYlVORkVnOHEySWNuR04yQTR5VWIwX1NvaGkta0o5d2FXSHZnOXhRSnU3QlBBMERtMk5nLWlWaF9xX0VQYkxhVUhmd2h0NVlFWlVrOHp2eU5pS1V5eE0xdWlyQUE?oc=5\" target=\"_blank\">Global cyber agencies urge cautious adoption of agentic AI services, warn of privilege and supply chain risks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Industrial Cyber</font>",
-      "published": "Fri, 18 Dec 2026 09:54:21 GMT",
-      "score": 19.0
+      "source": "SecurityWeek",
+      "title": "Microsoft Security Scan Triggered Major Azure Outage",
+      "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
+      "summary": "<p>An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions.</p> <p>The post <a href=\"https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/\">Microsoft Security Scan Triggered Major Azure Outage</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "published": "Fri, 18 Dec 2026 12:53:57 +0000",
+      "score": 17.0
     },
     {
-      "source": "Google News Cybersecurity",
-      "title": "Supply chain cybersecurity and data risk at highest level in last three years - Phys.org",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDaUlfR1JielI5UU9ZQ1lzbFJWSW80ejEwdjRSdTN3Qmh1R2hEX0ZYblJzTlR1YW9wMjJHVjB0bl9mUGxzZnZGMkhyRVdTa2VyRDBOelhMYTV1NzRTQ2kyTHpsVHFHZHpDSTFXNlFQMC1MeFpMTndn?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFBDaUlfR1JielI5UU9ZQ1lzbFJWSW80ejEwdjRSdTN3Qmh1R2hEX0ZYblJzTlR1YW9wMjJHVjB0bl9mUGxzZnZGMkhyRVdTa2VyRDBOelhMYTV1NzRTQ2kyTHpsVHFHZHpDSTFXNlFQMC1MeFpMTndn?oc=5\" target=\"_blank\">Supply chain cybersecurity and data risk at highest level in last three years</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Phys.org</font>",
-      "published": "Thu, 17 Dec 2026 21:40:08 GMT",
-      "score": 19.0
+      "source": "BleepingComputer",
+      "title": "Booking.com warns of third-party breach exposing ID verification data",
+      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+      "published": "Thu, 17 Dec 2026 15:19:23 -0500",
+      "score": 16.0
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation. The pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux",
+      "published": "Sat, 19 Dec 2026 12:19:06 +0530",
+      "score": 15.0
     }
   ]
 }
