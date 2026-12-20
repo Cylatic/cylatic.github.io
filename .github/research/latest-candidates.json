@@ -1,105 +1,9 @@
 {
-  "generated_at_utc": "2026-12-19T10:10:08.909596+00:00",
+  "generated_at_utc": "2026-12-20T10:14:48.435101+00:00",
   "publication_enabled": false,
   "editorial_note": "Candidates require human/editorial review and original technical work before publication.",
   "feed_errors": [],
   "candidates": [
-    {
-      "source": "CISA",
-      "title": "DPS Telecom NetGuardian832-G5",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-02.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device.</strong></p> <p>The following versions of DPS Telecom NetGuardian832-G5 are affected:</p> <ul> <li>NetGuardian832-G5 &gt;=v5.0B|&lt;=v5.6I.0093 (CVE-2026-134590, CVE-2026-134906, CVE-2026-134911, CVE-2026-140328, CVE-2026-140438, CVE-2026-140439, CVE-2026-141678, CVE-2026-144494, CVE-2026-144495, CVE-2026-146742, CVE-2026-146745, CVE-2026-146852, CVE-2026-147462, CVE-2026-147468, CVE-2026-147469, CVE-2026-149190)</li> </ul> <div class=\"csaf-table\"> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-priority=\"persist\">CVSS</th> <th role=\"columnheader\">Vendor</th> <th role=\"columnheader\">Equipment</th> </tr> </thead> <tbody> <tr> ",
-      "published": "Thu, 17 Dec 26 12:00:00 +0000",
-      "score": 41.0
-    },
-    {
-      "source": "CISA",
-      "title": "Tenda Technology Co. HG15",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-07.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter firewall rules, and expose a root-owned telnet service.</strong></p> <p>The following versions of Tenda Technology Co. HG15 are affected:</p> <ul> <li>Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT &lt;=4.0.0-260302 (CVE-2026-134905, CVE-2026-146410)</li> </ul> <div class=\"csaf-table\"> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-priority=\"persist\">CVSS</th> <th role=\"columnheader\">Vendor</th> <th role=\"columnheader\">Equipment</th> </tr> </thead> <tbody> <tr> <td>v3 9.8</td> <td>Tenda Technology Co.</td> <td>Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT</td> </tr> </tbody> </table> <table class=\"tablesaw tablesaw-stack\"",
-      "published": "Thu, 17 Dec 26 12:00:00 +0000",
-      "score": 32.0
-    },
-    {
-      "source": "CISA",
-      "title": "Tycon Systems TPDIN-SC48-20",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-09.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code.</strong></p> <p>The following versions of Tycon Systems TPDIN-SC48-20 are affected:</p> <ul> <li>TPDIN-SC48-20 V3 (switch board firmware) &gt;=All versions|&lt;3.2.0 (CVE-2026-149932, CVE-2026-149933, CVE-2026-149934, CVE-2026-149935, CVE-2026-149936, CVE-2026-149937)</li> </ul> <div class=\"csaf-table\"> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-priority=\"persist\">CVSS</th> <th role=\"columnheader\">Vendor</th> <th role=\"columnheader\">Equipment</th> </tr> </thead> <tbody> <tr> <td>v3 10</td> <td>Tycon Systems</",
-      "published": "Thu, 17 Dec 26 12:00:00 +0000",
-      "score": 32.0
-    },
-    {
-      "source": "CISA",
-      "title": "OFFIS DCMTK",
-      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsma-26-351-01.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition.</strong></p> <p>The following versions of OFFIS DCMTK are affected:</p> <ul> <li>Toolkit &lt;3.6.9, &lt;3.7.1 (CVE-2026-125131, CVE-2026-44031, CVE-2026-125131, CVE-2026-44031)</li> </ul> <div class=\"csaf-table\"> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-priority=\"persist\">CVSS</th> <th role=\"columnheader\">Vendor</th> <th role=\"columnheader\">Equipment</th> </tr> </thead> <tbody> <tr> <td>v3 7.5</td> <td>OFFIS DCMTK</td> <td>Toolkit</td> </tr> </tbody> </table> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-t",
-      "published": "Thu, 17 Dec 26 12:00:00 +0000",
-      "score": 32.0
-    },
-    {
-      "source": "The Hacker News",
-      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-      "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-      "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API. \"The management console REST API of SonicWall SMA 1000 Series appliances",
-      "published": "Fri, 18 Dec 2026 10:51:26 +0530",
-      "score": 30.0
-    },
-    {
-      "source": "CISA",
-      "title": "Inductive Automation Ignition",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-03.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions.</strong></p> <p>The following versions of Inductive Automation Ignition are affected:</p> <ul> <li>Ignition Gateway &gt;=8.3.0|&lt;=8.3.10, 8.1 (CVE-2026-146833)</li> </ul> <div class=\"csaf-table\"> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-priority=\"persist\">CVSS</th> <th role=\"columnheader\">Vendor</th> <th role=\"columnheader\">Equipment</th> </tr> </thead> <tbody> <tr> <td>v3 6.5</td> <td>Inductive Automation</td> <td>Ignition Gateway</td> </tr> </tbody> </table> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tab",
-      "published": "Thu, 17 Dec 26 12:00:00 +0000",
-      "score": 28.0
-    },
-    {
-      "source": "CISA",
-      "title": "Lantronix Inc. EDS5000",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-05.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content.</strong></p> <p>The following versions of Lantronix Inc. EDS5000 are affected:</p> <ul> <li>EDS5000 Device Server Firmware &lt;2.3.0.1R1 (CVE-2026-147700)</li> </ul> <div class=\"csaf-table\"> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-priority=\"persist\">CVSS</th> <th role=\"columnheader\">Vendor</th> <th role=\"columnheader\">Equipment</th> </tr> </thead> <tbody> <tr> <td>v3 7.4</td> <td>Lantronix Inc.</td> <td>EDS5000 Device Server Firmware</td> </tr> </tbody> </table> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tab",
-      "published": "Thu, 17 Dec 26 12:00:00 +0000",
-      "score": 28.0
-    },
-    {
-      "source": "CISA",
-      "title": "Crebri Technologies ERP",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-01.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts.</strong></p> <p>The following versions of Crebri Technologies ERP are affected:</p> <ul> <li>ERP vers:all/* (CVE-2026-147536)</li> </ul> <div class=\"csaf-table\"> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-priority=\"persist\">CVSS</th> <th role=\"columnheader\">Vendor</th> <th role=\"columnheader\">Equipment</th> </tr> </thead> <tbody> <tr> <td>v3 9.8</td> <td>Crebri Technologies</td> <td>ERP</td> </tr> </tbody> </table> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-priority=\"persist\">1 Vulnerability</th> </tr> </thead> <tbody> <",
-      "published": "Thu, 17 Dec 26 12:00:00 +0000",
-      "score": 28.0
-    },
-    {
-      "source": "CISA",
-      "title": "Tozed Kangwei ZLT X300 5G CPE Router",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-08.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution.</strong></p> <p>The following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected:</p> <ul> <li>ZLT X300 / X300A 5G CPE Router &lt;=V7.0.0.0 (CVE-2026-147761)</li> </ul> <div class=\"csaf-table\"> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-priority=\"persist\">CVSS</th> <th role=\"columnheader\">Vendor</th> <th role=\"columnheader\">Equipment</th> </tr> </thead> <tbody> <tr> <td>v3 8.8</td> <td>Tozed Kangwei</td> <td>ZLT X300 / X300A 5G CPE Router</td> </tr> </tbody> </table> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"colu",
-      "published": "Thu, 17 Dec 26 12:00:00 +0000",
-      "score": 28.0
-    },
-    {
-      "source": "CISA",
-      "title": "Netis Systems MW5360",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-06.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems.</strong></p> <p>The following versions of Netis Systems MW5360 are affected:</p> <ul> <li>MW5360 Router &lt;=V1.0.1.7563 (CVE-2026-144285)</li> </ul> <div class=\"csaf-table\"> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-priority=\"persist\">CVSS</th> <th role=\"columnheader\">Vendor</th> <th role=\"columnheader\">Equipment</th> </tr> </thead> <tbody> <tr> <td>v3 10</td> <td>Netis Systems</td> <td>MW5360 Router</td> </tr> </tbody> </table> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"c",
-      "published": "Thu, 17 Dec 26 12:00:00 +0000",
-      "score": 28.0
-    },
-    {
-      "source": "CISA",
-      "title": "LPD-MAX LPD-503",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsa-26-351-04.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration.</strong></p> <p>The following versions of LPD-MAX LPD-503 are affected:</p> <ul> <li>LPD-503 vers:all/* (CVE-2026-123793)</li> </ul> <div class=\"csaf-table\"> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-priority=\"persist\">CVSS</th> <th role=\"columnheader\">Vendor</th> <th role=\"columnheader\">Equipment</th> </tr> </thead> <tbody> <tr> <td>v3 9.8</td> <td>LPD-MAX</td> <td>LPD-503</td> </tr> </tbody> </table> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-priority=\"persist\">1 Vulnerability</th",
-      "published": "Thu, 17 Dec 26 12:00:00 +0000",
-      "score": 28.0
-    },
-    {
-      "source": "CISA",
-      "title": "Oxford Instruments Imaris Viewer",
-      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
-      "summary": "<p><a href=\"https://github.com/cisagov/CSAF/blob/develop/csaf_files/OT/white/2026/icsma-26-351-02.json\"><strong>View CSAF</strong></a></p> <h2>Summary</h2> <p><strong>Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code.</strong></p> <p>The following versions of Oxford Instruments Imaris Viewer are affected:</p> <ul> <li>Imaris Viewer &lt;=11.01 (CVE-2026-155310, CVE-2026-155311)</li> </ul> <div class=\"csaf-table\"> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-priority=\"persist\">CVSS</th> <th role=\"columnheader\">Vendor</th> <th role=\"columnheader\">Equipment</th> </tr> </thead> <tbody> <tr> <td>v3 7.8</td> <td>Oxford Instruments</td> <td>Imaris Viewer</td> </tr> </tbody> </table> <table class=\"tablesaw tablesaw-stack\" data-tablesaw-mode=\"stack\" data-tablesaw-minimap> <thead> <tr> <th role=\"columnheader\" data-tablesaw-prior",
-      "published": "Thu, 17 Dec 26 12:00:00 +0000",
-      "score": 28.0
-    },
     {
       "source": "CISA",
       "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
@@ -117,68 +21,12 @@
       "score": 24.0
     },
     {
-      "source": "The Hacker News",
-      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-      "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp; WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more access. A fixed build, 1.9.3.1039, is",
-      "published": "Fri, 18 Dec 2026 11:30:54 +0530",
-      "score": 22.0
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-      "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-      "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart",
-      "published": "Fri, 18 Dec 2026 01:18:21 +0530",
-      "score": 21.0
-    },
-    {
-      "source": "The Hacker News",
-      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-      "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-      "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction. At the heart of the attack lie AI agent skills,",
-      "published": "Thu, 17 Dec 2026 20:19:19 +0530",
-      "score": 21.0
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-      "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
-      "published": "Fri, 18 Dec 2026 04:16:32 -0500",
-      "score": 21.0
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-      "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
-      "published": "Thu, 17 Dec 2026 10:01:11 -0500",
-      "score": 20.0
-    },
-    {
       "source": "SecurityWeek",
-      "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
-      "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
-      "summary": "<p>An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system.</p> <p>The post <a href=\"https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/\">SonicWall Fixes SMA 1000 Flaw After Suspected Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-      "published": "Fri, 18 Dec 2026 09:06:31 +0000",
-      "score": 20.0
-    },
-    {
-      "source": "CISA",
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "summary": "<div class=\"OutlineElement Ltr SCXW1462417 BCX8\"> <p>CISA has added three new vulnerabilities to its <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\"><u>Known Exploited Vulnerabilities (KEV) Catalog</u></a>, based on evidence of active exploitation.</p> <div class=\"ListContainerWrapper SCXW129498037 BCX8\"> <ul> <li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-133146\" target=\"_blank\">CVE-2026-133146</a> Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability&nbsp;</li> <li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-151754\" target=\"_blank\">CVE-2026-151754</a> Barracuda Email Security Gateway OS Command Injection Vulnerability&nbsp;</li> <li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-154269\" target=\"_blank\">CVE-2026-154269</a> Drupal Core Missing Authorization Vulnerability &nbsp;</li> </ul> <p>These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterpri",
-      "published": "Thu, 17 Dec 26 12:00:00 +0000",
-      "score": 19.0
-    },
-    {
-      "source": "The Hacker News",
-      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-      "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The first vulnerability is CVE-2026-133146 (CVSS score: 9.5), an incomplete list of disallowed inputs vulnerability in",
-      "published": "Fri, 18 Dec 2026 14:26:08 +0530",
-      "score": 19.0
+      "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+      "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+      "summary": "<p>Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks.</p> <p>The post <a href=\"https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/\">Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "published": "Sat, 19 Dec 2026 12:58:06 +0000",
+      "score": 21.0
     },
     {
       "source": "SecurityWeek",
@@ -189,20 +37,172 @@
       "score": 17.0
     },
     {
-      "source": "BleepingComputer",
-      "title": "Booking.com warns of third-party breach exposing ID verification data",
-      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-      "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
-      "published": "Thu, 17 Dec 2026 15:19:23 -0500",
-      "score": 16.0
-    },
-    {
       "source": "The Hacker News",
       "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
       "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
       "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation. The pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux",
       "published": "Sat, 19 Dec 2026 12:19:06 +0530",
       "score": 15.0
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below - CVE-2026-146888 (CVSS score: 9.0) - A command injection vulnerability in the Audio, Web and",
+      "published": "Fri, 18 Dec 2026 23:14:35 +0530",
+      "score": 15.0
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+      "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway that sits between a company's applications and its AI model providers, holding the keys for those",
+      "published": "Fri, 18 Dec 2026 17:32:23 +0530",
+      "score": 15.0
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+      "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+      "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access rules in some 10.2.x configurations. The fixes are in versions 9.2.17 and 10.2.2, released on",
+      "published": "Fri, 18 Dec 2026 16:43:35 +0530",
+      "score": 15.0
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "FreshBooks takes accounting platform offline after security threat",
+      "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+      "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
+      "published": "Fri, 18 Dec 2026 16:11:31 -0500",
+      "score": 15.0
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
+      "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+      "summary": "<p>Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes &#038; Noble cybersecurity incident, critical VMware Kubernetes flaw.</p> <p>The post <a href=\"https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/\">In Other News: Deloitte Breach Affects 390k, Google&#8217;s Gemini Titanium, Record Crypto Theft</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "published": "Fri, 18 Dec 2026 14:36:17 +0000",
+      "score": 15.0
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
+      "url": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
+      "summary": "<p>Clutch Security’s AI agent discovery and identity protection capabilities will be integrated into Palo Alto Networks’ Prisma AIRS and Idira platforms.</p> <p>The post <a href=\"https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/\">Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "published": "Fri, 18 Dec 2026 12:20:42 +0000",
+      "score": 15.0
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+      "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
+      "summary": "<p>An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access.</p> <p>The post <a href=\"https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/\">Critical Ping Identity Vulnerability Exploited in Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "published": "Fri, 18 Dec 2026 11:41:57 +0000",
+      "score": 15.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "Maine Dept. of Labor releases unemployment benefit payments following cybersecurity incident - WMTW",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOM3lFcnN1NjVuck1PM1gzRHhMY0hoaDlwODdaYVVQLTAtNDlZVmVpN2RWR0NhQXJYQXZuaFBZR2FnZFdjU0wwVzlYY1dhaHdFVk1OSEdGSU52LWFINkZVOXIwZmZSXzk3c0tTbEs2UVBvZ3g3ODd4dHlvN05DT0pnUWRuZEFmSl9GdGtFSEE3c3J3SU01UThoZEcyVTZfRmg4TTBKWVBhY0dBWkFYUUV2U3l5ZmNXQ0hsby1malYyWURYanprQW1XbQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxOM3lFcnN1NjVuck1PM1gzRHhMY0hoaDlwODdaYVVQLTAtNDlZVmVpN2RWR0NhQXJYQXZuaFBZR2FnZFdjU0wwVzlYY1dhaHdFVk1OSEdGSU52LWFINkZVOXIwZmZSXzk3c0tTbEs2UVBvZ3g3ODd4dHlvN05DT0pnUWRuZEFmSl9GdGtFSEE3c3J3SU01UThoZEcyVTZfRmg4TTBKWVBhY0dBWkFYUUV2U3l5ZmNXQ0hsby1malYyWURYanprQW1XbQ?oc=5\" target=\"_blank\">Maine Dept. of Labor releases unemployment benefit payments following cybersecurity incident</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WMTW</font>",
+      "published": "Sun, 20 Dec 2026 04:41:00 GMT",
+      "score": 15.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "IKEA Yotpo Data Breach: 7 Data Types, Count Unknown - shattered.io",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNd21SSDAxMTZleHRBMUM3dV9udjVPNEFLMDU0b3pDbVEyNjh3RmpvWVlUOXFvYjRVaUh6Ri0yVUYtSXZpZ3dkalN2UllXemY1MWVqbHhRQXZ2VWx5UVpLa2VqZERsMHkzblVCWnYtRGJDR1RiZGpqb00yNkktMEtHaDM4N25VUWs2WHZIRzNycFdfaTRm?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNd21SSDAxMTZleHRBMUM3dV9udjVPNEFLMDU0b3pDbVEyNjh3RmpvWVlUOXFvYjRVaUh6Ri0yVUYtSXZpZ3dkalN2UllXemY1MWVqbHhRQXZ2VWx5UVpLa2VqZERsMHkzblVCWnYtRGJDR1RiZGpqb00yNkktMEtHaDM4N25VUWs2WHZIRzNycFdfaTRm?oc=5\" target=\"_blank\">IKEA Yotpo Data Breach: 7 Data Types, Count Unknown</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">shattered.io</font>",
+      "published": "Sun, 20 Dec 2026 08:48:17 GMT",
+      "score": 15.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "Cloudflare CEO Sees 2 Years of AI Cyber Disruption - shattered.io",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZEdsUVA2QzRHb19BOTBVZnFzMUw0QTdQZTRnSUlUWWNnd0lPdWEwMUN0TWM4eUxWUXh1MWw2aENLRnUtcHVhR3NiaktraG80VXdCNGVkUXN5Y25LR1F1a2w0Q0ZLTTE4TGo1SmpjTU9jcklGMXk5c0M4MVQyR0ozZXA4ZlYxNWhKRnYwWFFySnM3U1U?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPZEdsUVA2QzRHb19BOTBVZnFzMUw0QTdQZTRnSUlUWWNnd0lPdWEwMUN0TWM4eUxWUXh1MWw2aENLRnUtcHVhR3NiaktraG80VXdCNGVkUXN5Y25LR1F1a2w0Q0ZLTTE4TGo1SmpjTU9jcklGMXk5c0M4MVQyR0ozZXA4ZlYxNWhKRnYwWFFySnM3U1U?oc=5\" target=\"_blank\">Cloudflare CEO Sees 2 Years of AI Cyber Disruption</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">shattered.io</font>",
+      "published": "Sun, 20 Dec 2026 00:18:14 GMT",
+      "score": 13.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "Cyber Security & Cloud Expo Global 2027 - Biometric Update",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWThleEczYU5fMjRLUTBMNk9SYjQzekY2VldpZzRSQjNxT0ItQXRXX1FUWFBTNWliQkhfckdpLUozd3I2R3pPMTBKWi1Sb3BOZjhRNjFwYUY2eE1QWEVrNXhaLUpMcVB0ODdYcHlCNWh6eUdkT1NhT3hXVU9BUzZsNExB?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNWThleEczYU5fMjRLUTBMNk9SYjQzekY2VldpZzRSQjNxT0ItQXRXX1FUWFBTNWliQkhfckdpLUozd3I2R3pPMTBKWi1Sb3BOZjhRNjFwYUY2eE1QWEVrNXhaLUpMcVB0ODdYcHlCNWh6eUdkT1NhT3hXVU9BUzZsNExB?oc=5\" target=\"_blank\">Cyber Security & Cloud Expo Global 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Biometric Update</font>",
+      "published": "Sat, 19 Dec 2026 21:25:00 GMT",
+      "score": 13.0
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+      "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+      "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kernel fix has been available since October. Horn ran the test on a modified kernel that widened the",
+      "published": "Sat, 19 Dec 2026 12:53:54 +0530",
+      "score": 12.0
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+      "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+      "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations,\" the social media giant said. The company has described Interests as",
+      "published": "Sat, 19 Dec 2026 12:27:04 +0530",
+      "score": 12.0
+    },
+    {
+      "source": "The Hacker News",
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust agent into memory,\" Elastic Security Labs researchers Daniel Stepanic and Jia",
+      "published": "Fri, 18 Dec 2026 23:15:31 +0530",
+      "score": 12.0
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+      "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+      "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs of the activity were recorded in July 2026. \"The July and December infrastructure point to the",
+      "published": "Fri, 18 Dec 2026 17:07:38 +0530",
+      "score": 12.0
+    },
+    {
+      "source": "The Hacker News",
+      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+      "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+      "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard yet. Most went into production configured, switched on, and reported as done, without facing a real prompt injection or jailbreak. And",
+      "published": "Fri, 18 Dec 2026 16:55:19 +0530",
+      "score": 12.0
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+      "published": "Sat, 19 Dec 2026 10:26:32 -0500",
+      "score": 12.0
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
+      "published": "Sat, 19 Dec 2026 10:17:34 -0500",
+      "score": 12.0
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+      "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+      "published": "Fri, 18 Dec 2026 17:41:27 -0500",
+      "score": 12.0
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+      "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+      "published": "Fri, 18 Dec 2026 15:12:09 -0500",
+      "score": 12.0
     }
   ]
 }
