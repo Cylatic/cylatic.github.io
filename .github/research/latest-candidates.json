@@ -1,9 +1,17 @@
 {
-  "generated_at_utc": "2026-12-22T11:48:14.461759+00:00",
+  "generated_at_utc": "2026-12-23T11:39:04.246418+00:00",
   "publication_enabled": false,
   "editorial_note": "Candidates require human/editorial review and original technical work before publication.",
   "feed_errors": [],
   "candidates": [
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp; According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release",
+      "published": "Tue, 22 Dec 2026 20:23:38 +0530",
+      "score": 28.0
+    },
     {
       "source": "The Hacker News",
       "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
@@ -14,10 +22,26 @@
     },
     {
       "source": "The Hacker News",
+      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+      "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+      "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way back in. The company matched key IDs recorded in later successful sign-ins to client secrets that",
+      "published": "Wed, 23 Dec 2026 13:36:55 +0530",
+      "score": 26.0
+    },
+    {
+      "source": "The Hacker News",
       "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
       "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
       "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited number of customer environments, it said, and Nomios UK, a security firm and partner of the company, saw them used in",
       "published": "Tue, 22 Dec 2026 00:23:31 +0530",
+      "score": 26.0
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+      "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+      "summary": "<p>The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived.</p> <p>The post <a href=\"https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/\">Critical Trellix Vulnerabilities Linked to Zero-Day Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "published": "Wed, 23 Dec 2026 06:47:22 +0000",
       "score": 26.0
     },
     {
@@ -26,6 +50,14 @@
       "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
       "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. The iPhone maker said the issue was addressed by restricting",
       "published": "Tue, 22 Dec 2026 08:09:40 +0530",
+      "score": 24.0
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+      "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+      "published": "Wed, 23 Dec 2026 04:34:17 -0500",
       "score": 24.0
     },
     {
@@ -46,35 +78,27 @@
     },
     {
       "source": "SecurityWeek",
-      "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
-      "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
-      "summary": "<p>OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution.</p> <p>The post <a href=\"https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/\">Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-      "published": "Tue, 22 Dec 2026 07:06:58 +0000",
+      "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+      "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+      "summary": "<p>The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances.</p> <p>The post <a href=\"https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/\">CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "published": "Wed, 23 Dec 2026 09:22:29 +0000",
       "score": 23.0
     },
     {
-      "source": "BleepingComputer",
-      "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
-      "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
-      "summary": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use. [...]",
-      "published": "Mon, 21 Dec 2026 10:01:11 -0500",
-      "score": 22.0
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
-      "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
-      "summary": "<p>The attacker has used credentials harvested during the attack to target customer environments and succeeded in at least one instance.</p> <p>The post <a href=\"https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/\">Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-      "published": "Tue, 22 Dec 2026 09:44:41 +0000",
-      "score": 22.0
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
-      "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]",
-      "published": "Sun, 20 Dec 2026 22:53:54 -0500",
+      "source": "Google News Cybersecurity",
+      "title": "Ivanti suspends ITSM cloud services after AI-enabled attacker steals credentials - Cybersecurity Dive",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWTFJSUNaWmJtcFF2UzlZbWVZT0UyZXZWQkNwR0ZRbmtXNUxLY2p5LW9oZ2duMTBaOW5SSFQxaUZSU0FUTWlFUjI3QW1idDB3dDBhRUt5dV8wTjlMT2UwX2dkdG05NlV5bWZ5YkZjaXhEN2t1SUtnaXVfWENXRWU3ZTI2eVBWaV9hQllnOWFXQ2h0UHFjeVRTLTJEc0s2MEZSY1k3X3JiVlV2NnQy?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPWTFJSUNaWmJtcFF2UzlZbWVZT0UyZXZWQkNwR0ZRbmtXNUxLY2p5LW9oZ2duMTBaOW5SSFQxaUZSU0FUTWlFUjI3QW1idDB3dDBhRUt5dV8wTjlMT2UwX2dkdG05NlV5bWZ5YkZjaXhEN2t1SUtnaXVfWENXRWU3ZTI2eVBWaV9hQllnOWFXQ2h0UHFjeVRTLTJEc0s2MEZSY1k3X3JiVlV2NnQy?oc=5\" target=\"_blank\">Ivanti suspends ITSM cloud services after AI-enabled attacker steals credentials</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cybersecurity Dive</font>",
+      "published": "Tue, 22 Dec 2026 20:30:11 GMT",
       "score": 21.0
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+      "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+      "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credentials still accepted them. The attacker got into the cloud database service last week through a",
+      "published": "Wed, 23 Dec 2026 15:30:46 +0530",
+      "score": 19.0
     },
     {
       "source": "BleepingComputer",
@@ -86,11 +110,43 @@
     },
     {
       "source": "BleepingComputer",
-      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
-      "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
-      "published": "Mon, 21 Dec 2026 10:26:55 -0500",
+      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+      "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
+      "published": "Tue, 22 Dec 2026 16:25:12 -0500",
+      "score": 18.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "Cybersecurity News: Ivanti cloud offline, clinics and pharmacies disrupted, USPS confirms cyberattack - CISO Series",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQazZQMlBqc280eEIzSUdDcHhTSmhRbjZQTVBBSjFJcXF0dmx0WjR1WFBmanZCbGhaSFB4cWhKNTFTQ0hVOUxGbjNLcVc3ejZ3TXA0OXRIWlJ1NFFLZktvTDh0d2hzTEZxRjJyRnFvdWVoZWpuZjlfaVBFUlZrUE9CcWN4dU5tZmsxNUE4SURtVEhEcVdqX0gyMWhHMXdmQUFaM3FXZlI1M0IwOWRHSDJhbkNJV1FkV1BvbUdiNzF0MA?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQazZQMlBqc280eEIzSUdDcHhTSmhRbjZQTVBBSjFJcXF0dmx0WjR1WFBmanZCbGhaSFB4cWhKNTFTQ0hVOUxGbjNLcVc3ejZ3TXA0OXRIWlJ1NFFLZktvTDh0d2hzTEZxRjJyRnFvdWVoZWpuZjlfaVBFUlZrUE9CcWN4dU5tZmsxNUE4SURtVEhEcVdqX0gyMWhHMXdmQUFaM3FXZlI1M0IwOWRHSDJhbkNJV1FkV1BvbUdiNzF0MA?oc=5\" target=\"_blank\">Cybersecurity News: Ivanti cloud offline, clinics and pharmacies disrupted, USPS confirms cyberattack</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CISO Series</font>",
+      "published": "Wed, 23 Dec 2026 11:00:00 GMT",
+      "score": 17.0
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+      "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
+      "published": "Tue, 22 Dec 2026 11:32:08 -0500",
       "score": 16.0
+    },
+    {
+      "source": "CISA",
+      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "summary": "<div class=\"OutlineElement Ltr SCXW1462417 BCX8\"> <p>CISA has added two new vulnerabilities to its <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog\"><u>Known Exploited Vulnerabilities (KEV) Catalog</u></a>, based on evidence of active exploitation.</p> <ul> <li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-138442\" target=\"_blank\">CVE-2026-138442</a> ServiceNow AI Platform Unsafe Reflection Vulnerability</li> <li><a href=\"https://www.cve.org/CVERecord?id=CVE-2026-145459\" target=\"_blank\">CVE-2026-145459</a> Apple iOS and iPadOS SQL Injection Vulnerability</li> </ul> <p>These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise.</p> </div> <div class=\"OutlineElement Ltr SCXW1462417 BCX8\"> <p><a href=\"https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk\"><u>Binding Operational Directive (BOD) 26-04: Prioritizing Securit",
+      "published": "Tue, 22 Dec 26 12:00:00 +0000",
+      "score": 15.0
+    },
+    {
+      "source": "The Hacker News",
+      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+      "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure",
+      "published": "Tue, 22 Dec 2026 23:01:20 +0530",
+      "score": 15.0
     },
     {
       "source": "The Hacker News",
@@ -101,107 +157,51 @@
       "score": 15.0
     },
     {
-      "source": "Google News Cybersecurity",
-      "title": "Cybersecurity expert discusses warnings about threats from AI - KMOV",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPM1ZleVpnWEowaWhFUURmT0tfRkdsa1hoTEJHRXBBN0Rod1Z6X1pXY1ZzZ2kwNFdMU2M3cUdUTWxmS2h1T0x5d2RveHRPdzVSSGkyX3dyZDNQYTdiWjBiVzZIT1pPMzNIQ2xDRFU0UU5zN2lzRHluekpOVWJTWFZadUU1MWhDOWk1OF9VQkY1LTdVTTBzYS1lSWtaaC14blhBYjJfMg?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxPM1ZleVpnWEowaWhFUURmT0tfRkdsa1hoTEJHRXBBN0Rod1Z6X1pXY1ZzZ2kwNFdMU2M3cUdUTWxmS2h1T0x5d2RveHRPdzVSSGkyX3dyZDNQYTdiWjBiVzZIT1pPMzNIQ2xDRFU0UU5zN2lzRHluekpOVWJTWFZadUU1MWhDOWk1OF9VQkY1LTdVTTBzYS1lSWtaaC14blhBYjJfMg?oc=5\" target=\"_blank\">Cybersecurity expert discusses warnings about threats from AI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KMOV</font>",
-      "published": "Tue, 22 Dec 2026 04:55:41 GMT",
-      "score": 15.0
-    },
-    {
       "source": "SecurityWeek",
-      "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
-      "url": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/",
-      "summary": "<p>Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. </p> <p>The post <a href=\"https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/\">Microsoft CEO Satya Nadella Takes Aim at AI Labs&#8217; Pricing for Cyber Defense</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-      "published": "Tue, 22 Dec 2026 10:50:26 +0000",
+      "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
+      "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
+      "summary": "<p>GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches.</p> <p>The post <a href=\"https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/\">OpenAI&#8217;s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "published": "Tue, 22 Dec 2026 13:47:29 +0000",
       "score": 14.0
     },
     {
       "source": "SecurityWeek",
-      "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
-      "url": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
-      "summary": "<p>Meta aims to complete its planned cryptographic upgrades by the end of 2027, days after Microsoft accelerated its own migration timeline.</p> <p>The post <a href=\"https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/\">AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-      "published": "Mon, 21 Dec 2026 16:59:49 +0000",
+      "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
+      "url": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
+      "summary": "<p>AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools.</p> <p>The post <a href=\"https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/\">Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "published": "Tue, 22 Dec 2026 12:18:55 +0000",
       "score": 14.0
     },
     {
       "source": "Google News Cybersecurity",
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it - TechCrunch",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVlhDdzFFZkVlQ05jRGQxMUZVdU55WWh2VXhZYmFzRXpydEI0LXV4a29sRy1HRXQ4V3poQkZGVFk4NTIzdW5MaTdPVUY2aE5ZMnFHVE1oeHdwdWgwbEp5NFJEbTQ3MXJFd1F0ZUtXazFkdlhudFNCSWVNdGxCTVVUT3N0YUJjb2FYWFlrVkE2aXRocXZZemFtMTJ1VXFNXzJkbUIzaFVyTmkzdmxTSHJ2aHZWeXZwZkpnR19ZZXdn?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOVlhDdzFFZkVlQ05jRGQxMUZVdU55WWh2VXhZYmFzRXpydEI0LXV4a29sRy1HRXQ4V3poQkZGVFk4NTIzdW5MaTdPVUY2aE5ZMnFHVE1oeHdwdWgwbEp5NFJEbTQ3MXJFd1F0ZUtXazFkdlhudFNCSWVNdGxCTVVUT3N0YUJjb2FYWFlrVkE2aXRocXZZemFtMTJ1VXFNXzJkbUIzaFVyTmkzdmxTSHJ2aHZWeXZwZkpnR19ZZXdn?oc=5\" target=\"_blank\">Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechCrunch</font>",
-      "published": "Mon, 21 Dec 2026 21:55:48 GMT",
+      "title": "Four new Latin American cybersecurity laws: A shared template, divergent approaches - IAPP",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU0RXN2pYbVNVd0gtMDVTSTdkbk1WZWZCZVNGeGoyQ0JGRE03dUF4aU01Yzd0OE1VQmJnZm1jY0FMT19SN05CN0hIV3lrYUNQa25VaVlfQ21rRHEzSVVIM1B5enFORXRwRl9DZ2NUSmwyc2R6cFdic1A5WmFVSUZDbGhLN0FDanB2U3lwLXFPNzR5aDJnN2d2WDdvV3R6MmNIczZNZHRSSjY?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU0RXN2pYbVNVd0gtMDVTSTdkbk1WZWZCZVNGeGoyQ0JGRE03dUF4aU01Yzd0OE1VQmJnZm1jY0FMT19SN05CN0hIV3lrYUNQa25VaVlfQ21rRHEzSVVIM1B5enFORXRwRl9DZ2NUSmwyc2R6cFdic1A5WmFVSUZDbGhLN0FDanB2U3lwLXFPNzR5aDJnN2d2WDdvV3R6MmNIczZNZHRSSjY?oc=5\" target=\"_blank\">Four new Latin American cybersecurity laws: A shared template, divergent approaches</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IAPP</font>",
+      "published": "Tue, 22 Dec 2026 15:13:16 GMT",
       "score": 13.0
     },
     {
       "source": "Google News Cybersecurity",
-      "title": "Satya Nadella may be right about AI’s cyber crisis. He’s just leaving out Microsoft’s own role in creating the mess - Fortune",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObXk2THZoSVRBSlJrdzA3VXplQzBTd1kwSWN0RDdMRHQzUXotcHZmU3NpaDB6R3VHLUJCMVQ3aUxMVE9JQlpSSmRHSmxvNUZjWUdRNnl3Nkh3YkdZb3RmTEVsN2hEWVRPRkhqbExQd1N1aVB1dHZrQWc5dVlzV3U3QU00ZHczYTk5dHdYM2FuT3Fhc3JNTzZ6Sg?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxObXk2THZoSVRBSlJrdzA3VXplQzBTd1kwSWN0RDdMRHQzUXotcHZmU3NpaDB6R3VHLUJCMVQ3aUxMVE9JQlpSSmRHSmxvNUZjWUdRNnl3Nkh3YkdZb3RmTEVsN2hEWVRPRkhqbExQd1N1aVB1dHZrQWc5dVlzV3U3QU00ZHczYTk5dHdYM2FuT3Fhc3JNTzZ6Sg?oc=5\" target=\"_blank\">Satya Nadella may be right about AI’s cyber crisis. He’s just leaving out Microsoft’s own role in creating the mess</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Fortune</font>",
-      "published": "Tue, 22 Dec 2026 10:27:00 GMT",
+      "title": "Cybersecurity, Cloud Software Shine In A Mixed 2026 For SAAS - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVENiQ2FzT0w2ZDNNXy04WF9rSFpLMGRRQXVIbl9HSmIyMTNSTE16WVZsa085U2tRWWEyeXphLXR6dDVnVU1Ra2V5REpCOGZUbnNWMDBMMDYwa2dlbVUwVjY3UExhYmpQSGhKb1dFOFZiZmJxQ3Jnd1lqenpOM1lzVnNzOTZrTUlIOTdUR2VTYXhZQkZOZUpXaGM4VWtJOF9hSE9r?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPVENiQ2FzT0w2ZDNNXy04WF9rSFpLMGRRQXVIbl9HSmIyMTNSTE16WVZsa085U2tRWWEyeXphLXR6dDVnVU1Ra2V5REpCOGZUbnNWMDBMMDYwa2dlbVUwVjY3UExhYmpQSGhKb1dFOFZiZmJxQ3Jnd1lqenpOM1lzVnNzOTZrTUlIOTdUR2VTYXhZQkZOZUpXaGM4VWtJOF9hSE9r?oc=5\" target=\"_blank\">Cybersecurity, Cloud Software Shine In A Mixed 2026 For SAAS</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Yahoo Finance</font>",
+      "published": "Wed, 23 Dec 2026 05:59:00 GMT",
       "score": 13.0
     },
     {
       "source": "The Hacker News",
-      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-      "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
-      "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt routers. The default firewall blocks access to the web server from the internet, so with standard",
-      "published": "Tue, 22 Dec 2026 14:21:20 +0530",
+      "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+      "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+      "summary": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers. The risk it addresses is that chats recorded today could be decrypted years from now. Those chats are encrypted",
+      "published": "Wed, 23 Dec 2026 13:51:46 +0530",
       "score": 12.0
     },
     {
       "source": "The Hacker News",
-      "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
-      "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
-      "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France, and Rafael Lenoir (aka Hollow, Clown Piece, and Trihash), 27, of Valdalliere, France, with two",
-      "published": "Tue, 22 Dec 2026 13:03:08 +0530",
-      "score": 12.0
-    },
-    {
-      "source": "The Hacker News",
-      "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
-      "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
-      "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity,\" Click said in an alert. \"We are treating this matter as a high priority and are working",
-      "published": "Tue, 22 Dec 2026 07:56:28 +0530",
-      "score": 12.0
-    },
-    {
-      "source": "The Hacker News",
-      "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
-      "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
-      "summary": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named the targets for the first time at the suspect's first public hearing in Rotterdam, identifying the researcher as Austin Larsen, a threat intelligence specialist who worked at",
-      "published": "Tue, 22 Dec 2026 00:03:29 +0530",
-      "score": 12.0
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
-      "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
-      "summary": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown. The attack begins with a bug in how the app saves incoming attachments, chains several other weaknesses, and Google has changed Google Messages in more recent versions to break",
-      "published": "Mon, 21 Dec 2026 23:39:44 +0530",
-      "score": 12.0
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-      "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
-      "summary": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian security vendor Kaspersky in October 2026, involves the deployment of ValleyRAT (aka Winos 4.0), a remote access trojan (RAT) with broader information gathering capabilities. The",
-      "published": "Mon, 21 Dec 2026 23:26:57 +0530",
-      "score": 12.0
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
-      "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-      "summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs use, which one script captured in an encrypted file that anyone could download. No stolen secret has been confirmed from",
-      "published": "Mon, 21 Dec 2026 17:51:36 +0530",
-      "score": 12.0
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
-      "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
-      "summary": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET. The platform is said to have transitioned from a web-only version to offering an operating",
-      "published": "Mon, 21 Dec 2026 17:00:25 +0530",
+      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+      "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and moved through internal systems for 32 hours before being cut off. The attacker also read or",
+      "published": "Tue, 22 Dec 2026 23:12:41 +0530",
       "score": 12.0
     }
   ]
