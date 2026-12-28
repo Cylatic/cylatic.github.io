@@ -1,87 +1,95 @@
 {
-  "generated_at_utc": "2026-12-27T11:16:01.380692+00:00",
+  "generated_at_utc": "2026-12-28T13:24:53.141212+00:00",
   "publication_enabled": false,
   "editorial_note": "Candidates require human/editorial review and original technical work before publication.",
   "feed_errors": [],
   "candidates": [
     {
       "source": "SecurityWeek",
-      "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
-      "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
-      "summary": "<p>Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices.</p> <p>The post <a href=\"https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/\">In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-      "published": "Fri, 25 Dec 2026 12:33:46 +0000",
-      "score": 17.0
+      "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+      "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+      "summary": "<p>PaperCut recommends disconnecting servers from the internet until patches are released on December 28.</p> <p>The post <a href=\"https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/\">PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "published": "Mon, 28 Dec 2026 07:27:09 +0000",
+      "score": 23.0
     },
     {
-      "source": "Google News Cybersecurity",
-      "title": "Banks can't shift cybersecurity burden onto customers: BMPCA - The Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUnZ5WHE5eS1yZm93RWJSaUYyTlZBbV9GSXRUMGZZVVV1bDRJX3BpaDNibVctTV9vbXNNMkpfNW9xQXpCSGJEMmJ5eDVfLVFENXV4ZjVpN2VDWVpqSGExUVZiWFVYUzZNM0VFa2JMeTRkUjR5N2dRSEFKOWttNy12ZndxNkJLUzdMMTFMSDIwVHBodVNqZ2VZbnRZVi1LbXFFWlBv?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNUnZ5WHE5eS1yZm93RWJSaUYyTlZBbV9GSXRUMGZZVVV1bDRJX3BpaDNibVctTV9vbXNNMkpfNW9xQXpCSGJEMmJ5eDVfLVFENXV4ZjVpN2VDWVpqSGExUVZiWFVYUzZNM0VFa2JMeTRkUjR5N2dRSEFKOWttNy12ZndxNkJLUzdMMTFMSDIwVHBodVNqZ2VZbnRZVi1LbXFFWlBv?oc=5\" target=\"_blank\">Banks can't shift cybersecurity burden onto customers: BMPCA</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Business Standard</font>",
-      "published": "Sun, 27 Dec 2026 10:28:22 GMT",
+      "source": "The Hacker News",
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe,",
+      "published": "Mon, 28 Dec 2026 10:04:56 +0530",
       "score": 15.0
     },
     {
-      "source": "Google News Cybersecurity",
-      "title": "The AI that uncovered more than 130,000 security flaws - Scientific American",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcjVyQ2x3d0dXczVxaUdlcHJOV1ZTdlIyMHMyNHBhWU9URXVOSWpidDNTUTlpbTIyRUtTTjd1QXU5Zkt0XzJ1WmtHT196UDNfai1iMDIxcjRxLUFzRHpsZHp4TVpBR2lHeWR4R28yeDB0NEZXZFJnY1dTMEx3UG5qVW1uT1RtZnBGZU9taXE0aUFLb2pKVy1JVlh1NGlXTHVsWjF3QXU3bEdEWU96dVE?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNcjVyQ2x3d0dXczVxaUdlcHJOV1ZTdlIyMHMyNHBhWU9URXVOSWpidDNTUTlpbTIyRUtTTjd1QXU5Zkt0XzJ1WmtHT196UDNfai1iMDIxcjRxLUFzRHpsZHp4TVpBR2lHeWR4R28yeDB0NEZXZFJnY1dTMEx3UG5qVW1uT1RtZnBGZU9taXE0aUFLb2pKVy1JVlh1NGlXTHVsWjF3QXU3bEdEWU96dVE?oc=5\" target=\"_blank\">The AI that uncovered more than 130,000 security flaws</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Scientific American</font>",
-      "published": "Sun, 27 Dec 2026 11:00:00 GMT",
-      "score": 13.0
+      "source": "SecurityWeek",
+      "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+      "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+      "summary": "<p>The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud.</p> <p>The post <a href=\"https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/\">Blackboard Breach Triggers Global Learning Platform Outage</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "published": "Mon, 28 Dec 2026 09:04:53 +0000",
+      "score": 14.0
     },
     {
       "source": "Google News Cybersecurity",
-      "title": "'As AI advances, are we breaking more things than we’re building?' Microsoft CEO Satya Nadella calls for cybersecurity experts to get cheaper AI access to help fight back - TechRadar",
-      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQWWxEWHN0OFQwNnpiNWxXSUtrdEJJUWtubFp6UG1WT285SENLQlR5VEtmV0xCdVlvYVgwSlVRRGp3ejlrTzZ5UElGa0pzbnNQT1dHZWpzdTE2Z2hVN0ZDR3NoYVdJZzdCNzRFZWRUTGV2UWd6Mk1kWjJQcmVfWDJySkRRVEk3SlZwdW1rMWFMQXhaVS04SktUbUQ3WVFLZC03VEUyNHA2Umc0cXlGMDRlQVF0MFVCM1JkUHVLQ1R5aVpVdVNreXNpcml6R085VVJkRHprSXRBOS1NSnJWYXNKbUdHUlBJTE9UZEVTT2N0ZEk2Z0prXzkzTk5yaWoxMlNrMUJsOUgwWEc5c3B5NnhEOGVmZ3dIZDVhLVRKeDhEODFGYVVKNXo4WHRkdEI?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAJBVV95cUxQWWxEWHN0OFQwNnpiNWxXSUtrdEJJUWtubFp6UG1WT285SENLQlR5VEtmV0xCdVlvYVgwSlVRRGp3ejlrTzZ5UElGa0pzbnNQT1dHZWpzdTE2Z2hVN0ZDR3NoYVdJZzdCNzRFZWRUTGV2UWd6Mk1kWjJQcmVfWDJySkRRVEk3SlZwdW1rMWFMQXhaVS04SktUbUQ3WVFLZC03VEUyNHA2Umc0cXlGMDRlQVF0MFVCM1JkUHVLQ1R5aVpVdVNreXNpcml6R085VVJkRHprSXRBOS1NSnJWYXNKbUdHUlBJTE9UZEVTT2N0ZEk2Z0prXzkzTk5yaWoxMlNrMUJsOUgwWEc5c3B5NnhEOGVmZ3dIZDVhLVRKeDhEODFGYVVKNXo4WHRkdEI?oc=5\" target=\"_blank\">'As AI advances, are we breaking more things than we’re building?' Microsoft CEO Satya Nadella calls for cybersecurity experts to get cheaper AI access to help fight back</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TechRadar</font>",
-      "published": "Sat, 26 Dec 2026 21:05:00 GMT",
+      "title": "CISOs on when to trust AI, which flaws need fixing first and where money should go - Help Net Security",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSjBLUmY5R281UFdHbFJuMHBsUGdJUFdRcGJFTWFXTDU2OW9CajNHY3hzNWJSaEF0MUJzMGRpeV9PT1V5ODBpbzVjZ1N1ZF9fdXJtVmdjMXdtSDYySWRBM1NCREVJMkZ5VUlUR0ticUZEZjlQMXUzNjFIazNobHhGQkNrWkdQeC1yaHc?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxNSjBLUmY5R281UFdHbFJuMHBsUGdJUFdRcGJFTWFXTDU2OW9CajNHY3hzNWJSaEF0MUJzMGRpeV9PT1V5ODBpbzVjZ1N1ZF9fdXJtVmdjMXdtSDYySWRBM1NCREVJMkZ5VUlUR0ticUZEZjlQMXUzNjFIazNobHhGQkNrWkdQeC1yaHc?oc=5\" target=\"_blank\">CISOs on when to trust AI, which flaws need fixing first and where money should go</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Help Net Security</font>",
+      "published": "Mon, 28 Dec 2026 05:30:31 GMT",
       "score": 13.0
     },
     {
       "source": "The Hacker News",
-      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-      "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small number of cases, the breach also led",
-      "published": "Sat, 26 Dec 2026 14:17:44 +0530",
+      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+      "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+      "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw",
+      "published": "Mon, 28 Dec 2026 11:16:55 +0530",
       "score": 12.0
     },
     {
       "source": "The Hacker News",
-      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-      "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a",
-      "published": "Sat, 26 Dec 2026 12:16:11 +0530",
+      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+      "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages. The vulnerability, tracked as",
+      "published": "Mon, 28 Dec 2026 09:46:20 +0530",
       "score": 12.0
     },
     {
       "source": "The Hacker News",
-      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-      "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance",
-      "published": "Sat, 26 Dec 2026 03:40:54 +0530",
+      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+      "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets, billing, and client work, and its servers can",
+      "published": "Mon, 28 Dec 2026 09:19:24 +0530",
       "score": 12.0
     },
     {
       "source": "The Hacker News",
-      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-      "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and",
-      "published": "Fri, 25 Dec 2026 23:58:52 +0530",
+      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+      "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+      "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw. The flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the",
+      "published": "Mon, 28 Dec 2026 08:34:29 +0530",
       "score": 12.0
     },
     {
-      "source": "The Hacker News",
-      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-      "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected. \"Earlier this morning we detected a deposit processing bug that was exploited",
-      "published": "Fri, 25 Dec 2026 22:49:21 +0530",
+      "source": "BleepingComputer",
+      "title": "Academic publishing giant Springer Nature hit by cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+      "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
+      "published": "Mon, 28 Dec 2026 07:23:41 -0500",
       "score": 12.0
     },
     {
-      "source": "The Hacker News",
-      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-      "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships. Updating the usual",
-      "published": "Fri, 25 Dec 2026 21:23:47 +0530",
+      "source": "BleepingComputer",
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+      "published": "Sun, 27 Dec 2026 11:40:59 -0500",
+      "score": 12.0
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+      "published": "Sun, 27 Dec 2026 10:37:46 -0500",
       "score": 12.0
     },
     {
@@ -109,99 +117,91 @@
       "score": 12.0
     },
     {
-      "source": "BleepingComputer",
-      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-      "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
-      "published": "Fri, 25 Dec 2026 10:21:32 -0500",
-      "score": 12.0
+      "source": "SecurityWeek",
+      "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+      "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+      "summary": "<p>An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories.</p> <p>The post <a href=\"https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/\">Mistral AI Discloses Security Breach Affecting Vibe Users</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "published": "Mon, 28 Dec 2026 12:15:22 +0000",
+      "score": 11.0
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+      "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+      "summary": "<p>The company said “limited information” about some customers was accessed and that affected users were told by email.</p> <p>The post <a href=\"https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/\">UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "published": "Mon, 28 Dec 2026 09:57:23 +0000",
+      "score": 11.0
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+      "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+      "summary": "<p>The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches.</p> <p>The post <a href=\"https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/\">Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "published": "Mon, 28 Dec 2026 07:50:08 +0000",
+      "score": 11.0
+    },
+    {
+      "source": "SecurityWeek",
+      "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+      "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+      "summary": "<p>Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces.</p> <p>The post <a href=\"https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/\">Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "published": "Mon, 28 Dec 2026 05:41:08 +0000",
+      "score": 11.0
     },
     {
       "source": "Google News Cybersecurity",
-      "title": "Cybersecurity Incident: Executive Summary and Status Update - Andover, MA (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FMHpkdzZrZjJYZ1cxLTRJQjdPMnVEQlQ1NlN6dmdvRWhLekw2ZXNvSkJ5SHRUdUVIdnZOcGdHb2VkbExMM0pabDdMRkUwWXpQaFdPWmg3djRmMkk?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FMHpkdzZrZjJYZ1cxLTRJQjdPMnVEQlQ1NlN6dmdvRWhLekw2ZXNvSkJ5SHRUdUVIdnZOcGdHb2VkbExMM0pabDdMRkUwWXpQaFdPWmg3djRmMkk?oc=5\" target=\"_blank\">Cybersecurity Incident: Executive Summary and Status Update</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Andover, MA (.gov)</font>",
-      "published": "Sun, 27 Dec 2026 08:00:31 GMT",
+      "title": "EXCLUSIVE: Chinese banks to raise cybersecurity spending in 2027 as AI hacking fears mount, sources say - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdzlfaDFKRnBhSERhTWtoc3RQNXRoQThsWDU0R1ZTbnBPWnE4MjNTQy1pNFU0cEVDZUNVdUQwNkM4RzFtandfVVRJUlpUNUxJV3JXc0FhZW1DM2VfZ3U3aVlKNzdkYkdjZVJWa201cXBzQ29ocDU1Mmdwd3o5a1kwV0tPbFdtbldFNDlvVWpKdU9ESFNFY1BlbkYxdVNkd0RWZVJCeHR6OXpNWkpyakEtY0xDYXotUXpCaTI4eQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOdzlfaDFKRnBhSERhTWtoc3RQNXRoQThsWDU0R1ZTbnBPWnE4MjNTQy1pNFU0cEVDZUNVdUQwNkM4RzFtandfVVRJUlpUNUxJV3JXc0FhZW1DM2VfZ3U3aVlKNzdkYkdjZVJWa201cXBzQ29ocDU1Mmdwd3o5a1kwV0tPbFdtbldFNDlvVWpKdU9ESFNFY1BlbkYxdVNkd0RWZVJCeHR6OXpNWkpyakEtY0xDYXotUXpCaTI4eQ?oc=5\" target=\"_blank\">EXCLUSIVE: Chinese banks to raise cybersecurity spending in 2027 as AI hacking fears mount, sources say</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+      "published": "Mon, 28 Dec 2026 10:10:57 GMT",
       "score": 10.0
     },
     {
       "source": "Google News Cybersecurity",
-      "title": "AI Is Reshaping the Cybersecurity Career - BankInfoSecurity",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NWnhRWkVmR0xNcXlyR3B0RTgxbHZ5TU5IZTUyYW4wU1FxQWU5OUhFNXlQYS1jd3VwYVF5M04tYXYxc0YyWWVQa0JGUWFRcFVqWmxHOEJxMi02WFlzWkg1NV9JY2N1Y25OUG9xM2lzRDNURVBYa2Rqb0dMeXFIUjg?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5NWnhRWkVmR0xNcXlyR3B0RTgxbHZ5TU5IZTUyYW4wU1FxQWU5OUhFNXlQYS1jd3VwYVF5M04tYXYxc0YyWWVQa0JGUWFRcFVqWmxHOEJxMi02WFlzWkg1NV9JY2N1Y25OUG9xM2lzRDNURVBYa2Rqb0dMeXFIUjg?oc=5\" target=\"_blank\">AI Is Reshaping the Cybersecurity Career</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BankInfoSecurity</font>",
-      "published": "Sun, 27 Dec 2026 08:35:29 GMT",
+      "title": "Winter session classes delayed at University of Arizona amid cybersecurity incident disruptions - KGUN 9",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQallmaU9udWJkRjNYWW95Wnd2TFFmN1AzWnhwR3p2emtJM2hBajB6bnlqZ0RGODlVb2tnQlozRGdLbmZZbUNQRkZ0eGRnOHZrNkM1bHlHeERCOUNxVjlmbzFFNFM5VTcwTFFFTVh6SDdTTDY0am5LS3YxRHFmWFNHX2dfNjE2QlEwM1g5ZW1VazJpYW9RdWxVQmpaS0tHWFpmZmpOa2E3bEh5SXlZM1Zjd0JqLW1qTGVlTUdEcGdNa3ZvWDVDbng4YWNTQl9fbWo4c3RfczcxV0o3LWdXMlBZRWNmR3A?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxQallmaU9udWJkRjNYWW95Wnd2TFFmN1AzWnhwR3p2emtJM2hBajB6bnlqZ0RGODlVb2tnQlozRGdLbmZZbUNQRkZ0eGRnOHZrNkM1bHlHeERCOUNxVjlmbzFFNFM5VTcwTFFFTVh6SDdTTDY0am5LS3YxRHFmWFNHX2dfNjE2QlEwM1g5ZW1VazJpYW9RdWxVQmpaS0tHWFpmZmpOa2E3bEh5SXlZM1Zjd0JqLW1qTGVlTUdEcGdNa3ZvWDVDbng4YWNTQl9fbWo4c3RfczcxV0o3LWdXMlBZRWNmR3A?oc=5\" target=\"_blank\">Winter session classes delayed at University of Arizona amid cybersecurity incident disruptions</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KGUN 9</font>",
+      "published": "Mon, 28 Dec 2026 11:50:16 GMT",
       "score": 10.0
     },
     {
       "source": "Google News Cybersecurity",
-      "title": "Large Research Publisher Offline Due To Cybersecurity Incident - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNME54S3d5NldDbExaaFg4dEg5UGptay12UjFjRjRvY1B6c3FTcGwzREpWZDRURUxHZzdHT3BXUTBWa0puYVlheGZVdUM2UU1YMlI2a1N1M240SUdHZmlKdnpiaEI1OFZDV2pfQzVyRXFFLVJTdHY2cEZodk9hWFBScWxBOTVWZjN6TDhpY1FxTUpEZWtHMWlScUZLM1RHa0daVXVEUU5nd2tYSTEzNFBnTEtXUGFpUQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNME54S3d5NldDbExaaFg4dEg5UGptay12UjFjRjRvY1B6c3FTcGwzREpWZDRURUxHZzdHT3BXUTBWa0puYVlheGZVdUM2UU1YMlI2a1N1M240SUdHZmlKdnpiaEI1OFZDV2pfQzVyRXFFLVJTdHY2cEZodk9hWFBScWxBOTVWZjN6TDhpY1FxTUpEZWtHMWlScUZLM1RHa0daVXVEUU5nd2tYSTEzNFBnTEtXUGFpUQ?oc=5\" target=\"_blank\">Large Research Publisher Offline Due To Cybersecurity Incident</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Forbes</font>",
-      "published": "Sat, 26 Dec 2026 19:13:28 GMT",
+      "title": "How to break into cybersecurity and what you could earn in the field - Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYzZLVktQdWlmYlF2eW94TEZpLXJyeFl4dEp5b2xpOHRTSlRzY3JuMWlxZXY5YTZ6bEJrMjd1cnpkZUlyRG9rdmJGQngzLUhVNzlSUVNvdlFzX0FodlZJaTY2WUl0cGRjbGVWdlBYdlp0V0xWc0Mwc0NvMW5XYjlFcktDMTZVQllFZ21BdUZtT3FsVTNDcW9nZWxmN1BBNk4tMjFSem82dw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPYzZLVktQdWlmYlF2eW94TEZpLXJyeFl4dEp5b2xpOHRTSlRzY3JuMWlxZXY5YTZ6bEJrMjd1cnpkZUlyRG9rdmJGQngzLUhVNzlSUVNvdlFzX0FodlZJaTY2WUl0cGRjbGVWdlBYdlp0V0xWc0Mwc0NvMW5XYjlFcktDMTZVQllFZ21BdUZtT3FsVTNDcW9nZWxmN1BBNk4tMjFSem82dw?oc=5\" target=\"_blank\">How to break into cybersecurity and what you could earn in the field</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Business Insider</font>",
+      "published": "Mon, 28 Dec 2026 10:19:00 GMT",
       "score": 10.0
     },
     {
       "source": "Google News Cybersecurity",
-      "title": "University of Arizona restricts system access after ‘cybersecurity incident’ - AZ Family",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTjlsUlVubGVXUTdvSkFidUIyUE5YVzFrVTVIcUo2TlI2U3JiWnhUa1VlNFdBQ3VOaUhkLV9uNlVCVy14N18xNXZiZjhBdV9ta2RuXzRUU09TajZ2czlMMEVCSWVhcnlFOWdUZlR3TkhmTHNLT0pTSGtENlJRN1oyM0QwamhNZnVlNjI1eHRTeDFzTnY3cFVNZHMwSjltbVAwbzlsd2tzOUZ3bUtC0gHAAUFVX3lxTE9RYTdqZmRJU3ZTSVFWWmRrTVdNQTdXZ0lTN3NTZHJGZS1IZExSSjJ3YTVFTjFlekwxdXc4U2hBWGRPQjE3aGFzbEpxY0xGdV96ZGJzcHMxMWlQRnR5bGZTWXZRM3VkZm5NQzhtRHpIMXI4ZkVNV21ybzdFNk5GVHNzbVJibW5KNllUZ19HemZlOU9jUl9oSzFjemV6d19JQkpKVWJCSFQ4WjN6X1VKOVdOOFhsblYzN0ptM1hBYnlGMQ?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPTjlsUlVubGVXUTdvSkFidUIyUE5YVzFrVTVIcUo2TlI2U3JiWnhUa1VlNFdBQ3VOaUhkLV9uNlVCVy14N18xNXZiZjhBdV9ta2RuXzRUU09TajZ2czlMMEVCSWVhcnlFOWdUZlR3TkhmTHNLT0pTSGtENlJRN1oyM0QwamhNZnVlNjI1eHRTeDFzTnY3cFVNZHMwSjltbVAwbzlsd2tzOUZ3bUtC0gHAAUFVX3lxTE9RYTdqZmRJU3ZTSVFWWmRrTVdNQTdXZ0lTN3NTZHJGZS1IZExSSjJ3YTVFTjFlekwxdXc4U2hBWGRPQjE3aGFzbEpxY0xGdV96ZGJzcHMxMWlQRnR5bGZTWXZRM3VkZm5NQzhtRHpIMXI4ZkVNV21ybzdFNk5GVHNzbVJibW5KNllUZ19HemZlOU9jUl9oSzFjemV6d19JQkpKVWJCSFQ4WjN6X1VKOVdOOFhsblYzN0ptM1hBYnlGMQ?oc=5\" target=\"_blank\">University of Arizona restricts system access after ‘cybersecurity incident’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AZ Family</font>",
-      "published": "Sat, 26 Dec 2026 20:52:00 GMT",
+      "title": "China banks lift cybersecurity as firm says ‘we did come under attack’ - The Next Web",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVGJBcVdpc19veWFuVXZYVDlaaXRKTmdQekJrcGprX2ZXVHJ3R2lDYjBncEhlSUk1MnhvVVhtdkFWaHVMcXZVSmdiWklDSTVqemhWbERuTGRMLV83S2JCMDdKS0JpQlVRVGxNYlc3TE5oaV9Kd3dCY0tKUzI4SFhSQXdUcjA?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxPVGJBcVdpc19veWFuVXZYVDlaaXRKTmdQekJrcGprX2ZXVHJ3R2lDYjBncEhlSUk1MnhvVVhtdkFWaHVMcXZVSmdiWklDSTVqemhWbERuTGRMLV83S2JCMDdKS0JpQlVRVGxNYlc3TE5oaV9Kd3dCY0tKUzI4SFhSQXdUcjA?oc=5\" target=\"_blank\">China banks lift cybersecurity as firm says ‘we did come under attack’</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Next Web</font>",
+      "published": "Mon, 28 Dec 2026 11:13:39 GMT",
       "score": 10.0
     },
     {
       "source": "Google News Cybersecurity",
-      "title": "Christmas Eve cybersecurity incident disrupts University of Arizona systems, leaves students with unanswered questions - KOLD",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSnJrM3hqdEozdEk2ek0yc1lfRUdmOV8zRGJXUzdFdFFxcjFOOThqdHdCWE5mdV93NUlfa3ZmRjVVc0gyRHJjdG1HSUNrXzdYbG5xM3gtT0YyMTF2RTZMTjlyS1VxM0t6VG1VMFVXZFNQa0lsdVBBUHJtU0ZzZU5HaVI0S1M3OW9vaGpEUEgzdTFWZF9ZdW9RV0NHWXlpczNTQVBPR2lJbm1iTnJEUllRVUhFWktRVnlVVGpndDBQYW4xcFR1eVFFRGZqc2xrZ29ESlpwMW5rbnhnTTlRM2tudtIB9AFBVV95cUxPUjVMMUk0OVVMT1BiZ1JvZ1NBM1A0ZUlwemF1bHdxSlZKTFhFUUpscnllbVBTWXVGMDg5ZjB2c19oMFpYMnJfUjJhbmxvUEt2Sm9UUElXSVIzcS04VHo2T3JrNEdaYmQwQ2dvdG50MjNVMGpGUmpXMjVvanlkQUQySEdxOWRyYk9hQjltZkpNQmQtdkczYVNVMjV0a0xCS3lmd3FwSzNmS3B6T1BqUnlDTDJ0cGFJQUtJalBranNxa2xCYXY0VlRCX0hNcm5sbkJMTDZNV054TmtsR1hzdk1rRlpnUWNYMHlBWmdUT2I1bVEwTXhf?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSnJrM3hqdEozdEk2ek0yc1lfRUdmOV8zRGJXUzdFdFFxcjFOOThqdHdCWE5mdV93NUlfa3ZmRjVVc0gyRHJjdG1HSUNrXzdYbG5xM3gtT0YyMTF2RTZMTjlyS1VxM0t6VG1VMFVXZFNQa0lsdVBBUHJtU0ZzZU5HaVI0S1M3OW9vaGpEUEgzdTFWZF9ZdW9RV0NHWXlpczNTQVBPR2lJbm1iTnJEUllRVUhFWktRVnlVVGpndDBQYW4xcFR1eVFFRGZqc2xrZ29ESlpwMW5rbnhnTTlRM2tudtIB9AFBVV95cUxPUjVMMUk0OVVMT1BiZ1JvZ1NBM1A0ZUlwemF1bHdxSlZKTFhFUUpscnllbVBTWXVGMDg5ZjB2c19oMFpYMnJfUjJhbmxvUEt2Sm9UUElXSVIzcS04VHo2T3JrNEdaYmQwQ2dvdG50MjNVMGpGUmpXMjVvanlkQUQySEdxOWRyYk9hQjltZkpNQmQtdkczYVNVMjV0a0xCS3lmd3FwSzNmS3B6T1BqUnlDTDJ0cGFJQUtJalBranNxa2xCYXY0VlRCX0hNcm5sbkJMTDZNV054TmtsR1hzdk1rRlpnUWNYMHlBWmdUT2I1bVEwTXhf?oc=5\" target=\"_blank\">Christmas Eve cybersecurity incident disrupts University of Arizona systems, leaves students with unanswered questions</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KOLD</font>",
-      "published": "Sun, 27 Dec 2026 05:37:00 GMT",
+      "title": "City of Vandalia in­ves­ti­gating cy­ber­se­curity incident - Spectrum News",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRTdjWFdvcndxbjVaNzJKRGFfU0NuNERwZ2VOVXpSbUpBX3RkcU1tVUczdUpWX3RGNGdMNXhxSTlOU3J3c0Z0bGNOdFlFWnlMNTlUSDNPT0o4WlVMa19wR05RX1JhLUxCYmhHNG13LWc4X3Fia1UwSWFacnRFMkNYQ3dObG1yS3JxZ2ZHblNwVQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNRTdjWFdvcndxbjVaNzJKRGFfU0NuNERwZ2VOVXpSbUpBX3RkcU1tVUczdUpWX3RGNGdMNXhxSTlOU3J3c0Z0bGNOdFlFWnlMNTlUSDNPT0o4WlVMa19wR05RX1JhLUxCYmhHNG13LWc4X3Fia1UwSWFacnRFMkNYQ3dObG1yS3JxZ2ZHblNwVQ?oc=5\" target=\"_blank\">City of Vandalia in­ves­ti­gating cy­ber­se­curity incident</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Spectrum News</font>",
+      "published": "Mon, 28 Dec 2026 11:39:00 GMT",
       "score": 10.0
     },
     {
       "source": "Google News Cybersecurity",
-      "title": "Cybersecurity incident at University of Arizona under investigation - KGUN 9",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTUVGbi1kdU1HNUk5dnhiVTNzZUJXM0s4cVlHdFFieXE0TTZJNExGaGxVSWhzWVQ3bHZlYUhQc3o5aWxOZkt1UFRCZVRtN3o1VTF4bmpTVmhoVXZHaVB2LVB5NklKRUl6THBfTjNPS2pzcUk2ZldRaVJlSVVIODRoSGVkOEJJa3lhRldPcmxkQzFsSXRQTE5uWjBXRGNaM2JEYk1RN0sxcDM?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTUVGbi1kdU1HNUk5dnhiVTNzZUJXM0s4cVlHdFFieXE0TTZJNExGaGxVSWhzWVQ3bHZlYUhQc3o5aWxOZkt1UFRCZVRtN3o1VTF4bmpTVmhoVXZHaVB2LVB5NklKRUl6THBfTjNPS2pzcUk2ZldRaVJlSVVIODRoSGVkOEJJa3lhRldPcmxkQzFsSXRQTE5uWjBXRGNaM2JEYk1RN0sxcDM?oc=5\" target=\"_blank\">Cybersecurity incident at University of Arizona under investigation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KGUN 9</font>",
-      "published": "Sat, 26 Dec 2026 20:00:25 GMT",
+      "title": "Eight Japanese drugmakers unite to tackle cybersecurity threats across pharma R&D - AllSci",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMVY2S3VURGdZREhiTDRyeXNpSXJDdmU3MkFObGwxQlBtMEpEbTBHeDZxczJhVDNHeFZVVlhlN19CakdKM3A4SWlxM2VvSWRINUNKS1p3R2Y5aC0ySnhmRi1UTUp4ZWFOT1B1M0xJQzF6SUR6T3JROXhpenl2TDFzRXJ6T3BWNzRSZ3lmYWVFcGdiaVlKZ2JZUWx5S2c2dw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOMVY2S3VURGdZREhiTDRyeXNpSXJDdmU3MkFObGwxQlBtMEpEbTBHeDZxczJhVDNHeFZVVlhlN19CakdKM3A4SWlxM2VvSWRINUNKS1p3R2Y5aC0ySnhmRi1UTUp4ZWFOT1B1M0xJQzF6SUR6T3JROXhpenl2TDFzRXJ6T3BWNzRSZ3lmYWVFcGdiaVlKZ2JZUWx5S2c2dw?oc=5\" target=\"_blank\">Eight Japanese drugmakers unite to tackle cybersecurity threats across pharma R&D</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AllSci</font>",
+      "published": "Mon, 28 Dec 2026 10:27:03 GMT",
       "score": 10.0
     },
     {
       "source": "Google News Cybersecurity",
-      "title": "University of Arizona pauses some services while it investigates Christmas Eve cybersecurity incident - KTAR News 92.3 FM",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUG9qNTJRUmdSZmlEUEw4MHVCMUxPcGtFRW9sYWtXOUo5M1pESnRBZC1XMmNaVWpoYlhLZ0JRazA4Q25LaG5CaHpUY0RzWVhOcFV0X05CRXZSMzgzS2J6UjFEVVVvNzNESnJqaWc1d1BvalJqRXh3LXQ2dnh1N0ZUaHBR?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxOUG9qNTJRUmdSZmlEUEw4MHVCMUxPcGtFRW9sYWtXOUo5M1pESnRBZC1XMmNaVWpoYlhLZ0JRazA4Q25LaG5CaHpUY0RzWVhOcFV0X05CRXZSMzgzS2J6UjFEVVVvNzNESnJqaWc1d1BvalJqRXh3LXQ2dnh1N0ZUaHBR?oc=5\" target=\"_blank\">University of Arizona pauses some services while it investigates Christmas Eve cybersecurity incident</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">KTAR News 92.3 FM</font>",
-      "published": "Sun, 27 Dec 2026 00:13:26 GMT",
-      "score": 10.0
-    },
-    {
-      "source": "Google News Cybersecurity",
-      "title": "Cybersecurity expert gives practical tips on how to protect yourself - ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM3l2Q0FaTHpWTGZCUERobVNQOWo2WG95V2NqeTJnLVFmckVqZjdQb3NxQWl2TUNHek5HdEJjcktEeU5WSmY1b0NweldHWnFSUXY3MjRoak52cDRjMnRLZ0FBd3pYaVZ1WkpwT1FIbVV2YWJwQllFVENhLU8wR0VsRmRzdklmUTFBTHNTQnRUSmVzVHRyQXfSAZsBQVVfeXFMTnE4UmVtSUtrT3hVb1J0eHZ1bFYzemp4LTB1eDRwckQyRTQ3R2FLV1hCejRjZ2c3VWltcVRlX2pxZTRHSE90Y2pKS2NWcVVCbG9ZZFU4cERBeGxnRENkc3dJYkFMb0UyQnpBeFhIVncyNU1IcGl1ZHVMZ2F3TGxieUVuaEtyUjMzTmJDMFNoX2hYYnBDSkd0amFZYUU?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNM3l2Q0FaTHpWTGZCUERobVNQOWo2WG95V2NqeTJnLVFmckVqZjdQb3NxQWl2TUNHek5HdEJjcktEeU5WSmY1b0NweldHWnFSUXY3MjRoak52cDRjMnRLZ0FBd3pYaVZ1WkpwT1FIbVV2YWJwQllFVENhLU8wR0VsRmRzdklmUTFBTHNTQnRUSmVzVHRyQXfSAZsBQVVfeXFMTnE4UmVtSUtrT3hVb1J0eHZ1bFYzemp4LTB1eDRwckQyRTQ3R2FLV1hCejRjZ2c3VWltcVRlX2pxZTRHSE90Y2pKS2NWcVVCbG9ZZFU4cERBeGxnRENkc3dJYkFMb0UyQnpBeFhIVncyNU1IcGl1ZHVMZ2F3TGxieUVuaEtyUjMzTmJDMFNoX2hYYnBDSkd0amFZYUU?oc=5\" target=\"_blank\">Cybersecurity expert gives practical tips on how to protect yourself</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ABC News - Breaking News, Latest News and Videos</font>",
-      "published": "Sun, 27 Dec 2026 10:07:30 GMT",
-      "score": 10.0
-    },
-    {
-      "source": "Google News Cybersecurity",
-      "title": "Buckeye Broadband customers face disruptions amid cybersecurity attacks - WTOL",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNdzRzN3ZTMk12NXRqaWVyaDB4X2Nlb3R3dU95VlRFU0tfc25OQTUwVS1YblQ2QVRaTVMxVm4yOW8yU2x4X2JDT19RYk9JTV9XdlFNSkJYcEs1VndXTTZ6TjJ3YlVuN3FpUmplS3JuaXpMZGR1RTFMYUJheHVHZFFxMDg4Zm5JZGo2a3VpYWFIOTlWU2IzYkIyVV9Za3V6MjJsdHpjLThqZXZXdjQzODNwU3U2LTgxek11M254WElydjNHeXBRU2NocHdCR193TkVTeE02NFg5M2N2QXBDS3pZRkkwek11NlhjQ3M4ZUxBTEozYVFwcnRLOHlHTTU?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi_AFBVV95cUxNdzRzN3ZTMk12NXRqaWVyaDB4X2Nlb3R3dU95VlRFU0tfc25OQTUwVS1YblQ2QVRaTVMxVm4yOW8yU2x4X2JDT19RYk9JTV9XdlFNSkJYcEs1VndXTTZ6TjJ3YlVuN3FpUmplS3JuaXpMZGR1RTFMYUJheHVHZFFxMDg4Zm5JZGo2a3VpYWFIOTlWU2IzYkIyVV9Za3V6MjJsdHpjLThqZXZXdjQzODNwU3U2LTgxek11M254WElydjNHeXBRU2NocHdCR193TkVTeE02NFg5M2N2QXBDS3pZRkkwek11NlhjQ3M4ZUxBTEozYVFwcnRLOHlHTTU?oc=5\" target=\"_blank\">Buckeye Broadband customers face disruptions amid cybersecurity attacks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WTOL</font>",
-      "published": "Sun, 27 Dec 2026 04:35:00 GMT",
-      "score": 10.0
-    },
-    {
-      "source": "Google News Cybersecurity",
-      "title": "Trump orders federal cybersecurity review as AI-fueled attacks hit states - VernonReporter",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYkpwUU5udXJQZjdZSmFpNzZ6WF9BQnZpcG9xY05ZbHBITGZDN1o3X3Bwelo1SlIxdm1IOU1UbU1MME9razVWOGxEeWZNQkxTa3U2eHJ3UHlTb0s4d0F2eGpYczRTSnZHNU9aV2dMSVgyM2ROSWRmNEJfXzluRXNoQnc2TFlsUTlOVjFGa1NNNVJvZzV2aURiaUlrdkc5LVVBc2pN?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPYkpwUU5udXJQZjdZSmFpNzZ6WF9BQnZpcG9xY05ZbHBITGZDN1o3X3Bwelo1SlIxdm1IOU1UbU1MME9razVWOGxEeWZNQkxTa3U2eHJ3UHlTb0s4d0F2eGpYczRTSnZHNU9aV2dMSVgyM2ROSWRmNEJfXzluRXNoQnc2TFlsUTlOVjFGa1NNNVJvZzV2aURiaUlrdkc5LVVBc2pN?oc=5\" target=\"_blank\">Trump orders federal cybersecurity review as AI-fueled attacks hit states</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">VernonReporter</font>",
-      "published": "Sun, 27 Dec 2026 08:25:05 GMT",
-      "score": 10.0
-    },
-    {
-      "source": "Google News Cybersecurity",
-      "title": "Springer Nature cybersecurity incident disrupts access to scientific research - DysruptionHub",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KbVNrLTJ0RWVTRTQtc1NrRjV2cjRfakFnSWNkR3JOYjRGZ3ZWTTJyU1d2a0JueUdwR3VSWjJHdEo4QUhNWUFpa0NLclFuWWs0NnhFTGMyZ3Faa3Z2U09pRGlzdEVsQzdHZUVhS05vemxLOFE?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE1KbVNrLTJ0RWVTRTQtc1NrRjV2cjRfakFnSWNkR3JOYjRGZ3ZWTTJyU1d2a0JueUdwR3VSWjJHdEo4QUhNWUFpa0NLclFuWWs0NnhFTGMyZ3Faa3Z2U09pRGlzdEVsQzdHZUVhS05vemxLOFE?oc=5\" target=\"_blank\">Springer Nature cybersecurity incident disrupts access to scientific research</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DysruptionHub</font>",
-      "published": "Sun, 27 Dec 2026 02:21:57 GMT",
+      "title": "Cybersecurity: Ikea Launches Its Security Toolkit Initiative - Sixteen:Nine",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeS1KcU5Eb25rc2ctaVIxMFJqNmdNNThTUTIxWE16Y1U3Y1JDYmhYVnFvMENiRTZSbnVBbUQ0SFJXLUFTaFM4UFpjaDZ1V25DQlBTMUNfeDRQWFFLUlEyZENCVmE5d09XRVAySURvcHEtVzFiNXVDeDhoLXZGU3g1QUxQZXhRSXNQbnRGSldJSWlLSWVCUUYxSw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQeS1KcU5Eb25rc2ctaVIxMFJqNmdNNThTUTIxWE16Y1U3Y1JDYmhYVnFvMENiRTZSbnVBbUQ0SFJXLUFTaFM4UFpjaDZ1V25DQlBTMUNfeDRQWFFLUlEyZENCVmE5d09XRVAySURvcHEtVzFiNXVDeDhoLXZGU3g1QUxQZXhRSXNQbnRGSldJSWlLSWVCUUYxSw?oc=5\" target=\"_blank\">Cybersecurity: Ikea Launches Its Security Toolkit Initiative</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sixteen:Nine</font>",
+      "published": "Mon, 28 Dec 2026 12:11:00 GMT",
       "score": 10.0
     }
   ]
