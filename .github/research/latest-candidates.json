@@ -1,17 +1,9 @@
 {
-  "generated_at_utc": "2027-01-01T12:57:38.792716+00:00",
+  "generated_at_utc": "2027-01-02T11:37:01.538848+00:00",
   "publication_enabled": false,
   "editorial_note": "Candidates require human/editorial review and original technical work before publication.",
   "feed_errors": [],
   "candidates": [
-    {
-      "source": "The Hacker News",
-      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
-      "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The Trellix HX Console flaws added to the KEV catalog are listed below - CVE-2026-107101 (CVSS score: 9.2) - An",
-      "published": "Thu, 31 Dec 2026 14:18:35 +0530",
-      "score": 29.0
-    },
     {
       "source": "CISA",
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
@@ -30,30 +22,6 @@
     },
     {
       "source": "The Hacker News",
-      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
-      "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
-      "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below - CVE-2026-162355 (CVSS score: 9.6) - An external control of file name or path vulnerability that could be exploited by an attacker with access to the",
-      "published": "Wed, 30 Dec 2026 20:37:26 +0530",
-      "score": 24.0
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
-      "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
-      "summary": "<p>Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards.</p> <p>The post <a href=\"https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/\">In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-      "published": "Thu, 31 Dec 2026 10:47:21 +0000",
-      "score": 23.0
-    },
-    {
-      "source": "The Hacker News",
-      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
-      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
-      "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries for CVE-2026-19490 (CVSS score: 9.3), an authentication bypass vulnerability that was patched by",
-      "published": "Wed, 30 Dec 2026 20:48:58 +0530",
-      "score": 21.0
-    },
-    {
-      "source": "The Hacker News",
       "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
       "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
       "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI is making things messier in both directions. Researchers are finding bugs faster, criminals are",
@@ -69,6 +37,22 @@
       "score": 19.0
     },
     {
+      "source": "Google News Cybersecurity",
+      "title": "US bill to impose liability on AI developers for cyberattacks targeting critical infrastructure - Industrial Cyber",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOXzFpTjgxczZMOWNrcTJ3d3J6NjE5dmw1OU16YnlERjZDdFE4QTRCdWNqVkktWnRFQnQ3NkdBNS1KY3JVSDRoZUlxX0szc1pYM0g2X2RJcjBLWHJSamtRT2JCZkd1RjVNNTBBTTUzMDZKVnlMN0YzU2hsX0w5YWc4R0UtbjNyX3FjMGhRbW14Uk9JZE9CbGRfSjlxYk1OTHpJN3Uwd3AyWENsOUR3RmVyUXczaElKRXByR0JkSGJYMnpEQTAzbGZJNXdPZ2hzMmhSN0VoZ1VwbWJmSExQU1RTWUpCSF9MNVV4QTRYekROOWQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8AFBVV95cUxOXzFpTjgxczZMOWNrcTJ3d3J6NjE5dmw1OU16YnlERjZDdFE4QTRCdWNqVkktWnRFQnQ3NkdBNS1KY3JVSDRoZUlxX0szc1pYM0g2X2RJcjBLWHJSamtRT2JCZkd1RjVNNTBBTTUzMDZKVnlMN0YzU2hsX0w5YWc4R0UtbjNyX3FjMGhRbW14Uk9JZE9CbGRfSjlxYk1OTHpJN3Uwd3AyWENsOUR3RmVyUXczaElKRXByR0JkSGJYMnpEQTAzbGZJNXdPZ2hzMmhSN0VoZ1VwbWJmSExQU1RTWUpCSF9MNVV4QTRYekROOWQ?oc=5\" target=\"_blank\">US bill to impose liability on AI developers for cyberattacks targeting critical infrastructure</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Industrial Cyber</font>",
+      "published": "Sat, 02 Jan 2027 08:14:34 GMT",
+      "score": 18.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "Singapore and EU urge stronger critical infrastructure defenses as AI accelerates cyber threats, operational disruption - Industrial Cyber",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPY1RSMUctUzhoVlU4Ni1FRXhWN3BEanhxVTBOVlBvTUIwUEpuc3RDdkZzeHVYS28zR3h3c2xVN1V0akNubUZtazFPRTdzUlFLLWNoVzRGeExqaVpFSS01amNTV3hSSnlKUFJLMDBGUHlISjNvMzIzcFRNNVRvcGdCbC1pbDBpZ3BrRGgyZW5rRVZ2VW1oaGNmYWdUcEVCTVpZemZaY0Jlb2UtTlk0SUxNME1HRktESmwwVUxMdnNZb3laUXZpcXlzcWhCUXBMLXlpZkUzLXNSQllpTjI3a2Z6YlBPdm9ySkZLeWZzRWJEVXNveENNckF3UlhYMmhWOTNpcHpPMlczbUZhNGdvSlU4?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwJBVV95cUxPY1RSMUctUzhoVlU4Ni1FRXhWN3BEanhxVTBOVlBvTUIwUEpuc3RDdkZzeHVYS28zR3h3c2xVN1V0akNubUZtazFPRTdzUlFLLWNoVzRGeExqaVpFSS01amNTV3hSSnlKUFJLMDBGUHlISjNvMzIzcFRNNVRvcGdCbC1pbDBpZ3BrRGgyZW5rRVZ2VW1oaGNmYWdUcEVCTVpZemZaY0Jlb2UtTlk0SUxNME1HRktESmwwVUxMdnNZb3laUXZpcXlzcWhCUXBMLXlpZkUzLXNSQllpTjI3a2Z6YlBPdm9ySkZLeWZzRWJEVXNveENNckF3UlhYMmhWOTNpcHpPMlczbUZhNGdvSlU4?oc=5\" target=\"_blank\">Singapore and EU urge stronger critical infrastructure defenses as AI accelerates cyber threats, operational disruption</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Industrial Cyber</font>",
+      "published": "Sat, 02 Jan 2027 08:14:34 GMT",
+      "score": 18.0
+    },
+    {
       "source": "The Hacker News",
       "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
       "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
@@ -77,60 +61,36 @@
       "score": 16.0
     },
     {
-      "source": "The Hacker News",
-      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
-      "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
-      "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credentials, including passwords and tokens, no payment card or bank account numbers, and none of the business data customers store in its applications",
-      "published": "Thu, 31 Dec 2026 06:48:44 +0530",
-      "score": 16.0
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Apache Software Foundation discloses breach, resets credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
-      "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
-      "published": "Wed, 30 Dec 2026 08:58:29 -0500",
-      "score": 16.0
-    },
-    {
-      "source": "BleepingComputer",
-      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
-      "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
-      "published": "Wed, 30 Dec 2026 10:26:18 -0500",
-      "score": 15.0
-    },
-    {
-      "source": "SecurityWeek",
-      "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
-      "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
-      "summary": "<p>The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog.</p> <p>The post <a href=\"https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/\">CISA Urges Immediate Patching of Seven Exploited Vulnerabilities</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-      "published": "Wed, 30 Dec 2026 17:34:33 +0000",
+      "source": "Google News Cybersecurity",
+      "title": "Fraudulent Hires and Identity Risk: What Security Teams Are Missing - Cybersecurity Insiders",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcjB4dkVLVVJ2eDk3NUJvTnhGZUlfdXo3S0h6SERNelhXelEtV2Y4cUpESWhjMXlyYWNqU2V2UUtwVGtCVzRKeEpabFRTUks0enF4Z0h4V3dwWFdDZDVhQjlaVDk5SjcybHlrQ3E2RTZMWUVaOGFjUTRSZm9GVG5MeVp5UE8wenFNS2RuNnZsMWNQMlhjbHFDaUhVaFJxbENqUVJZMERtTnJyZw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcjB4dkVLVVJ2eDk3NUJvTnhGZUlfdXo3S0h6SERNelhXelEtV2Y4cUpESWhjMXlyYWNqU2V2UUtwVGtCVzRKeEpabFRTUks0enF4Z0h4V3dwWFdDZDVhQjlaVDk5SjcybHlrQ3E2RTZMWUVaOGFjUTRSZm9GVG5MeVp5UE8wenFNS2RuNnZsMWNQMlhjbHFDaUhVaFJxbENqUVJZMERtTnJyZw?oc=5\" target=\"_blank\">Fraudulent Hires and Identity Risk: What Security Teams Are Missing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cybersecurity Insiders</font>",
+      "published": "Sat, 02 Jan 2027 07:21:08 GMT",
       "score": 14.0
     },
     {
       "source": "Google News Cybersecurity",
-      "title": "Cybersecurity firm Datadog says partner network issue resolved after leaked employee credentials - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNGl4SGxwNllSZWk1TENmSU1EVGNGbkR5WF9tQVlRalJzdi1ZUUI4SDctV1hKcS1KdnhwaEtuZVJNaGI5SndUYmZkTGdDZlZiRDhoT2dkSml6YVNEMDFJMGM5VmZ2X1gzR2h6eGtyZy0wVHFMYXBoU0VacGZVRElZOWVOSnNuSXBfRV93eHlXdFY5aUxoaDJ3S29CRUJ6SG04UzVlSzJmZ1Vpc2QwcFl3VzY1WTNyZGU4NFNKbA?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNNGl4SGxwNllSZWk1TENmSU1EVGNGbkR5WF9tQVlRalJzdi1ZUUI4SDctV1hKcS1KdnhwaEtuZVJNaGI5SndUYmZkTGdDZlZiRDhoT2dkSml6YVNEMDFJMGM5VmZ2X1gzR2h6eGtyZy0wVHFMYXBoU0VacGZVRElZOWVOSnNuSXBfRV93eHlXdFY5aUxoaDJ3S29CRUJ6SG04UzVlSzJmZ1Vpc2QwcFl3VzY1WTNyZGU4NFNKbA?oc=5\" target=\"_blank\">Cybersecurity firm Datadog says partner network issue resolved after leaked employee credentials</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-      "published": "Thu, 31 Dec 2026 22:27:29 GMT",
-      "score": 14.0
-    },
-    {
-      "source": "Google News Cybersecurity",
-      "title": "Cybersecurity firm Datadog says partner network issue resolved after leaked employee credentials By Reuters - Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTDZSdHJNVVFoaGVBTHBvUkd0ZnI1MGN1VEE0aUZvbjBMc2lZUWo2OG1IejFEV0szTk92Rk5tSDhrTUtJRVBMWDFRcE1GbUpHWDlCYmFTX2RVc280cjFCZXA3RTRXLVl0aFpWM3hiNWVaNXU5czU1NU9taTVaQTg1YW9hUmhpTnJqcGhncmJDTFpzRHpJd0pOUk9Ob2FLNHE4YkZYWXpxUEJJTjRITnlENHFLb2huZlpwdnRPWndBVVpjeU9GOXEtQXFCNlhVWXpIV0lnZA?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTDZSdHJNVVFoaGVBTHBvUkd0ZnI1MGN1VEE0aUZvbjBMc2lZUWo2OG1IejFEV0szTk92Rk5tSDhrTUtJRVBMWDFRcE1GbUpHWDlCYmFTX2RVc280cjFCZXA3RTRXLVl0aFpWM3hiNWVaNXU5czU1NU9taTVaQTg1YW9hUmhpTnJqcGhncmJDTFpzRHpJd0pOUk9Ob2FLNHE4YkZYWXpxUEJJTjRITnlENHFLb2huZlpwdnRPWndBVVpjeU9GOXEtQXFCNlhVWXpIV0lnZA?oc=5\" target=\"_blank\">Cybersecurity firm Datadog says partner network issue resolved after leaked employee credentials By Reuters</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Investing.com</font>",
-      "published": "Fri, 01 Jan 2027 09:54:58 GMT",
-      "score": 14.0
-    },
-    {
-      "source": "Google News Cybersecurity",
-      "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash - Microsoft",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaW5hQjR4aW5UTWc4ak5pVTdrSDVXak16ZnNyNjNYaWtiUFcyVVJac0ZUSmpoNU04dmJ5bktfNnNRV2k5aFhTRTd4VFQ5eVRuSUZoZ3pUMXk0OWdnT2pXaWNLOEo3TXpNQUMyM1NYTkNLTjNzV0lTUDhqYnIxODBvVE9FSnUwYm0weFJyeHhTeHpQOXpMVFhQbzNsTUhNa0xwem5peV9fV1BGU2FFanZ1MEVJb2J6eVFEM1hpRVgtdlZteHVESWdz?oc=5",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxOaW5hQjR4aW5UTWc4ak5pVTdrSDVXak16ZnNyNjNYaWtiUFcyVVJac0ZUSmpoNU04dmJ5bktfNnNRV2k5aFhTRTd4VFQ5eVRuSUZoZ3pUMXk0OWdnT2pXaWNLOEo3TXpNQUMyM1NYTkNLTjNzV0lTUDhqYnIxODBvVE9FSnUwYm0weFJyeHhTeHpQOXpMVFhQbzNsTUhNa0xwem5peV9fV1BGU2FFanZ1MEVJb2J6eVFEM1hpRVgtdlZteHVESWdz?oc=5\" target=\"_blank\">Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Microsoft</font>",
-      "published": "Thu, 31 Dec 2026 20:00:00 GMT",
+      "title": "Microsoft introduces MAI Cyber 2 Flash to cut AI-powered cybersecurity costs, expand vulnerability detection - ET Enterprise AI",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOVE5vRlBRMFdTa216dUxiXzJrQkNEUnFvczdBaHpVM3JpVHdhXzc3LWRSMlY0NWxBbHBDN1JvWVRVNDlTZmtFV2ZwRHIwMk83Ykh4cXEwOXl5NXBKbkFuLXhRRlJ1cml1aWkxQWJSVmJSYXFtbE1vQTFCVDFvUXRvMzY1RzhMbWhEUUF5dTNaOWlIZkJ5ckxhcU95OFpLZk9kclNubTFRVEdaN2p5dlV4UkF0S3k4Q2VhZFozbzBkOVpWaVdrWEhkM1FjaEZoN2NKX0Rrd1VYSktMb0JrWUdmRk1NLTFIZEdyQW1GLXBpaDl1S21BNlpDTTdON0hBc3c1TzExbllYanVOYWpuU2NrQURBMNIBkwJBVV95cUxOVE5vRlBRMFdTa216dUxiXzJrQkNEUnFvczdBaHpVM3JpVHdhXzc3LWRSMlY0NWxBbHBDN1JvWVRVNDlTZmtFV2ZwRHIwMk83Ykh4cXEwOXl5NXBKbkFuLXhRRlJ1cml1aWkxQWJSVmJSYXFtbE1vQTFCVDFvUXRvMzY1RzhMbWhEUUF5dTNaOWlIZkJ5ckxhcU95OFpLZk9kclNubTFRVEdaN2p5dlV4UkF0S3k4Q2VhZFozbzBkOVpWaVdrWEhkM1FjaEZoN2NKX0Rrd1VYSktMb0JrWUdmRk1NLTFIZEdyQW1GLXBpaDl1S21BNlpDTTdON0hBc3c1TzExbllYanVOYWpuU2NrQURBMA?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwJBVV95cUxOVE5vRlBRMFdTa216dUxiXzJrQkNEUnFvczdBaHpVM3JpVHdhXzc3LWRSMlY0NWxBbHBDN1JvWVRVNDlTZmtFV2ZwRHIwMk83Ykh4cXEwOXl5NXBKbkFuLXhRRlJ1cml1aWkxQWJSVmJSYXFtbE1vQTFCVDFvUXRvMzY1RzhMbWhEUUF5dTNaOWlIZkJ5ckxhcU95OFpLZk9kclNubTFRVEdaN2p5dlV4UkF0S3k4Q2VhZFozbzBkOVpWaVdrWEhkM1FjaEZoN2NKX0Rrd1VYSktMb0JrWUdmRk1NLTFIZEdyQW1GLXBpaDl1S21BNlpDTTdON0hBc3c1TzExbllYanVOYWpuU2NrQURBMNIBkwJBVV95cUxOVE5vRlBRMFdTa216dUxiXzJrQkNEUnFvczdBaHpVM3JpVHdhXzc3LWRSMlY0NWxBbHBDN1JvWVRVNDlTZmtFV2ZwRHIwMk83Ykh4cXEwOXl5NXBKbkFuLXhRRlJ1cml1aWkxQWJSVmJSYXFtbE1vQTFCVDFvUXRvMzY1RzhMbWhEUUF5dTNaOWlIZkJ5ckxhcU95OFpLZk9kclNubTFRVEdaN2p5dlV4UkF0S3k4Q2VhZFozbzBkOVpWaVdrWEhkM1FjaEZoN2NKX0Rrd1VYSktMb0JrWUdmRk1NLTFIZEdyQW1GLXBpaDl1S21BNlpDTTdON0hBc3c1TzExbllYanVOYWpuU2NrQURBMA?oc=5\" target=\"_blank\">Microsoft introduces MAI Cyber 2 Flash to cut AI-powered cybersecurity costs, expand vulnerability detection</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ET Enterprise AI</font>",
+      "published": "Sat, 02 Jan 2027 06:37:47 GMT",
       "score": 13.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "Billionaire Bill Ackman Warns of a 'Massive' Cybersecurity Threat and These 2 Stocks Could Benefit - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbWNnVHp2RFF3REo5d29zemNwVWJXYjI0UHJfLVh5WjB2LUpRb29CaUV2LWlqTnBPY3RpNnM1MGtDallLSXpuZFdXa3JHSlRkb1BVNG44OVhsSEhMRlBsWVZNVzFZZ3AzR3FKWEp1dGpnV1BRX0RETnBJdS1vbDB5a1lEdUlWVkpDVWdhRFFLSUxXMGFOM0NTTWU1eFBYUFhIcFVWU0FHaWszNUVqeEY0WE9hNzFzVi1Pai00dU5CT0pNckgxcjVreWRhUFBiblNLRjVLNXpyYw?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbWNnVHp2RFF3REo5d29zemNwVWJXYjI0UHJfLVh5WjB2LUpRb29CaUV2LWlqTnBPY3RpNnM1MGtDallLSXpuZFdXa3JHSlRkb1BVNG44OVhsSEhMRlBsWVZNVzFZZ3AzR3FKWEp1dGpnV1BRX0RETnBJdS1vbDB5a1lEdUlWVkpDVWdhRFFLSUxXMGFOM0NTTWU1eFBYUFhIcFVWU0FHaWszNUVqeEY0WE9hNzFzVi1Pai00dU5CT0pNckgxcjVreWRhUFBiblNLRjVLNXpyYw?oc=5\" target=\"_blank\">Billionaire Bill Ackman Warns of a 'Massive' Cybersecurity Threat and These 2 Stocks Could Benefit</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">24/7 Wall St.</font>",
+      "published": "Fri, 01 Jan 2027 17:07:00 GMT",
+      "score": 13.0
+    },
+    {
+      "source": "The Hacker News",
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on which it's based. Specifically, it leverages a working exploit for CVE-2026-132519 that was",
+      "published": "Sat, 02 Jan 2027 07:22:58 +0530",
+      "score": 12.0
     },
     {
       "source": "The Hacker News",
@@ -173,36 +133,76 @@
       "score": 12.0
     },
     {
-      "source": "The Hacker News",
-      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
-      "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
-      "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar with the matter. There is no evidence that the incident had any material impact, with no source code, customer or",
-      "published": "Thu, 31 Dec 2026 14:21:31 +0530",
+      "source": "BleepingComputer",
+      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+      "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+      "published": "Fri, 01 Jan 2027 08:31:39 -0500",
       "score": 12.0
     },
     {
-      "source": "The Hacker News",
-      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
-      "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
-      "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519 with NIST's ML-KEM-768, as the preferred TLS 1.3 key exchange mechanism on supported Android 12 and higher",
-      "published": "Thu, 31 Dec 2026 14:04:19 +0530",
+      "source": "BleepingComputer",
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+      "published": "Thu, 31 Dec 2026 15:56:54 -0500",
       "score": 12.0
     },
     {
-      "source": "The Hacker News",
-      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
-      "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
-      "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years earlier than the plan the agency set on October 27. Deprecation means the agency now advises moving off the two",
-      "published": "Thu, 31 Dec 2026 07:47:50 +0530",
+      "source": "BleepingComputer",
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+      "published": "Thu, 31 Dec 2026 11:14:11 -0500",
       "score": 12.0
     },
     {
-      "source": "The Hacker News",
-      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-      "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. It was observed on December 3, 2026, between 6:59 to 7:31 p.m. UTC, when anonymous POST \"/api/",
-      "published": "Thu, 31 Dec 2026 06:44:13 +0530",
+      "source": "BleepingComputer",
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+      "published": "Thu, 31 Dec 2026 10:49:47 -0500",
       "score": 12.0
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+      "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+      "published": "Thu, 31 Dec 2026 09:45:30 -0500",
+      "score": 12.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "Cybersecurity Threats Are Rising in Health Systems. Is Clinical Trial Infrastructure Prepared? - The Clinical Trial Vanguard",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVHBvYmM5WUtIMUU3N3o0ZHowZ0lXU2N2NUoyZjloWGQyR2JFRGh3ZzZZSDFzcFVheXFDSzF4X2FRaWVsUFV6TDZLMUFIWVlBMldnRXRodGJDWHptQXdoc2g4NnVLcXZGZ2U3TzZwbzlzYW9qdDREQzBzX3Axa3VtUUkyNVJ5a3kzc1k5bDczY3pQYzgwSHFCQWd4OUV6V0xnS09vdm5YWEtRbFJDQndTVmpITktoRENic3JYZldESlVVb1hlWUZkRWJkaXBFWWptZUM0dWd1REpkQlNxdGJYbUJZUnZjQQ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVHBvYmM5WUtIMUU3N3o0ZHowZ0lXU2N2NUoyZjloWGQyR2JFRGh3ZzZZSDFzcFVheXFDSzF4X2FRaWVsUFV6TDZLMUFIWVlBMldnRXRodGJDWHptQXdoc2g4NnVLcXZGZ2U3TzZwbzlzYW9qdDREQzBzX3Axa3VtUUkyNVJ5a3kzc1k5bDczY3pQYzgwSHFCQWd4OUV6V0xnS09vdm5YWEtRbFJDQndTVmpITktoRENic3JYZldESlVVb1hlWUZkRWJkaXBFWWptZUM0dWd1REpkQlNxdGJYbUJZUnZjQQ?oc=5\" target=\"_blank\">Cybersecurity Threats Are Rising in Health Systems. Is Clinical Trial Infrastructure Prepared?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Clinical Trial Vanguard</font>",
+      "published": "Sat, 02 Jan 2027 08:22:07 GMT",
+      "score": 10.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "2 Cybersecurity Stocks That Might be Better Buys Than CrowdStrike and Palo Alto Networks in 2027 - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU2dQdmxrOUpCQ1dfRk5uOG80U1dKS1pZZG9jMGlUV1RTLWstMUtTYWZ2TzlvYjU1ekJvdUc3WGxSZTYzZUpNcWxFZ01CVFNqbWFadmxSTktVOWpPVWpQTl80ZEhWVVNHeWZxWExPcG1GdzRDdnNHS2JmVmktZy1acWNtWmR5M0RGbVhQSmdkTWFnWTZuLTJjOVRfZUlqaHRxM2pBeHRhZDZrQnJic2t1UFFvOA?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQU2dQdmxrOUpCQ1dfRk5uOG80U1dKS1pZZG9jMGlUV1RTLWstMUtTYWZ2TzlvYjU1ekJvdUc3WGxSZTYzZUpNcWxFZ01CVFNqbWFadmxSTktVOWpPVWpQTl80ZEhWVVNHeWZxWExPcG1GdzRDdnNHS2JmVmktZy1acWNtWmR5M0RGbVhQSmdkTWFnWTZuLTJjOVRfZUlqaHRxM2pBeHRhZDZrQnJic2t1UFFvOA?oc=5\" target=\"_blank\">2 Cybersecurity Stocks That Might be Better Buys Than CrowdStrike and Palo Alto Networks in 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Motley Fool</font>",
+      "published": "Sat, 02 Jan 2027 11:10:02 GMT",
+      "score": 10.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "ISMG Security Report: Cybersecurity Trends to Watch in 2027 - BankInfoSecurity",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUDdaZlFYZWJ6ZmpyUXZFTzc4M0VNdGFjT3Nld2xVd25CWjlfT2JuWkJLZWx2aEh4cGxsdlk1VHEyMzVzYUo0ZkhQMGZ3cGFnd1dGbnpSMU0zZGtmYXRzMzQ5YVBQRGg1SXBTQnRDMm1YWTh0dzVYUVA1LTRISEVfNFpLZjRuckJWdDNGQk5VWFJKVk1QMjBmQ2ROOGRKX0dJ?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQUDdaZlFYZWJ6ZmpyUXZFTzc4M0VNdGFjT3Nld2xVd25CWjlfT2JuWkJLZWx2aEh4cGxsdlk1VHEyMzVzYUo0ZkhQMGZ3cGFnd1dGbnpSMU0zZGtmYXRzMzQ5YVBQRGg1SXBTQnRDMm1YWTh0dzVYUVA1LTRISEVfNFpLZjRuckJWdDNGQk5VWFJKVk1QMjBmQ2ROOGRKX0dJ?oc=5\" target=\"_blank\">ISMG Security Report: Cybersecurity Trends to Watch in 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BankInfoSecurity</font>",
+      "published": "Sat, 02 Jan 2027 03:32:53 GMT",
+      "score": 10.0
+    },
+    {
+      "source": "Google News Cybersecurity",
+      "title": "Gilbert investigates cybersecurity incident amid broader concerns across Arizona - ABC15 Arizona",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdExMQUhYcVFxdURqbmg1OGtzc0dwMjE0WVBYMS11Ri1jM0hqTXIwQXFIbmRYQjhBQjNhaXM0dDFSOEVuUXNXRnc5X280cV9Wd0s4NWJ3anJuWkRLbXJfaTRKSGJQal9xYmlsODVuTG1hdFhBb1N0VGptbGxpb0RpSlZaOWFUM25nMVhqWE1NbDBNLV9JU2tpb2Z3VGxFcW9Oa1NjUng3Zl9SLWlDbGRSbHNlQjNjVnJCbS1jaDdmQnRSV05oUzJTb3FzOXBnbXJYWS1fakx3?oc=5",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdExMQUhYcVFxdURqbmg1OGtzc0dwMjE0WVBYMS11Ri1jM0hqTXIwQXFIbmRYQjhBQjNhaXM0dDFSOEVuUXNXRnc5X280cV9Wd0s4NWJ3anJuWkRLbXJfaTRKSGJQal9xYmlsODVuTG1hdFhBb1N0VGptbGxpb0RpSlZaOWFUM25nMVhqWE1NbDBNLV9JU2tpb2Z3VGxFcW9Oa1NjUng3Zl9SLWlDbGRSbHNlQjNjVnJCbS1jaDdmQnRSV05oUzJTb3FzOXBnbXJYWS1fakx3?oc=5\" target=\"_blank\">Gilbert investigates cybersecurity incident amid broader concerns across Arizona</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ABC15 Arizona</font>",
+      "published": "Fri, 01 Jan 2027 22:51:00 GMT",
+      "score": 10.0
     }
   ]
 }
